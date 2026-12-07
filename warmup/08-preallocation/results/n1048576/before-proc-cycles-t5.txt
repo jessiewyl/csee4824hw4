@@ -1,0 +1,10 @@
+# started on Sun Dec  6 19:41:32 2026
+
+
+ Performance counter stats for './before --n 1048576 --repeats 20' (5 runs):
+
+       114,291,674      cycles:u                                                                ( +-  0.10% )
+       259,073,694      instructions:u                   #    2.27  insn per cycle              ( +-  0.00% )
+
+          0.143228 +- 0.000341 seconds time elapsed  ( +-  0.24% )
+

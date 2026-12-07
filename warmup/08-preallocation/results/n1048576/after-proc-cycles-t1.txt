@@ -1,0 +1,10 @@
+# started on Sun Dec  6 19:41:23 2026
+
+
+ Performance counter stats for './after --n 1048576 --repeats 20' (5 runs):
+
+        99,856,175      cycles:u                                                                ( +-  0.06% )
+       258,810,196      instructions:u                   #    2.59  insn per cycle              ( +-  0.00% )
+
+          0.043860 +- 0.000356 seconds time elapsed  ( +-  0.81% )
+

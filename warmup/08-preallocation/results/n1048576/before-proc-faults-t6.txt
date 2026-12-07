@@ -1,0 +1,10 @@
+# started on Sun Dec  6 19:41:36 2026
+
+
+ Performance counter stats for './before --n 1048576 --repeats 20' (5 runs):
+
+            40,484      page-faults                                                             ( +-  0.00% )
+            40,484      minor-faults                                                            ( +-  0.00% )
+
+          0.147003 +- 0.000317 seconds time elapsed  ( +-  0.22% )
+

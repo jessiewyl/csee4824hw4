@@ -1,0 +1,10 @@
+# started on Sun Dec  6 19:41:29 2026
+
+
+ Performance counter stats for './after --n 1048576 --repeats 20' (5 runs):
+
+             2,175      page-faults                                                             ( +-  0.02% )
+             2,175      minor-faults                                                            ( +-  0.02% )
+
+          0.044675 +- 0.000832 seconds time elapsed  ( +-  1.86% )
+
