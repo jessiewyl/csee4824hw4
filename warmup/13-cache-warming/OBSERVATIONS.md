@@ -1,10 +1,9 @@
 # Warmup 13: Cache warming
 
 ## Setup and prediction (complete before running)
-- Names:
+- Names: Jessie Wang Rebecca Yao 
 - CPU model / microarchitecture, operating system, compiler and exact flags:
-![alt text](image.png)
-OS = Ubuntu 24.04.5 LTS, flags:g++ -O3 -std=c++20 -Wall -Wextra -g -pthread before.cpp -o before 
+The machine has one Intel Xeon Gold 5512U processor with 28 cores ( emerald rapids), each running 2 threads. Each core has a 48 KB L1 data cache, a 32 KB L1 instruction cache and a 2 MB L2 cache, and all cores share a 52.5 MB L3 cache, all with 64-byte lines. It runs Ubuntu 24.04.5 with Linux kernel 6.8.0 and uses g++ 13.3.0 with flags -O3 -std=c++20 -Wall -Wextra -g -pthread.
 - Input size, distribution, seed, run order, and relevant placement:
 n = 1048576 uint64_t element s= 8MiB, repeats = 20, size sweep: n= 4096, 65536, 1048576 and 16777216, eviction buffer = max ( 4n, 4194302 elements), values = target[i]=i, deterministic so no seed, and run order alternates between before and after 
 - Intended difference between the two versions:

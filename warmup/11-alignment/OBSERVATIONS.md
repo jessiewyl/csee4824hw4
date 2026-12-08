@@ -3,7 +3,7 @@
 ## Setup and prediction (complete before running)
 - Names:
 - CPU model / microarchitecture, operating system, compiler and exact flags:
-INTEL(R) XEON(R) GOLD 5512U, 2 threads per core, 1 socket, L1d cache = 1.3MiB, L2 cache = 56 MiB, L3 cache = 52.5 MiB, OS = Ubuntu 24.04.5 LTS, flags:g++ -O3 -std=c++20 -Wall -Wextra -g -pthread before.cpp -o before 
+The machine has one Intel Xeon Gold 5512U processor with 28 cores ( emerald rapids), each running 2 threads. Each core has a 48 KB L1 data cache, a 32 KB L1 instruction cache and a 2 MB L2 cache, and all cores share a 52.5 MB L3 cache, all with 64-byte lines. It runs Ubuntu 24.04.5 with Linux kernel 6.8.0 and uses g++ 13.3.0 with flags -O3 -std=c++20 -Wall -Wextra -g -pthread. 
 - Input size, distribution, seed, run order, and relevant placement:
 1048576 elements x 8 bytes = 8MB, repeats 20, run order - alernating before and after in 6 trials, placement 
 - Intended difference between the two versions:
