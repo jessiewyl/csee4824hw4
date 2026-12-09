@@ -1,0 +1,11 @@
+# started on Wed Dec  9 12:17:09 2026
+
+
+ Performance counter stats for './benchmark --n 1048576 --repeats 100' (5 runs):
+
+             27.07 msec task-clock                       #    1.080 CPUs utilized               ( +-  0.37% )
+                 1      context-switches                 #   36.942 /sec                        ( +- 40.00% )
+                 0      cpu-migrations                   #    0.000 /sec                      
+
+          0.025061 +- 0.000690 seconds time elapsed  ( +-  2.75% )
+

@@ -1,0 +1,14 @@
+# started on Wed Dec  9 12:29:47 2026
+
+
+ Performance counter stats for './benchmark --n 1048576 --repeats 20':
+
+                 2      context-switches                                                      
+                 0      cpu-migrations                                                        
+
+       0.005216791 seconds time elapsed
+
+       0.004569000 seconds user
+       0.003655000 seconds sys
+
+
