@@ -1,0 +1,377 @@
+
+./before:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .plt.sec:
+
+Disassembly of section .text:
+
+0000000000002750 <main>:
+    2750:	f3 0f 1e fa          	endbr64
+    2754:	41 57                	push   r15
+    2756:	48 89 f2             	mov    rdx,rsi
+    2759:	89 fe                	mov    esi,edi
+    275b:	41 56                	push   r14
+    275d:	41 55                	push   r13
+    275f:	45 31 ed             	xor    r13d,r13d
+    2762:	41 54                	push   r12
+    2764:	55                   	push   rbp
+    2765:	53                   	push   rbx
+    2766:	48 83 ec 48          	sub    rsp,0x48
+    276a:	64 48 8b 04 25 28 00 00 00 	mov    rax,QWORD PTR fs:0x28
+    2773:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+    2778:	31 c0                	xor    eax,eax
+    277a:	48 8d 44 24 20       	lea    rax,[rsp+0x20]
+    277f:	48 89 c7             	mov    rdi,rax
+    2782:	e8 e9 0d 00 00       	call   3570 <lab::options(int, char**)>
+    2787:	8b 44 24 28          	mov    eax,DWORD PTR [rsp+0x28]
+    278b:	89 44 24 0c          	mov    DWORD PTR [rsp+0xc],eax
+    278f:	85 c0                	test   eax,eax
+    2791:	0f 8e 1e 03 00 00    	jle    2ab5 <main+0x365>
+    2797:	48 c7 05 b6 39 00 00 2f cb 04 00 	mov    QWORD PTR [rip+0x39b6],0x4cb2f        # 6158 <lab::state>
+    27a2:	0f b6 05 bf 39 00 00 	movzx  eax,BYTE PTR [rip+0x39bf]        # 6168 <guard variable for lab::perf_control()::control>
+    27a9:	84 c0                	test   al,al
+    27ab:	0f 84 5f 03 00 00    	je     2b10 <main+0x3c0>
+    27b1:	48 8d 35 78 19 00 00 	lea    rsi,[rip+0x1978]        # 4130 <_IO_stdin_used+0x130>
+    27b8:	48 8d 3d b1 39 00 00 	lea    rdi,[rip+0x39b1]        # 6170 <lab::perf_control()::control>
+    27bf:	e8 fc 06 00 00       	call   2ec0 <lab::PerfControl::command(char const*)>
+    27c4:	e8 57 fc ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+    27c9:	48 8b 5c 24 20       	mov    rbx,QWORD PTR [rsp+0x20]
+    27ce:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+    27d2:	48 89 d8             	mov    rax,rbx
+    27d5:	48 c1 e8 3d          	shr    rax,0x3d
+    27d9:	0f 85 46 05 00 00    	jne    2d25 <main+0x5d5>
+    27df:	48 85 db             	test   rbx,rbx
+    27e2:	0f 84 f8 02 00 00    	je     2ae0 <main+0x390>
+    27e8:	4c 8d 24 9d 00 00 00 00 	lea    r12,[rbx*4+0x0]
+    27f0:	4c 89 e7             	mov    rdi,r12
+    27f3:	e8 c8 fb ff ff       	call   23c0 <operator new(unsigned long)@plt>
+    27f8:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+    27fe:	48 89 c5             	mov    rbp,rax
+    2801:	48 83 fb 01          	cmp    rbx,0x1
+    2805:	0f 84 05 05 00 00    	je     2d10 <main+0x5c0>
+    280b:	48 8d 78 04          	lea    rdi,[rax+0x4]
+    280f:	49 89 df             	mov    r15,rbx
+    2812:	4a 8d 04 20          	lea    rax,[rax+r12*1]
+    2816:	49 d1 ef             	shr    r15,1
+    2819:	48 39 c7             	cmp    rdi,rax
+    281c:	74 0c                	je     282a <main+0xda>
+    281e:	49 8d 54 24 fc       	lea    rdx,[r12-0x4]
+    2823:	31 f6                	xor    esi,esi
+    2825:	e8 e6 fa ff ff       	call   2310 <memset@plt>
+    282a:	4d 89 e6             	mov    r14,r12
+    282d:	4c 89 f7             	mov    rdi,r14
+    2830:	e8 8b fb ff ff       	call   23c0 <operator new(unsigned long)@plt>
+    2835:	49 8d 4e fc          	lea    rcx,[r14-0x4]
+    2839:	48 89 c7             	mov    rdi,rax
+    283c:	48 89 ca             	mov    rdx,rcx
+    283f:	48 c1 ea 02          	shr    rdx,0x2
+    2843:	48 83 c2 01          	add    rdx,0x1
+    2847:	48 83 f9 08          	cmp    rcx,0x8
+    284b:	76 53                	jbe    28a0 <main+0x150>
+    284d:	48 89 d1             	mov    rcx,rdx
+    2850:	66 41 0f 6e df       	movd   xmm3,r15d
+    2855:	48 c1 e9 02          	shr    rcx,0x2
+    2859:	66 0f 70 c3 00       	pshufd xmm0,xmm3,0x0
+    285e:	48 c1 e1 04          	shl    rcx,0x4
+    2862:	48 8d 34 01          	lea    rsi,[rcx+rax*1]
+    2866:	83 e1 10             	and    ecx,0x10
+    2869:	74 15                	je     2880 <main+0x130>
+    286b:	0f 11 00             	movups XMMWORD PTR [rax],xmm0
+    286e:	48 8d 40 10          	lea    rax,[rax+0x10]
+    2872:	48 39 f0             	cmp    rax,rsi
+    2875:	74 19                	je     2890 <main+0x140>
+    2877:	66 0f 1f 84 00 00 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    2880:	0f 11 00             	movups XMMWORD PTR [rax],xmm0
+    2883:	48 83 c0 20          	add    rax,0x20
+    2887:	0f 11 40 f0          	movups XMMWORD PTR [rax-0x10],xmm0
+    288b:	48 39 f0             	cmp    rax,rsi
+    288e:	75 f0                	jne    2880 <main+0x130>
+    2890:	48 89 d0             	mov    rax,rdx
+    2893:	48 83 e0 fc          	and    rax,0xfffffffffffffffc
+    2897:	83 e2 03             	and    edx,0x3
+    289a:	48 8d 04 87          	lea    rax,[rdi+rax*4]
+    289e:	74 21                	je     28c1 <main+0x171>
+    28a0:	4a 8d 14 37          	lea    rdx,[rdi+r14*1]
+    28a4:	48 8d 48 04          	lea    rcx,[rax+0x4]
+    28a8:	44 89 38             	mov    DWORD PTR [rax],r15d
+    28ab:	48 39 ca             	cmp    rdx,rcx
+    28ae:	74 11                	je     28c1 <main+0x171>
+    28b0:	48 8d 48 08          	lea    rcx,[rax+0x8]
+    28b4:	44 89 78 04          	mov    DWORD PTR [rax+0x4],r15d
+    28b8:	48 39 ca             	cmp    rdx,rcx
+    28bb:	74 04                	je     28c1 <main+0x171>
+    28bd:	44 89 78 08          	mov    DWORD PTR [rax+0x8],r15d
+    28c1:	80 7c 24 2c 00       	cmp    BYTE PTR [rsp+0x2c],0x0
+    28c6:	4c 8b 1d 8b 38 00 00 	mov    r11,QWORD PTR [rip+0x388b]        # 6158 <lab::state>
+    28cd:	0f 85 bd 03 00 00    	jne    2c90 <main+0x540>
+    28d3:	48 8d 43 ff          	lea    rax,[rbx-0x1]
+    28d7:	48 83 f8 02          	cmp    rax,0x2
+    28db:	0f 86 3d 04 00 00    	jbe    2d1e <main+0x5ce>
+    28e1:	48 89 da             	mov    rdx,rbx
+    28e4:	66 0f 6f 0d 14 1a 00 00 	movdqa xmm1,XMMWORD PTR [rip+0x1a14]        # 4300 <_IO_stdin_used+0x300>
+    28ec:	48 89 e8             	mov    rax,rbp
+    28ef:	48 c1 ea 02          	shr    rdx,0x2
+    28f3:	48 c1 e2 04          	shl    rdx,0x4
+    28f7:	48 01 ea             	add    rdx,rbp
+    28fa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    2900:	66 0f 6f 15 18 1a 00 00 	movdqa xmm2,XMMWORD PTR [rip+0x1a18]        # 4320 <_IO_stdin_used+0x320>
+    2908:	66 0f 6f c1          	movdqa xmm0,xmm1
+    290c:	48 83 c0 10          	add    rax,0x10
+    2910:	66 0f d4 0d f8 19 00 00 	paddq  xmm1,XMMWORD PTR [rip+0x19f8]        # 4310 <_IO_stdin_used+0x310>
+    2918:	66 0f d4 d0          	paddq  xmm2,xmm0
+    291c:	0f c6 c2 88          	shufps xmm0,xmm2,0x88
+    2920:	0f 11 40 f0          	movups XMMWORD PTR [rax-0x10],xmm0
+    2924:	48 39 d0             	cmp    rax,rdx
+    2927:	75 d7                	jne    2900 <main+0x1b0>
+    2929:	48 89 d8             	mov    rax,rbx
+    292c:	48 83 e0 fc          	and    rax,0xfffffffffffffffc
+    2930:	f6 c3 03             	test   bl,0x3
+    2933:	74 26                	je     295b <main+0x20b>
+    2935:	48 8d 50 01          	lea    rdx,[rax+0x1]
+    2939:	89 44 85 00          	mov    DWORD PTR [rbp+rax*4+0x0],eax
+    293d:	48 8d 0c 85 00 00 00 00 	lea    rcx,[rax*4+0x0]
+    2945:	48 39 da             	cmp    rdx,rbx
+    2948:	73 11                	jae    295b <main+0x20b>
+    294a:	48 83 c0 02          	add    rax,0x2
+    294e:	89 54 0d 04          	mov    DWORD PTR [rbp+rcx*1+0x4],edx
+    2952:	48 39 d8             	cmp    rax,rbx
+    2955:	73 04                	jae    295b <main+0x20b>
+    2957:	89 44 0d 08          	mov    DWORD PTR [rbp+rcx*1+0x8],eax
+    295b:	45 31 e4             	xor    r12d,r12d
+    295e:	31 c0                	xor    eax,eax
+    2960:	8b 54 85 00          	mov    edx,DWORD PTR [rbp+rax*4+0x0]
+    2964:	44 8b 04 87          	mov    r8d,DWORD PTR [rdi+rax*4]
+    2968:	48 89 d1             	mov    rcx,rdx
+    296b:	4c 01 e2             	add    rdx,r12
+    296e:	4d 01 c4             	add    r12,r8
+    2971:	41 39 c8             	cmp    r8d,ecx
+    2974:	4c 0f 42 e2          	cmovb  r12,rdx
+    2978:	48 83 c0 01          	add    rax,0x1
+    297c:	48 39 c3             	cmp    rbx,rax
+    297f:	75 df                	jne    2960 <main+0x210>
+    2981:	4c 89 f6             	mov    rsi,r14
+    2984:	e8 47 fa ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+    2989:	4c 89 f6             	mov    rsi,r14
+    298c:	48 89 ef             	mov    rdi,rbp
+    298f:	e8 3c fa ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+    2994:	e8 87 fa ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+    2999:	48 8b 0c 24          	mov    rcx,QWORD PTR [rsp]
+    299d:	48 29 c8             	sub    rax,rcx
+    29a0:	48 89 c5             	mov    rbp,rax
+    29a3:	0f b6 05 be 37 00 00 	movzx  eax,BYTE PTR [rip+0x37be]        # 6168 <guard variable for lab::perf_control()::control>
+    29aa:	84 c0                	test   al,al
+    29ac:	0f 84 1e 02 00 00    	je     2bd0 <main+0x480>
+    29b2:	4c 8d 35 87 36 00 00 	lea    r14,[rip+0x3687]        # 6040 <std::cout@GLIBCXX_3.4>
+    29b9:	48 8d 35 78 17 00 00 	lea    rsi,[rip+0x1778]        # 4138 <_IO_stdin_used+0x138>
+    29c0:	48 8d 3d a9 37 00 00 	lea    rdi,[rip+0x37a9]        # 6170 <lab::perf_control()::control>
+    29c7:	e8 f4 04 00 00       	call   2ec0 <lab::PerfControl::command(char const*)>
+    29cc:	4c 89 f7             	mov    rdi,r14
+    29cf:	ba 06 00 00 00       	mov    edx,0x6
+    29d4:	48 8d 35 66 17 00 00 	lea    rsi,[rip+0x1766]        # 4141 <_IO_stdin_used+0x141>
+    29db:	4c 89 25 7e 37 00 00 	mov    QWORD PTR [rip+0x377e],r12        # 6160 <lab::observed>
+    29e2:	e8 09 fa ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    29e7:	4c 89 f7             	mov    rdi,r14
+    29ea:	ba 14 00 00 00       	mov    edx,0x14
+    29ef:	48 8d 35 52 17 00 00 	lea    rsi,[rip+0x1752]        # 4148 <_IO_stdin_used+0x148>
+    29f6:	e8 f5 f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    29fb:	ba 05 00 00 00       	mov    edx,0x5
+    2a00:	4c 89 f7             	mov    rdi,r14
+    2a03:	48 8d 35 53 17 00 00 	lea    rsi,[rip+0x1753]        # 415d <_IO_stdin_used+0x15d>
+    2a0a:	e8 e1 f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    2a0f:	4c 89 f7             	mov    rdi,r14
+    2a12:	44 89 ee             	mov    esi,r13d
+    2a15:	e8 76 fa ff ff       	call   2490 <std::ostream::operator<<(int)@plt>
+    2a1a:	ba 03 00 00 00       	mov    edx,0x3
+    2a1f:	48 8d 35 3d 17 00 00 	lea    rsi,[rip+0x173d]        # 4163 <_IO_stdin_used+0x163>
+    2a26:	49 89 c6             	mov    r14,rax
+    2a29:	48 89 c7             	mov    rdi,rax
+    2a2c:	e8 bf f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    2a31:	48 89 de             	mov    rsi,rbx
+    2a34:	4c 89 f7             	mov    rdi,r14
+    2a37:	e8 14 f9 ff ff       	call   2350 <std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)@plt>
+    2a3c:	ba 04 00 00 00       	mov    edx,0x4
+    2a41:	48 8d 35 1f 17 00 00 	lea    rsi,[rip+0x171f]        # 4167 <_IO_stdin_used+0x167>
+    2a48:	48 89 c3             	mov    rbx,rax
+    2a4b:	48 89 c7             	mov    rdi,rax
+    2a4e:	e8 9d f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    2a53:	48 89 df             	mov    rdi,rbx
+    2a56:	48 89 ee             	mov    rsi,rbp
+    2a59:	e8 52 f9 ff ff       	call   23b0 <std::ostream& std::ostream::_M_insert<long>(long)@plt>
+    2a5e:	ba 0a 00 00 00       	mov    edx,0xa
+    2a63:	48 8d 35 02 17 00 00 	lea    rsi,[rip+0x1702]        # 416c <_IO_stdin_used+0x16c>
+    2a6a:	48 89 c3             	mov    rbx,rax
+    2a6d:	48 89 c7             	mov    rdi,rax
+    2a70:	e8 7b f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    2a75:	48 89 df             	mov    rdi,rbx
+    2a78:	4c 89 e6             	mov    rsi,r12
+    2a7b:	e8 d0 f8 ff ff       	call   2350 <std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)@plt>
+    2a80:	c6 44 24 1f 0a       	mov    BYTE PTR [rsp+0x1f],0xa
+    2a85:	48 89 c7             	mov    rdi,rax
+    2a88:	48 8b 00             	mov    rax,QWORD PTR [rax]
+    2a8b:	48 8b 40 e8          	mov    rax,QWORD PTR [rax-0x18]
+    2a8f:	48 83 7c 07 10 00    	cmp    QWORD PTR [rdi+rax*1+0x10],0x0
+    2a95:	74 59                	je     2af0 <main+0x3a0>
+    2a97:	48 8d 74 24 1f       	lea    rsi,[rsp+0x1f]
+    2a9c:	ba 01 00 00 00       	mov    edx,0x1
+    2aa1:	41 83 c5 01          	add    r13d,0x1
+    2aa5:	e8 46 f9 ff ff       	call   23f0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    2aaa:	44 39 6c 24 0c       	cmp    DWORD PTR [rsp+0xc],r13d
+    2aaf:	0f 85 e2 fc ff ff    	jne    2797 <main+0x47>
+    2ab5:	48 8b 44 24 38       	mov    rax,QWORD PTR [rsp+0x38]
+    2aba:	64 48 2b 04 25 28 00 00 00 	sub    rax,QWORD PTR fs:0x28
+    2ac3:	0f 85 78 02 00 00    	jne    2d41 <main+0x5f1>
+    2ac9:	48 83 c4 48          	add    rsp,0x48
+    2acd:	31 c0                	xor    eax,eax
+    2acf:	5b                   	pop    rbx
+    2ad0:	5d                   	pop    rbp
+    2ad1:	41 5c                	pop    r12
+    2ad3:	41 5d                	pop    r13
+    2ad5:	41 5e                	pop    r14
+    2ad7:	41 5f                	pop    r15
+    2ad9:	c3                   	ret
+    2ada:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    2ae0:	45 31 e4             	xor    r12d,r12d
+    2ae3:	e9 ac fe ff ff       	jmp    2994 <main+0x244>
+    2ae8:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    2af0:	be 0a 00 00 00       	mov    esi,0xa
+    2af5:	41 83 c5 01          	add    r13d,0x1
+    2af9:	e8 92 f7 ff ff       	call   2290 <std::ostream::put(char)@plt>
+    2afe:	8b 44 24 0c          	mov    eax,DWORD PTR [rsp+0xc]
+    2b02:	41 39 c5             	cmp    r13d,eax
+    2b05:	0f 85 8c fc ff ff    	jne    2797 <main+0x47>
+    2b0b:	eb a8                	jmp    2ab5 <main+0x365>
+    2b0d:	0f 1f 00             	nop    DWORD PTR [rax]
+    2b10:	48 8d 3d 51 36 00 00 	lea    rdi,[rip+0x3651]        # 6168 <guard variable for lab::perf_control()::control>
+    2b17:	e8 94 f9 ff ff       	call   24b0 <__cxa_guard_acquire@plt>
+    2b1c:	85 c0                	test   eax,eax
+    2b1e:	0f 84 8d fc ff ff    	je     27b1 <main+0x61>
+    2b24:	48 8d 05 45 36 00 00 	lea    rax,[rip+0x3645]        # 6170 <lab::perf_control()::control>
+    2b2b:	48 8d 3d e0 15 00 00 	lea    rdi,[rip+0x15e0]        # 4112 <_IO_stdin_used+0x112>
+    2b32:	48 c7 00 ff ff ff ff 	mov    QWORD PTR [rax],0xffffffffffffffff
+    2b39:	e8 d2 f8 ff ff       	call   2410 <getenv@plt>
+    2b3e:	48 8d 3d de 15 00 00 	lea    rdi,[rip+0x15de]        # 4123 <_IO_stdin_used+0x123>
+    2b45:	48 89 c5             	mov    rbp,rax
+    2b48:	e8 c3 f8 ff ff       	call   2410 <getenv@plt>
+    2b4d:	48 89 c3             	mov    rbx,rax
+    2b50:	48 09 e8             	or     rax,rbp
+    2b53:	74 49                	je     2b9e <main+0x44e>
+    2b55:	48 85 ed             	test   rbp,rbp
+    2b58:	0f 84 4e fa ff ff    	je     25ac <main.cold+0x46>
+    2b5e:	48 85 db             	test   rbx,rbx
+    2b61:	0f 84 45 fa ff ff    	je     25ac <main.cold+0x46>
+    2b67:	be 02 00 08 00       	mov    esi,0x80002
+    2b6c:	48 89 ef             	mov    rdi,rbp
+    2b6f:	31 c0                	xor    eax,eax
+    2b71:	e8 0a f8 ff ff       	call   2380 <open@plt>
+    2b76:	4c 8d 3d f3 35 00 00 	lea    r15,[rip+0x35f3]        # 6170 <lab::perf_control()::control>
+    2b7d:	be 02 00 08 00       	mov    esi,0x80002
+    2b82:	48 89 df             	mov    rdi,rbx
+    2b85:	41 89 07             	mov    DWORD PTR [r15],eax
+    2b88:	31 c0                	xor    eax,eax
+    2b8a:	e8 f1 f7 ff ff       	call   2380 <open@plt>
+    2b8f:	89 05 df 35 00 00    	mov    DWORD PTR [rip+0x35df],eax        # 6174 <lab::perf_control()::control+0x4>
+    2b95:	41 0b 07             	or     eax,DWORD PTR [r15]
+    2b98:	0f 88 3a fb ff ff    	js     26d8 <main.cold+0x172>
+    2b9e:	48 8d 15 63 34 00 00 	lea    rdx,[rip+0x3463]        # 6008 <__dso_handle>
+    2ba5:	48 8d 35 c4 35 00 00 	lea    rsi,[rip+0x35c4]        # 6170 <lab::perf_control()::control>
+    2bac:	48 8d 3d ad 02 00 00 	lea    rdi,[rip+0x2ad]        # 2e60 <lab::PerfControl::~PerfControl()>
+    2bb3:	e8 e8 f7 ff ff       	call   23a0 <__cxa_atexit@plt>
+    2bb8:	48 8d 3d a9 35 00 00 	lea    rdi,[rip+0x35a9]        # 6168 <guard variable for lab::perf_control()::control>
+    2bbf:	e8 7c f7 ff ff       	call   2340 <__cxa_guard_release@plt>
+    2bc4:	e9 e8 fb ff ff       	jmp    27b1 <main+0x61>
+    2bc9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2bd0:	48 8d 3d 91 35 00 00 	lea    rdi,[rip+0x3591]        # 6168 <guard variable for lab::perf_control()::control>
+    2bd7:	e8 d4 f8 ff ff       	call   24b0 <__cxa_guard_acquire@plt>
+    2bdc:	85 c0                	test   eax,eax
+    2bde:	0f 84 ce fd ff ff    	je     29b2 <main+0x262>
+    2be4:	48 8d 05 85 35 00 00 	lea    rax,[rip+0x3585]        # 6170 <lab::perf_control()::control>
+    2beb:	48 8d 3d 20 15 00 00 	lea    rdi,[rip+0x1520]        # 4112 <_IO_stdin_used+0x112>
+    2bf2:	48 c7 00 ff ff ff ff 	mov    QWORD PTR [rax],0xffffffffffffffff
+    2bf9:	e8 12 f8 ff ff       	call   2410 <getenv@plt>
+    2bfe:	48 8d 3d 1e 15 00 00 	lea    rdi,[rip+0x151e]        # 4123 <_IO_stdin_used+0x123>
+    2c05:	49 89 c7             	mov    r15,rax
+    2c08:	e8 03 f8 ff ff       	call   2410 <getenv@plt>
+    2c0d:	49 89 c6             	mov    r14,rax
+    2c10:	4c 09 f8             	or     rax,r15
+    2c13:	74 49                	je     2c5e <main+0x50e>
+    2c15:	4d 85 ff             	test   r15,r15
+    2c18:	0f 84 d4 f9 ff ff    	je     25f2 <main.cold+0x8c>
+    2c1e:	4d 85 f6             	test   r14,r14
+    2c21:	0f 84 cb f9 ff ff    	je     25f2 <main.cold+0x8c>
+    2c27:	be 02 00 08 00       	mov    esi,0x80002
+    2c2c:	4c 89 ff             	mov    rdi,r15
+    2c2f:	31 c0                	xor    eax,eax
+    2c31:	e8 4a f7 ff ff       	call   2380 <open@plt>
+    2c36:	4c 8d 3d 33 35 00 00 	lea    r15,[rip+0x3533]        # 6170 <lab::perf_control()::control>
+    2c3d:	be 02 00 08 00       	mov    esi,0x80002
+    2c42:	4c 89 f7             	mov    rdi,r14
+    2c45:	41 89 07             	mov    DWORD PTR [r15],eax
+    2c48:	31 c0                	xor    eax,eax
+    2c4a:	e8 31 f7 ff ff       	call   2380 <open@plt>
+    2c4f:	89 05 1f 35 00 00    	mov    DWORD PTR [rip+0x351f],eax        # 6174 <lab::perf_control()::control+0x4>
+    2c55:	41 0b 07             	or     eax,DWORD PTR [r15]
+    2c58:	0f 88 08 f9 ff ff    	js     2566 <main.cold>
+    2c5e:	48 8d 15 a3 33 00 00 	lea    rdx,[rip+0x33a3]        # 6008 <__dso_handle>
+    2c65:	48 8d 35 04 35 00 00 	lea    rsi,[rip+0x3504]        # 6170 <lab::perf_control()::control>
+    2c6c:	48 8d 3d ed 01 00 00 	lea    rdi,[rip+0x1ed]        # 2e60 <lab::PerfControl::~PerfControl()>
+    2c73:	e8 28 f7 ff ff       	call   23a0 <__cxa_atexit@plt>
+    2c78:	48 8d 3d e9 34 00 00 	lea    rdi,[rip+0x34e9]        # 6168 <guard variable for lab::perf_control()::control>
+    2c7f:	e8 bc f6 ff ff       	call   2340 <__cxa_guard_release@plt>
+    2c84:	e9 29 fd ff ff       	jmp    29b2 <main+0x262>
+    2c89:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2c90:	48 be 15 7c 4a 7f b9 79 37 9e 	movabs rsi,0x9e3779b97f4a7c15
+    2c9a:	48 89 ea             	mov    rdx,rbp
+    2c9d:	49 01 ec             	add    r12,rbp
+    2ca0:	49 b9 b9 e5 e4 1c 6d 47 58 bf 	movabs r9,0xbf58476d1ce4e5b9
+    2caa:	49 b8 eb 11 31 13 bb 49 d0 94 	movabs r8,0x94d049bb133111eb
+    2cb4:	49 8d 0c 33          	lea    rcx,[r11+rsi*1]
+    2cb8:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    2cc0:	49 89 ca             	mov    r10,rcx
+    2cc3:	48 83 c2 04          	add    rdx,0x4
+    2cc7:	49 c1 ea 1e          	shr    r10,0x1e
+    2ccb:	49 31 ca             	xor    r10,rcx
+    2cce:	48 01 f1             	add    rcx,rsi
+    2cd1:	4d 0f af d1          	imul   r10,r9
+    2cd5:	4c 89 d0             	mov    rax,r10
+    2cd8:	48 c1 e8 1b          	shr    rax,0x1b
+    2cdc:	4c 31 d0             	xor    rax,r10
+    2cdf:	49 0f af c0          	imul   rax,r8
+    2ce3:	49 89 c2             	mov    r10,rax
+    2ce6:	49 c1 ea 1f          	shr    r10,0x1f
+    2cea:	4c 31 d0             	xor    rax,r10
+    2ced:	89 42 fc             	mov    DWORD PTR [rdx-0x4],eax
+    2cf0:	49 39 d4             	cmp    r12,rdx
+    2cf3:	75 cb                	jne    2cc0 <main+0x570>
+    2cf5:	48 0f af f3          	imul   rsi,rbx
+    2cf9:	4c 01 de             	add    rsi,r11
+    2cfc:	48 89 35 55 34 00 00 	mov    QWORD PTR [rip+0x3455],rsi        # 6158 <lab::state>
+    2d03:	e9 53 fc ff ff       	jmp    295b <main+0x20b>
+    2d08:	0f 1f 84 00 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    2d10:	41 be 04 00 00 00    	mov    r14d,0x4
+    2d16:	45 31 ff             	xor    r15d,r15d
+    2d19:	e9 0f fb ff ff       	jmp    282d <main+0xdd>
+    2d1e:	31 c0                	xor    eax,eax
+    2d20:	e9 10 fc ff ff       	jmp    2935 <main+0x1e5>
+    2d25:	48 8b 44 24 38       	mov    rax,QWORD PTR [rsp+0x38]
+    2d2a:	64 48 2b 04 25 28 00 00 00 	sub    rax,QWORD PTR fs:0x28
+    2d33:	75 11                	jne    2d46 <main+0x5f6>
+    2d35:	48 8d 3d 84 15 00 00 	lea    rdi,[rip+0x1584]        # 42c0 <_IO_stdin_used+0x2c0>
+    2d3c:	e8 bf f5 ff ff       	call   2300 <std::__throw_length_error(char const*)@plt>
+    2d41:	e8 9a f6 ff ff       	call   23e0 <__stack_chk_fail@plt>
+    2d46:	e8 95 f6 ff ff       	call   23e0 <__stack_chk_fail@plt>
+    2d4b:	f3 0f 1e fa          	endbr64
+    2d4f:	48 89 c3             	mov    rbx,rax
+    2d52:	e9 5e f9 ff ff       	jmp    26b5 <main.cold+0x14f>
+    2d57:	f3 0f 1e fa          	endbr64
+    2d5b:	e9 d8 f8 ff ff       	jmp    2638 <main.cold+0xd2>
+    2d60:	f3 0f 1e fa          	endbr64
+    2d64:	e9 37 f9 ff ff       	jmp    26a0 <main.cold+0x13a>
+
+Disassembly of section .fini:

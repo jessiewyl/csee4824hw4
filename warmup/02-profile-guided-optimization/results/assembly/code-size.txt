@@ -1,0 +1,4 @@
+   text	   data	    bss	    dec	    hex	filename
+  13853	    960	    312	  15125	   3b15	before
+  13368	    968	    312	  14648	   3938	after_random
+  13294	    968	    312	  14574	   38ee	after_regular

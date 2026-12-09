@@ -1,0 +1,78 @@
+
+after.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <kernel(float*, float const*, float const*, unsigned long)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	49 89 d0             	mov    r8,rdx
+   7:	48 89 ca             	mov    rdx,rcx
+   a:	48 85 c9             	test   rcx,rcx
+   d:	0f 84 0a 01 00 00    	je     11d <kernel(float*, float const*, float const*, unsigned long)+0x11d>
+  13:	48 83 f9 01          	cmp    rcx,0x1
+  17:	0f 84 d3 00 00 00    	je     f0 <kernel(float*, float const*, float const*, unsigned long)+0xf0>
+  1d:	49 8d 48 04          	lea    rcx,[r8+0x4]
+  21:	48 89 f8             	mov    rax,rdi
+  24:	48 29 c8             	sub    rax,rcx
+  27:	48 83 f8 08          	cmp    rax,0x8
+  2b:	0f 86 bf 00 00 00    	jbe    f0 <kernel(float*, float const*, float const*, unsigned long)+0xf0>
+  31:	48 8d 4e 04          	lea    rcx,[rsi+0x4]
+  35:	48 89 f8             	mov    rax,rdi
+  38:	48 29 c8             	sub    rax,rcx
+  3b:	48 83 f8 08          	cmp    rax,0x8
+  3f:	0f 86 ab 00 00 00    	jbe    f0 <kernel(float*, float const*, float const*, unsigned long)+0xf0>
+  45:	48 8d 42 ff          	lea    rax,[rdx-0x1]
+  49:	48 83 f8 02          	cmp    rax,0x2
+  4d:	0f 86 cb 00 00 00    	jbe    11e <kernel(float*, float const*, float const*, unsigned long)+0x11e>
+  53:	48 89 d1             	mov    rcx,rdx
+  56:	f3 0f 10 0d 00 00 00 00 	movss  xmm1,DWORD PTR [rip+0x0]        # 5e <kernel(float*, float const*, float const*, unsigned long)+0x5e>	5a: R_X86_64_PC32	.LC1-0x4
+  5e:	31 c0                	xor    eax,eax
+  60:	48 c1 e9 02          	shr    rcx,0x2
+  64:	48 c1 e1 04          	shl    rcx,0x4
+  68:	0f c6 c9 00          	shufps xmm1,xmm1,0x0
+  6c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  70:	41 0f 10 04 00       	movups xmm0,XMMWORD PTR [r8+rax*1]
+  75:	0f 10 14 06          	movups xmm2,XMMWORD PTR [rsi+rax*1]
+  79:	0f 59 c1             	mulps  xmm0,xmm1
+  7c:	0f 58 c2             	addps  xmm0,xmm2
+  7f:	0f 11 04 07          	movups XMMWORD PTR [rdi+rax*1],xmm0
+  83:	48 83 c0 10          	add    rax,0x10
+  87:	48 39 c8             	cmp    rax,rcx
+  8a:	75 e4                	jne    70 <kernel(float*, float const*, float const*, unsigned long)+0x70>
+  8c:	f6 c2 03             	test   dl,0x3
+  8f:	0f 84 88 00 00 00    	je     11d <kernel(float*, float const*, float const*, unsigned long)+0x11d>
+  95:	48 89 d0             	mov    rax,rdx
+  98:	48 83 e0 fc          	and    rax,0xfffffffffffffffc
+  9c:	48 29 c2             	sub    rdx,rax
+  9f:	48 83 fa 01          	cmp    rdx,0x1
+  a3:	74 29                	je     ce <kernel(float*, float const*, float const*, unsigned long)+0xce>
+  a5:	f3 0f 7e 0d 00 00 00 00 	movq   xmm1,QWORD PTR [rip+0x0]        # ad <kernel(float*, float const*, float const*, unsigned long)+0xad>	a9: R_X86_64_PC32	.LC2-0x4
+  ad:	f3 41 0f 7e 04 80    	movq   xmm0,QWORD PTR [r8+rax*4]
+  b3:	0f 59 c1             	mulps  xmm0,xmm1
+  b6:	f3 0f 7e 0c 86       	movq   xmm1,QWORD PTR [rsi+rax*4]
+  bb:	0f 58 c1             	addps  xmm0,xmm1
+  be:	0f 13 04 87          	movlps QWORD PTR [rdi+rax*4],xmm0
+  c2:	f6 c2 01             	test   dl,0x1
+  c5:	74 56                	je     11d <kernel(float*, float const*, float const*, unsigned long)+0x11d>
+  c7:	48 83 e2 fe          	and    rdx,0xfffffffffffffffe
+  cb:	48 01 d0             	add    rax,rdx
+  ce:	f3 0f 10 05 00 00 00 00 	movss  xmm0,DWORD PTR [rip+0x0]        # d6 <kernel(float*, float const*, float const*, unsigned long)+0xd6>	d2: R_X86_64_PC32	.LC1-0x4
+  d6:	f3 41 0f 59 04 80    	mulss  xmm0,DWORD PTR [r8+rax*4]
+  dc:	f3 0f 58 04 86       	addss  xmm0,DWORD PTR [rsi+rax*4]
+  e1:	f3 0f 11 04 87       	movss  DWORD PTR [rdi+rax*4],xmm0
+  e6:	c3                   	ret
+  e7:	66 0f 1f 84 00 00 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  f0:	f3 0f 10 0d 00 00 00 00 	movss  xmm1,DWORD PTR [rip+0x0]        # f8 <kernel(float*, float const*, float const*, unsigned long)+0xf8>	f4: R_X86_64_PC32	.LC1-0x4
+  f8:	31 c0                	xor    eax,eax
+  fa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+ 100:	f3 41 0f 10 04 80    	movss  xmm0,DWORD PTR [r8+rax*4]
+ 106:	f3 0f 59 c1          	mulss  xmm0,xmm1
+ 10a:	f3 0f 58 04 86       	addss  xmm0,DWORD PTR [rsi+rax*4]
+ 10f:	f3 0f 11 04 87       	movss  DWORD PTR [rdi+rax*4],xmm0
+ 114:	48 83 c0 01          	add    rax,0x1
+ 118:	48 39 c2             	cmp    rdx,rax
+ 11b:	75 e3                	jne    100 <kernel(float*, float const*, float const*, unsigned long)+0x100>
+ 11d:	c3                   	ret
+ 11e:	31 c0                	xor    eax,eax
+ 120:	eb 83                	jmp    a5 <kernel(float*, float const*, float const*, unsigned long)+0xa5>

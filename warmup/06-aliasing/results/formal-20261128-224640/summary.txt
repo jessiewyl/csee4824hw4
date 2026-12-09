@@ -1,0 +1,86 @@
+======================================================================
+WARMUP 6: ALIASING PROMISES
+======================================================================
+Element-wise validation: PASS (7 input sizes)
+
+Configuration: before
+Metric                                  Median          Mean            SD           IQR
+Time (ms)                            12.369110     12.366094      0.022089      0.036078
+Cycles / element                     17.694105     17.700184      0.033421      0.060529
+Instructions / element               43.004338     43.004338      0.000002      0.000002
+IPC                                   2.430433      2.429606      0.004587      0.008311
+Cache references / element            0.376617      0.376618      0.000029      0.000030
+Cache misses / element                0.054196      0.055991      0.004575      0.005367
+Cache miss rate (%)                  14.389317     14.866909      1.214616      1.426126
+Correctness: PASS (600 checksums)
+
+Configuration: after
+Metric                                  Median          Mean            SD           IQR
+Time (ms)                            12.345468     12.364503      0.039057      0.023769
+Cycles / element                     17.679055     17.686193      0.039576      0.055798
+Instructions / element               43.004325     43.004324      0.000002      0.000001
+IPC                                   2.432501      2.431530      0.005439      0.007671
+Cache references / element            0.376616      0.376611      0.000043      0.000029
+Cache misses / element                0.055862      0.056587      0.004416      0.008363
+Cache miss rate (%)                  14.832981     15.025212      1.171466      2.219291
+Correctness: PASS (600 checksums)
+
+Performance changes:
+Time (ms)                       : 12.369110 -> 12.345468 (-0.19%)
+Cycles / element                : 17.694105 -> 17.679055 (-0.09%)
+Instructions / element          : 43.004338 -> 43.004325 (-0.00%)
+IPC                             : 2.430433 -> 2.432501 (+0.09%)
+Cache references / element      : 0.376617 -> 0.376616 (-0.00%)
+Cache misses / element          : 0.054196 -> 0.055862 (+3.07%)
+Cache miss rate (%)             : 14.389317 -> 14.832981 (+3.08%)
+
+Paired statistical analysis:
+Overall speedup: 1.001915x
+Median paired speedup: 1.000321x
+After faster: 6/10
+After slower: 4/10
+Mean time saved: 0.001591 ms
+95% CI: [-0.022165, 0.025347] ms
+Sign test p-value: 0.753906
+Significant at alpha=0.05: False
+
+Absolute counter reductions:
+Instructions / element          : 0.000014
+Cycles / element                : 0.015050
+Cache references / element      : 0.000001
+Cache misses / element          : -0.001666
+Estimated instructions saved per repetition: 14.35
+
+======================================================================
+SUPPLEMENTARY WHOLE-PROCESS COUNTERS
+======================================================================
+
+before
+  cache-misses:u          : 1,055,821
+  cache-references:u      : 7,918,719
+  cycles:u                : 372,471,927
+  instructions:u          : 903,739,481
+  IPC: 2.426329
+  Cache miss rate: 13.333230%
+
+after
+  cache-misses:u          : 1,055,197
+  cache-references:u      : 7,917,997
+  cycles:u                : 372,323,592
+  instructions:u          : 903,739,205
+  IPC: 2.427295
+  Cache miss rate: 13.326565%
+
+======================================================================
+VALIDATION SUMMARY
+======================================================================
+Expected checksum: 213908130
+All checksum validations passed.
+Element-wise validation: 7/7 input sizes
+Initial correctness checks: 10
+Formal paired experiments: 1200 checksum checks
+Supplementary process experiments: 400 checksum checks
+Minimum scoped event running: 100.00%
+Maximum scoped event running: 100.00%
+Normalization denominator: 20971520
+Declared measurement scope: setup+kernel+cleanup

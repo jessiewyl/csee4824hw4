@@ -1,0 +1,561 @@
+include/../../include/perf_control.hpp:28:33: missed: statement clobbers memory: close (_1);
+include/../../include/perf_control.hpp:29:29: missed: statement clobbers memory: close (_2);
+include/../../include/perf_control.hpp:30:5: note: ***** Analysis failed with vector mode V4SI
+include/../../include/perf_control.hpp:30:5: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_5, _8);
+/usr/include/c++/13/bits/basic_string.h:284:7: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:284:7: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+include/../../include/perf_control.hpp:44:29: missed: couldn't vectorize loop
+include/../../include/perf_control.hpp:44:29: missed: not vectorized: control flow in loop.
+include/../../include/perf_control.hpp:46:13: missed: couldn't vectorize loop
+include/../../include/perf_control.hpp:46:13: missed: not vectorized: control flow in loop.
+include/../../include/perf_control.hpp:37:13: missed: couldn't vectorize loop
+include/../../include/perf_control.hpp:37:13: missed: not vectorized: control flow in loop.
+include/../../include/perf_control.hpp:33:10: note: vectorized 0 loops in function.
+include/../../include/perf_control.hpp:33:10: missed: splitting region at control altering definition _68 = __poll_alias (&descriptor, 1, 10000);
+include/../../include/perf_control.hpp:35:39: missed: statement clobbers memory: remaining_24 = strlen (command_23(D));
+include/../../include/perf_control.hpp:37:34: missed: statement clobbers memory: _59 = write (prephitmp_115, command_155, remaining_139);
+include/../../include/perf_control.hpp:39:81: missed: statement clobbers memory: _63 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:39:81: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_63, "perf command write failed");
+include/../../include/perf_control.hpp:39:81: missed: statement clobbers memory: __cxa_throw (_63, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:39:81: missed: statement clobbers memory: __cxa_free_exception (_63);
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: missed: not vectorized: statement can throw an exception: _68 = __poll_alias (&descriptor, 1, 10000);
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: note: ***** Analysis failed with vector mode V4SI
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: missed: splitting region at dominance boundary bb15
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: note: ***** Analysis failed with vector mode VOID
+/usr/include/x86_64-linux-gnu/bits/poll2.h:39:10: missed: splitting region at loop 3 exit at bb17
+include/../../include/perf_control.hpp:47:74: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:47:74: missed: splitting region at control altering definition _69 = __read_alias (_9, &ch, 1);
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: missed: not vectorized: statement can throw an exception: _69 = __read_alias (_9, &ch, 1);
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: note: ***** Analysis failed with vector mode V4SI
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: missed: splitting region at dominance boundary bb23
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: note: ***** Analysis failed with vector mode VOID
+/usr/include/x86_64-linux-gnu/bits/unistd.h:28:10: missed: splitting region at loop 2 exit at bb32
+include/../../include/perf_control.hpp:57:13: note: ***** Analysis failed with vector mode V16QI
+include/../../include/perf_control.hpp:57:13: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+include/../../include/perf_control.hpp:57:13: missed: splitting region at dominance boundary bb30
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _90 = __builtin_memcmp (_102, "ack", 3);
+include/../../include/perf_control.hpp:58:98: missed: statement clobbers memory: _40 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:58:98: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_40, "unexpected perf acknowledgement");
+include/../../include/perf_control.hpp:58:98: missed: not vectorized: statement can throw an exception: __cxa_throw (_40, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:58:98: missed: statement clobbers memory: __cxa_free_exception (_40);
+include/../../include/perf_control.hpp:33:10: missed: not vectorized: statement can throw an exception: resx 10
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_102, _96);
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb40
+include/../../include/perf_control.hpp:56:28: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:56:28: missed: splitting region at loop 2 exit at bb106
+/usr/include/c++/13/bits/new_allocator.h:134:2: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/new_allocator.h:134:2: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/new_allocator.h:134:2: missed: splitting region at dominance boundary bb49
+/usr/include/c++/13/bits/new_allocator.h:134:2: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:134:2: missed: splitting region at dominance boundary bb46
+/usr/include/c++/13/bits/new_allocator.h:134:2: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:134:2: missed: splitting region at dominance boundary bb41
+/usr/include/c++/13/bits/basic_string.tcc:144:27: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("basic_string::_M_create");
+/usr/include/c++/13/bits/basic_string.tcc:144:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.tcc:144:27: missed: splitting region at dominance boundary bb110
+/usr/include/c++/13/bits/basic_string.h:1564:2: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:1564:2: missed: splitting region at dominance boundary bb50
+/usr/include/c++/13/bits/basic_string.h:1564:2: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:1564:2: missed: splitting region at dominance boundary bb55
+/usr/include/c++/13/bits/basic_string.tcc:159:25: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.tcc:159:25: missed: splitting region at control altering definition _144 = operator new (_133);
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: not vectorized: statement can throw an exception: _144 = operator new (_133);
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb57
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb64
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_144, pretmp_137, pretmp_156);
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (pretmp_137, _149);
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: missed: splitting region at dominance boundary bb105
+/usr/include/c++/13/bits/basic_string.h:1072:16: note: ***** Analysis failed with vector mode V16QI
+/usr/include/c++/13/bits/basic_string.h:1072:16: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+/usr/include/c++/13/bits/basic_string.h:1072:16: missed: splitting region at dominance boundary bb53
+/usr/include/c++/13/bits/basic_string.h:1072:16: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:1072:16: missed: splitting region at dominance boundary bb43
+/usr/include/c++/13/bits/new_allocator.h:140:28: missed: not vectorized: statement can throw an exception: std::__throw_bad_alloc ();
+/usr/include/c++/13/bits/new_allocator.h:140:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:140:28: missed: splitting region at dominance boundary bb95
+/usr/include/c++/13/bits/basic_string.h:267:29: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:267:29: missed: splitting region at dominance boundary bb24
+/usr/include/c++/13/bits/basic_string.h:267:29: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:267:29: missed: splitting region at loop 2 exit at bb94
+include/../../include/perf_control.hpp:51:27: note: ***** Analysis failed with vector mode V4SI
+include/../../include/perf_control.hpp:51:27: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+include/../../include/perf_control.hpp:51:27: missed: splitting region at dominance boundary bb26
+include/../../include/perf_control.hpp:51:27: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:51:27: missed: splitting region at dominance boundary bb65
+include/../../include/perf_control.hpp:52:88: missed: statement clobbers memory: _45 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:52:88: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_45, "perf acknowledgement read failed");
+include/../../include/perf_control.hpp:52:88: missed: not vectorized: statement can throw an exception: __cxa_throw (_45, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:52:88: missed: statement clobbers memory: __cxa_free_exception (_45);
+include/../../include/perf_control.hpp:33:10: missed: not vectorized: statement can throw an exception: resx 8
+include/../../include/perf_control.hpp:52:88: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:52:88: missed: splitting region at dominance boundary bb66
+/usr/include/c++/13/bits/basic_string.h:1072:16: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:1072:16: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:1072:16: missed: splitting region at dominance boundary bb67
+include/../../include/perf_control.hpp:51:46: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:51:46: missed: splitting region at loop 2 exit at bb68
+include/../../include/perf_control.hpp:44:32: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:44:32: missed: splitting region at dominance boundary bb84
+include/../../include/perf_control.hpp:63:64: missed: statement clobbers memory: _27 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:63:64: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_27, "invalid perf acknowledgement");
+include/../../include/perf_control.hpp:63:64: missed: not vectorized: statement can throw an exception: __cxa_throw (_27, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:63:64: missed: statement clobbers memory: __cxa_free_exception (_27);
+include/../../include/perf_control.hpp:33:10: missed: not vectorized: statement can throw an exception: resx 13
+include/../../include/perf_control.hpp:63:64: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:63:64: missed: splitting region at dominance boundary bb93
+include/../../include/perf_control.hpp:63:64: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:63:64: missed: splitting region at dominance boundary bb16
+include/../../include/perf_control.hpp:63:64: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:63:64: missed: splitting region at loop 3 exit at bb92
+include/../../include/perf_control.hpp:47:74: note: ***** Analysis failed with vector mode V4SI
+include/../../include/perf_control.hpp:47:74: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+include/../../include/perf_control.hpp:47:74: missed: splitting region at dominance boundary bb18
+include/../../include/perf_control.hpp:47:74: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:47:74: missed: splitting region at dominance boundary bb82
+include/../../include/perf_control.hpp:48:96: missed: statement clobbers memory: _52 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:48:96: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_52, "perf acknowledgement timed out or failed");
+include/../../include/perf_control.hpp:48:96: missed: not vectorized: statement can throw an exception: __cxa_throw (_52, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:48:96: missed: statement clobbers memory: __cxa_free_exception (_52);
+include/../../include/perf_control.hpp:33:10: missed: not vectorized: statement can throw an exception: resx 6
+include/../../include/perf_control.hpp:48:96: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:48:96: missed: splitting region at dominance boundary bb85
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&response);
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb11
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb71
+include/../../include/perf_control.hpp:37:34: note: ***** Analysis failed with vector mode V4SI
+include/../../include/perf_control.hpp:37:34: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+include/../../include/perf_control.hpp:33:10: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: statement clobbers memory: _57 = operator new (_31);
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_57, _34, __pos_19(D));
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_7, __s_28(D), __len2_23(D));
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_11, _9, __how_much_21);
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (pretmp_1, _62);
+/usr/include/c++/13/bits/new_allocator.h:140:28: missed: statement clobbers memory: std::__throw_bad_alloc ();
+/usr/include/c++/13/bits/basic_string.tcc:144:27: missed: statement clobbers memory: std::__throw_length_error ("basic_string::_M_create");
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** The result for vector mode V16QI would be the same
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** Re-trying analysis with vector mode V8QI
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** Analysis failed with vector mode V8QI
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** Re-trying analysis with vector mode V4QI
+/usr/include/c++/13/bits/basic_string.tcc:336:15: note: ***** Analysis failed with vector mode V4QI
+/usr/include/c++/13/bits/basic_string.tcc:424:17: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_mutate (this_1(D), _2, 0, __s_5(D), __n_4(D));
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_16, __s_5(D), __n_4(D));
+/usr/include/c++/13/bits/basic_string.h:400:24: missed: statement clobbers memory: std::__throw_length_error ("basic_string::append");
+/usr/include/c++/13/bits/basic_string.h:400:24: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:400:24: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+include/../../include/runner.hpp:22:9: missed: couldn't vectorize loop
+include/../../include/runner.hpp:22:9: missed: not vectorized: control flow in loop.
+include/../../include/runner.hpp:19:16: note: vectorized 0 loops in function.
+include/../../include/runner.hpp:19:16: missed: splitting region at control altering definition _155 = operator new (_121);
+/usr/include/c++/13/bits/char_traits.h:399:25: missed: statement clobbers memory: _107 = __builtin_strlen (_4);
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: statement clobbers memory: _129 = operator new (_123);
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_306, _4, _107);
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _104 = __builtin_memcmp (_122, "--help", 6);
+/usr/include/c++/13/bits/char_traits.h:399:25: missed: statement clobbers memory: _133 = __builtin_strlen (_8);
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: not vectorized: statement can throw an exception: _155 = operator new (_121);
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb25
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb29
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: missed: splitting region at dominance boundary bb30
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_132, _8, _133);
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at loop 1 exit at bb162
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb81
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at loop 1 exit at bb167
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _204 = __builtin_memcmp (_237, "--distribution", 14);
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb82
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at loop 1 exit at bb170
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb85
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at loop 1 exit at bb172
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _214 = __builtin_memcmp (_169, "regular", 7);
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb83
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at loop 1 exit at bb169
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _209 = __builtin_memcmp (_225, "random", 6);
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb86
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb87
+include/../../include/runner.hpp:33:105: missed: statement clobbers memory: _60 = __cxa_allocate_exception (16);
+include/../../include/runner.hpp:33:105: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_60, "invalid distribution");
+include/../../include/runner.hpp:33:105: missed: not vectorized: statement can throw an exception: __cxa_throw (_60, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/runner.hpp:33:105: missed: statement clobbers memory: __cxa_free_exception (_60);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 16
+include/../../include/runner.hpp:33:105: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:33:105: missed: splitting region at dominance boundary bb50
+include/../../include/runner.hpp:34:22: note: ***** Analysis failed with vector mode V16QI
+include/../../include/runner.hpp:34:22: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+include/../../include/runner.hpp:34:22: missed: splitting region at loop 1 exit at bb161
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _172 = __builtin_memcmp (_135, "--repeats", 9);
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _188 = __builtin_memcmp (_135, "--threads", 9);
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb67
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at loop 1 exit at bb164
+/usr/include/c++/13/ext/string_conversions.h:82:34: missed: statement clobbers memory: _192 = strtol (_67, &__endptr, 10);
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb163
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb71
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb68
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoi");
+/usr/include/c++/13/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb77
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoi");
+/usr/include/c++/13/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb51
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 39
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Analysis failed with vector mode V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: missed: splitting region at loop 1 exit at bb158
+/usr/include/c++/13/ext/string_conversions.h:82:34: missed: statement clobbers memory: _176 = strtol (_43, &__endptr, 10);
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb157
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb55
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at dominance boundary bb52
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoi");
+/usr/include/c++/13/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb61
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoi");
+/usr/include/c++/13/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb31
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 38
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Analysis failed with vector mode V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: missed: splitting region at loop 1 exit at bb152
+/usr/include/c++/13/bits/char_traits.h:389:25: missed: statement clobbers memory: _159 = __builtin_memcmp (_245, "--n", 3);
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at dominance boundary bb90
+/usr/include/c++/13/bits/basic_string.h:3731:9: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3731:9: missed: splitting region at control altering definition _246 = operator new (_240);
+include/../../include/runner.hpp:35:65: missed: statement clobbers memory: _48 = __cxa_allocate_exception (16);
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: not vectorized: statement can throw an exception: _246 = operator new (_240);
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb98
+/usr/include/c++/13/bits/new_allocator.h:151:48: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: splitting region at dominance boundary bb94
+/usr/include/c++/13/bits/char_traits.h:435:49: missed: statement clobbers memory: __builtin_memcpy (_246, _232, _231);
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_232, _251);
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:250:31: missed: splitting region at dominance boundary bb92
+/usr/include/c++/13/bits/new_allocator.h:140:28: missed: not vectorized: statement can throw an exception: std::__throw_bad_alloc ();
+/usr/include/c++/13/bits/new_allocator.h:140:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/new_allocator.h:140:28: missed: splitting region at dominance boundary bb105
+/usr/include/c++/13/bits/basic_string.tcc:144:27: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("basic_string::_M_create");
+/usr/include/c++/13/bits/basic_string.tcc:144:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.tcc:144:27: missed: splitting region at dominance boundary bb110
+/usr/include/c++/13/bits/basic_string.h:3538:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::append.isra (&D.153284, "unknown option: ", 16);
+/usr/include/c++/13/bits/basic_string.h:3539:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::append.isra (&D.153284, _99, _100);
+/usr/include/c++/13/bits/basic_string.h:3539:19: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:3539:19: missed: splitting region at dominance boundary bb111
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.153284);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 40
+/usr/include/c++/13/bits/basic_string.h:804:19: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: splitting region at dominance boundary bb135
+include/../../include/runner.hpp:35:65: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_48, &D.153284);
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.153284);
+include/../../include/runner.hpp:35:65: missed: not vectorized: statement can throw an exception: __cxa_throw (_48, &_ZTISt13runtime_error, __dt_comp );
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&D.153284);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 20
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb33
+include/../../include/runner.hpp:35:65: missed: statement clobbers memory: __cxa_free_exception (_48);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 18
+include/../../include/runner.hpp:35:65: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:35:65: missed: splitting region at dominance boundary bb114
+/usr/include/c++/13/ext/string_conversions.h:82:34: missed: statement clobbers memory: _163 = strtoull (_57, &__endptr, 10);
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Analysis failed with vector mode V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/usr/include/c++/13/bits/basic_string.h:223:28: missed: splitting region at loop 1 exit at bb119
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (prephitmp_105, _263);
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (_253, _257);
+include/../../include/runner.hpp:21:23: note: ***** Analysis failed with vector mode V2DI
+include/../../include/runner.hpp:21:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+include/../../include/runner.hpp:21:23: missed: splitting region at dominance boundary bb122
+include/../../include/runner.hpp:37:52: note: ***** Analysis failed with vector mode V2DI
+include/../../include/runner.hpp:37:52: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+include/../../include/runner.hpp:37:52: missed: splitting region at dominance boundary bb120
+include/../../include/runner.hpp:39:12: note: ***** Analysis failed with vector mode V4SI
+include/../../include/runner.hpp:39:12: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+include/../../include/runner.hpp:39:12: missed: splitting region at dominance boundary bb144
+include/../../include/runner.hpp:38:59: missed: statement clobbers memory: _27 = __cxa_allocate_exception (16);
+include/../../include/runner.hpp:38:59: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_27, "dimensions out of range");
+include/../../include/runner.hpp:38:59: missed: statement clobbers memory: __cxa_throw (_27, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/runner.hpp:38:59: missed: statement clobbers memory: __cxa_free_exception (_27);
+include/../../include/runner.hpp:38:59: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:38:59: missed: splitting region at dominance boundary bb39
+include/../../include/runner.hpp:38:59: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:38:59: missed: splitting region at dominance boundary bb37
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: not vectorized: statement can throw an exception: std::__throw_out_of_range ("stoull");
+/usr/include/c++/13/ext/string_conversions.h:88:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:88:27: missed: splitting region at dominance boundary bb45
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: not vectorized: statement can throw an exception: std::__throw_invalid_argument ("stoull");
+/usr/include/c++/13/ext/string_conversions.h:85:31: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:85:31: missed: splitting region at dominance boundary bb154
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 37
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Analysis failed with vector mode V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/c++/13/ext/string_conversions.h:66:41: missed: splitting region at dominance boundary bb153
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:66:41: missed: splitting region at dominance boundary bb35
+/usr/include/c++/13/ext/string_conversions.h:66:41: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ext/string_conversions.h:66:41: missed: splitting region at dominance boundary bb138
+include/../../include/runner.hpp:29:103: missed: statement clobbers memory: _70 = __cxa_allocate_exception (16);
+include/../../include/runner.hpp:29:103: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_70, "invalid n");
+include/../../include/runner.hpp:29:103: missed: not vectorized: statement can throw an exception: __cxa_throw (_70, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/runner.hpp:29:103: missed: statement clobbers memory: __cxa_free_exception (_70);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 14
+include/../../include/runner.hpp:29:103: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:29:103: missed: splitting region at dominance boundary bb20
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&value);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 13
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb16
+/usr/include/c++/13/bits/basic_string.h:646:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/13/bits/basic_string.h:646:28: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:646:28: missed: splitting region at dominance boundary bb13
+include/../../include/runner.hpp:27:73: missed: statement clobbers memory: _80 = __cxa_allocate_exception (16);
+include/../../include/runner.hpp:27:73: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_80, "missing option value");
+include/../../include/runner.hpp:27:73: missed: not vectorized: statement can throw an exception: __cxa_throw (_80, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/runner.hpp:27:73: missed: statement clobbers memory: __cxa_free_exception (_80);
+include/../../include/runner.hpp:19:16: missed: not vectorized: statement can throw an exception: resx 7
+include/../../include/runner.hpp:27:73: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:27:73: missed: splitting region at dominance boundary bb141
+/usr/include/c++/13/ostream:667:18: missed: not vectorized: statement can throw an exception: std::__ostream_insert<char, std::char_traits<char> > (&cout, "--n ELEMENTS --repeats COUNT --distribution random|regular --threads COUNT\n", 75);
+/usr/include/c++/13/ostream:667:18: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/ostream:667:18: missed: splitting region at dominance boundary bb14
+/usr/include/c++/13/bits/basic_string.h:804:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&key);
+/usr/include/c++/13/bits/basic_string.h:804:23: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:804:23: missed: splitting region at dominance boundary bb4
+include/../../include/runner.hpp:25:22: missed: statement clobbers memory: exit (0);
+include/../../include/runner.hpp:25:22: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/basic_string.h:646:28: missed: statement clobbers memory: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/usr/include/c++/13/bits/basic_string.h:646:28: note: ***** Analysis failed with vector mode VOID
+include/../../include/runner.hpp:61:15: missed: couldn't vectorize loop
+include/../../include/runner.hpp:61:15: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+before.cpp:9:35: missed: couldn't vectorize loop
+before.cpp:3:5: missed: not vectorized: unsupported data-type uint64_t
+before.cpp:7:29: missed: couldn't vectorize loop
+before.cpp:3:5: missed: not vectorized: unsupported data-type uint64_t
+/usr/include/c++/13/bits/stl_algobase.h:918:22: missed: couldn't vectorize loop
+/usr/include/c++/13/bits/stl_algobase.h:919:2: missed: not vectorized: more than one data ref in stmt: *__first_71 = MEM[(const struct Record &)_75];
+before.cpp:3:5: note: vectorized 0 loops in function.
+before.cpp:3:5: missed: splitting region at control altering definition _58 = __open_alias (control_51, 524290);
+include/../../include/runner.hpp:59:21: missed: statement clobbers memory: o = lab::options (argc_2(D), argv_3(D)); [return slot optimization]
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: _49 = __atomic_load_1 (&_ZGVZN3lab12perf_controlEvE7control, 2);
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: _50 = __cxa_guard_acquire (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:19:42: missed: statement clobbers memory: control_51 = getenv ("LAB_PERF_CONTROL");
+include/../../include/perf_control.hpp:20:38: missed: statement clobbers memory: ack_52 = getenv ("LAB_PERF_ACK");
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: not vectorized: statement can throw an exception: _58 = __open_alias (control_51, 524290);
+include/../../include/perf_control.hpp:18:19: note: ***** Analysis succeeded with vector mode V4SI
+include/../../include/perf_control.hpp:18:19: note: SLPing BB part
+include/../../include/perf_control.hpp:18:19: note: Costing subgraph: 
+include/../../include/perf_control.hpp:18:19: note: node 0x29c06b48 (max_nunits=2, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: op template: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 0 control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 1 control.ack_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	children 0x29c06bc8
+include/../../include/perf_control.hpp:18:19: note: node (constant) 0x29c06bc8 (max_nunits=1, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: 	{ -1, -1 }
+include/../../include/perf_control.hpp:18:19: note: Cost model analysis: 
+include/../../include/perf_control.hpp:18:19: note: Cost model analysis for part in loop 1:
+  Vector cost: 24
+  Scalar cost: 24
+include/../../include/perf_control.hpp:18:19: note: Basic block will be vectorized using SLP
+include/../../include/perf_control.hpp:18:19: note: Vectorizing SLP tree:
+include/../../include/perf_control.hpp:18:19: note: node 0x29c06b48 (max_nunits=2, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: op template: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 0 control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 1 control.ack_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	children 0x29c06bc8
+include/../../include/perf_control.hpp:18:19: note: node (constant) 0x29c06bc8 (max_nunits=1, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: 	{ -1, -1 }
+include/../../include/perf_control.hpp:18:19: note: ------>vectorizing SLP node starting from: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: vect_is_simple_use: operand -1, type of def: constant
+include/../../include/perf_control.hpp:18:19: note: transform store. ncopies = 1
+include/../../include/perf_control.hpp:18:19: note: create vector_type-pointer variable to type: vector(2) int  vectorizing a pointer ref: control.control_
+include/../../include/perf_control.hpp:18:19: note: created &control
+include/../../include/perf_control.hpp:18:19: note: add new stmt: MEM <vector(2) int> [(int *)&control] = { -1, -1 };
+include/../../include/perf_control.hpp:18:19: note: vectorizing stmts using SLP.
+include/../../include/perf_control.hpp:18:19: optimized: basic block part vectorized using 16 byte vectors
+include/../../include/perf_control.hpp:18:19: note: ***** The result for vector mode V16QI would be the same
+include/../../include/perf_control.hpp:18:19: missed: splitting region at dominance boundary bb12
+include/../../include/perf_control.hpp:18:19: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:18:19: missed: splitting region at control altering definition _59 = __open_alias (ack_52, 524290);
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: not vectorized: statement can throw an exception: _59 = __open_alias (ack_52, 524290);
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Analysis failed with vector mode V4SI
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: splitting region at dominance boundary bb14
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: splitting region at loop 1 exit at bb15
+before.cpp:3:5: note: ***** Analysis failed with vector mode V4SI
+before.cpp:3:5: note: ***** The result for vector mode V16QI would be the same
+before.cpp:3:5: note: ***** Re-trying analysis with vector mode V8QI
+before.cpp:3:5: note: ***** Analysis failed with vector mode V8QI
+before.cpp:3:5: note: ***** Re-trying analysis with vector mode V4QI
+before.cpp:3:5: note: ***** Analysis failed with vector mode V4QI
+before.cpp:3:5: missed: splitting region at dominance boundary bb8
+include/../../include/perf_control.hpp:25:96: missed: statement clobbers memory: _61 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:25:96: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_61, "cannot open perf control pipes");
+include/../../include/perf_control.hpp:25:96: missed: statement clobbers memory: __cxa_free_exception (_61);
+before.cpp:3:5: missed: not vectorized: statement can throw an exception: resx 2
+include/../../include/perf_control.hpp:25:96: missed: not vectorized: statement can throw an exception: __cxa_throw (_61, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:25:96: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:25:96: missed: splitting region at dominance boundary bb26
+include/../../include/perf_control.hpp:22:91: missed: statement clobbers memory: _57 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:22:91: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_57, "both perf pipe paths are required");
+include/../../include/perf_control.hpp:22:91: missed: statement clobbers memory: __cxa_free_exception (_57);
+before.cpp:3:5: missed: not vectorized: statement can throw an exception: resx 3
+include/../../include/perf_control.hpp:22:91: missed: not vectorized: statement can throw an exception: __cxa_throw (_57, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:22:91: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:22:91: missed: splitting region at dominance boundary bb18
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxa_guard_abort (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:66:57: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:66:57: missed: splitting region at dominance boundary bb24
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxxabiv1::__cxa_atexit (__dt_comp , &control, &__dso_handle);
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxa_guard_release (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:66:57: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:66:57: missed: splitting region at control altering definition _106 = __open_alias (control_99, 524290);
+include/../../include/runner.hpp:49:27: missed: statement clobbers memory: lab::PerfControl::command (&control, "enable\n");
+include/../../include/runner.hpp:50:22: missed: statement clobbers memory: D.190094 = std::chrono::_V2::steady_clock::now ();
+/usr/include/c++/13/bits/new_allocator.h:151:48: missed: statement clobbers memory: _75 = operator new (_74);
+/usr/include/c++/13/bits/stl_algobase.h:919:2: missed: not vectorized: more than one data ref in stmt: *__first_71 = MEM[(const struct Record &)_75];
+/usr/include/c++/13/bits/new_allocator.h:172:26: missed: statement clobbers memory: operator delete (iftmp.62_162, _82);
+include/../../include/runner.hpp:53:78: missed: statement clobbers memory: D.190038 = std::chrono::_V2::steady_clock::now ();
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: _97 = __atomic_load_1 (&_ZGVZN3lab12perf_controlEvE7control, 2);
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: _98 = __cxa_guard_acquire (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:19:42: missed: statement clobbers memory: control_99 = getenv ("LAB_PERF_CONTROL");
+include/../../include/perf_control.hpp:20:38: missed: statement clobbers memory: ack_100 = getenv ("LAB_PERF_ACK");
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: not vectorized: statement can throw an exception: _106 = __open_alias (control_99, 524290);
+include/../../include/perf_control.hpp:18:19: note: ***** Analysis succeeded with vector mode V2DI
+include/../../include/perf_control.hpp:18:19: note: SLPing BB part
+include/../../include/perf_control.hpp:18:19: note: Costing subgraph: 
+include/../../include/perf_control.hpp:18:19: note: node 0x29c06b48 (max_nunits=2, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: op template: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 0 control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 1 control.ack_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	children 0x29c06dc8
+include/../../include/perf_control.hpp:18:19: note: node (constant) 0x29c06dc8 (max_nunits=1, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: 	{ -1, -1 }
+include/../../include/perf_control.hpp:18:19: note: Cost model analysis: 
+include/../../include/perf_control.hpp:18:19: note: Cost model analysis for part in loop 1:
+  Vector cost: 24
+  Scalar cost: 24
+include/../../include/perf_control.hpp:18:19: note: Basic block will be vectorized using SLP
+include/../../include/perf_control.hpp:18:19: note: Vectorizing SLP tree:
+include/../../include/perf_control.hpp:18:19: note: node 0x29c06b48 (max_nunits=2, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: op template: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 0 control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	stmt 1 control.ack_ = -1;
+include/../../include/perf_control.hpp:18:19: note: 	children 0x29c06dc8
+include/../../include/perf_control.hpp:18:19: note: node (constant) 0x29c06dc8 (max_nunits=1, refcnt=1) vector(2) int
+include/../../include/perf_control.hpp:18:19: note: 	{ -1, -1 }
+include/../../include/perf_control.hpp:18:19: note: ------>vectorizing SLP node starting from: control.control_ = -1;
+include/../../include/perf_control.hpp:18:19: note: vect_is_simple_use: operand -1, type of def: constant
+include/../../include/perf_control.hpp:18:19: note: transform store. ncopies = 1
+include/../../include/perf_control.hpp:18:19: note: create vector_type-pointer variable to type: vector(2) int  vectorizing a pointer ref: control.control_
+include/../../include/perf_control.hpp:18:19: note: created &control
+include/../../include/perf_control.hpp:18:19: note: add new stmt: MEM <vector(2) int> [(int *)&control] = { -1, -1 };
+include/../../include/perf_control.hpp:18:19: note: vectorizing stmts using SLP.
+include/../../include/perf_control.hpp:18:19: optimized: basic block part vectorized using 16 byte vectors
+include/../../include/perf_control.hpp:18:19: note: ***** The result for vector mode V16QI would be the same
+include/../../include/perf_control.hpp:18:19: missed: splitting region at dominance boundary bb47
+include/../../include/perf_control.hpp:18:19: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:18:19: missed: splitting region at control altering definition _107 = __open_alias (ack_100, 524290);
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: not vectorized: statement can throw an exception: _107 = __open_alias (ack_100, 524290);
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Analysis failed with vector mode V4SI
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: splitting region at dominance boundary bb49
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: note: ***** Analysis failed with vector mode VOID
+/usr/include/x86_64-linux-gnu/bits/fcntl2.h:53:27: missed: splitting region at loop 1 exit at bb50
+before.cpp:3:5: note: ***** Analysis failed with vector mode V4SI
+before.cpp:3:5: note: ***** The result for vector mode V16QI would be the same
+before.cpp:3:5: note: ***** Re-trying analysis with vector mode V8QI
+before.cpp:3:5: note: ***** Analysis failed with vector mode V8QI
+before.cpp:3:5: note: ***** Re-trying analysis with vector mode V4QI
+before.cpp:3:5: note: ***** Analysis failed with vector mode V4QI
+before.cpp:3:5: missed: splitting region at dominance boundary bb43
+include/../../include/perf_control.hpp:25:96: missed: statement clobbers memory: _109 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:25:96: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_109, "cannot open perf control pipes");
+include/../../include/perf_control.hpp:25:96: missed: statement clobbers memory: __cxa_free_exception (_109);
+before.cpp:3:5: missed: not vectorized: statement can throw an exception: resx 5
+include/../../include/perf_control.hpp:25:96: missed: not vectorized: statement can throw an exception: __cxa_throw (_109, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:25:96: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:25:96: missed: splitting region at dominance boundary bb61
+include/../../include/perf_control.hpp:22:91: missed: statement clobbers memory: _105 = __cxa_allocate_exception (16);
+include/../../include/perf_control.hpp:22:91: missed: not vectorized: statement can throw an exception: std::runtime_error::runtime_error (_105, "both perf pipe paths are required");
+include/../../include/perf_control.hpp:22:91: missed: statement clobbers memory: __cxa_free_exception (_105);
+before.cpp:3:5: missed: not vectorized: statement can throw an exception: resx 6
+include/../../include/perf_control.hpp:22:91: missed: not vectorized: statement can throw an exception: __cxa_throw (_105, &_ZTISt13runtime_error, __dt_comp );
+include/../../include/perf_control.hpp:22:91: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:22:91: missed: splitting region at dominance boundary bb53
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxa_guard_abort (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:66:57: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:66:57: missed: splitting region at dominance boundary bb59
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxxabiv1::__cxa_atexit (__dt_comp , &control, &__dso_handle);
+include/../../include/perf_control.hpp:66:57: missed: statement clobbers memory: __cxa_guard_release (&_ZGVZN3lab12perf_controlEvE7control);
+include/../../include/perf_control.hpp:66:57: note: ***** Analysis failed with vector mode VOID
+include/../../include/perf_control.hpp:66:57: missed: splitting region at dominance boundary bb3
+include/../../include/runner.hpp:54:27: missed: statement clobbers memory: lab::PerfControl::command (&control, "disable\n");
+include/../../include/runner.hpp:55:14: missed: not vectorized: volatile type: observed ={v} sum_118;
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cout, "scope=", 6);
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cout, "setup+kernel+cleanup", 20);
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (&cout, " rep=", 5);
+include/../../include/runner.hpp:56:57: missed: statement clobbers memory: _17 = std::basic_ostream<char>::operator<< (&cout, r_80);
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_17, " n=", 3);
+/usr/include/c++/13/ostream:173:25: missed: statement clobbers memory: _18 = std::basic_ostream<char>::_M_insert<long unsigned int> (_17, _11);
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_18, " ns=", 4);
+/usr/include/c++/13/ostream:169:25: missed: statement clobbers memory: _19 = std::basic_ostream<char>::_M_insert<long int> (_18, _14);
+/usr/include/c++/13/ostream:667:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_19, " checksum=", 10);
+/usr/include/c++/13/ostream:173:25: missed: statement clobbers memory: _20 = std::basic_ostream<char>::_M_insert<long unsigned int> (_19, sum_118);
+/usr/include/c++/13/ostream:574:16: missed: statement clobbers memory: std::basic_ostream<char>::put (_20, 10);
+/usr/include/c++/13/ostream:573:25: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_20, &__c, 1);
+include/../../include/runner.hpp:60:23: note: ***** Analysis failed with vector mode V16QI
+include/../../include/runner.hpp:60:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+include/../../include/runner.hpp:60:23: missed: splitting region at dominance boundary bb68
+before.cpp:3:5: note: ***** Analysis failed with vector mode VOID
+before.cpp:3:5: missed: splitting region at dominance boundary bb69
+before.cpp:3:5: note: ***** Analysis failed with vector mode VOID
+before.cpp:3:5: missed: splitting region at dominance boundary bb70
+before.cpp:3:5: note: ***** Analysis failed with vector mode VOID
+before.cpp:3:5: missed: splitting region at dominance boundary bb27
+before.cpp:3:5: note: ***** Analysis failed with vector mode VOID
+/usr/include/c++/13/bits/stl_vector.h:1910:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+/usr/include/c++/13/bits/stl_vector.h:1910:24: note: ***** Analysis failed with vector mode VOID

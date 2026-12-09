@@ -1,0 +1,332 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 5K of event 'cycles:u'
+# Event count (approx.): 9195438856
+#
+# Children      Self  Command  Shared Object         Symbol                                                                                                                                                                              
+# ........  ........  .......  ....................  ....................................................................................................................................................................................
+#
+    99.98%     0.00%  before   before                [.] _start
+            |
+            ---_start
+               __libc_start_main
+               0x7866f7e2a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--77.10%--operator() (inlined)
+               |          |          
+               |          |--34.46%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               |          |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               |          |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          |          
+               |          |           --18.05%--0xffffffff92400ba0
+               |          |          
+               |           --12.92%--lab::random() (inlined)
+               |          
+                --22.83%--main
+
+    99.98%    81.78%  before   before                [.] main
+            |          
+            |--81.78%--_start
+            |          __libc_start_main
+            |          0x7866f7e2a1c9
+            |          main
+            |          run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+            |          |          
+            |          |--58.95%--operator() (inlined)
+            |          |          |          
+            |          |          |--16.36%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+            |          |          |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+            |          |          |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+            |          |          |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+            |          |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+            |          |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+            |          |          |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+            |          |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+            |          |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+            |          |          |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+            |          |          |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+            |          |          |          
+            |          |           --12.87%--lab::random() (inlined)
+            |          |          
+            |           --22.83%--main
+            |          
+             --18.20%--main
+                       run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+                       |          
+                        --18.15%--operator() (inlined)
+                                  |          
+                                   --18.10%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+                                             std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+                                             Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+                                             Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+                                             Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+                                             Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+                                             Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+                                             Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+                                             Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+                                             void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+                                             __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+                                             |          
+                                              --18.05%--0xffffffff92400ba0
+
+    99.98%     0.00%  before   libc.so.6             [.] __libc_start_main
+            |
+            ---__libc_start_main
+               0x7866f7e2a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--77.10%--operator() (inlined)
+               |          |          
+               |          |--34.46%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               |          |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               |          |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          |          
+               |          |           --18.05%--0xffffffff92400ba0
+               |          |          
+               |           --12.92%--lab::random() (inlined)
+               |          
+                --22.83%--main
+
+    99.98%     0.00%  before   libc.so.6             [.] 0x00007866f7e2a1c9
+            |
+            ---0x7866f7e2a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--77.10%--operator() (inlined)
+               |          |          
+               |          |--34.46%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               |          |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               |          |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          |          
+               |          |           --18.05%--0xffffffff92400ba0
+               |          |          
+               |           --12.92%--lab::random() (inlined)
+               |          
+                --22.83%--main
+
+    99.98%     0.00%  before   before                [.] run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+            |
+            ---run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--77.10%--operator() (inlined)
+               |          |          
+               |          |--34.46%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               |          |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               |          |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          |          
+               |          |           --18.05%--0xffffffff92400ba0
+               |          |          
+               |           --12.92%--lab::random() (inlined)
+               |          
+                --22.83%--main
+
+    77.10%     0.00%  before   before                [.] operator() (inlined)
+            |
+            ---operator() (inlined)
+               |          
+               |--34.46%--std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               |          std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               |          Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               |          Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               |          Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               |          void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          |          
+               |           --18.05%--0xffffffff92400ba0
+               |          
+                --12.92%--lab::random() (inlined)
+
+    34.46%     0.00%  before   before                [.] std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+            |
+            ---std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+            |
+            ---std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+            |
+            ---Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+            |
+            ---Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+            |
+            ---Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+            |
+            ---Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+            |
+            ---Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+            |
+            ---void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    34.46%     0.00%  before   before                [.] __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+            |
+            ---__gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               |          
+                --18.05%--0xffffffff92400ba0
+
+    18.05%    18.05%  before   [unknown]             [k] 0xffffffff92400ba0
+            |
+            ---_start
+               __libc_start_main
+               0x7866f7e2a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               operator() (inlined)
+               std::vector<Record, std::allocator<Record> >::vector(unsigned long, std::allocator<Record> const&) (inlined)
+               std::vector<Record, std::allocator<Record> >::_M_default_initialize(unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_a<Record*, unsigned long, Record>(Record*, unsigned long, std::allocator<Record>&) (inlined)
+               Record* std::__uninitialized_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::__uninitialized_default_n_1<true>::__uninit_default_n<Record*, unsigned long>(Record*, unsigned long) (inlined)
+               Record* std::fill_n<Record*, unsigned long, Record>(Record*, unsigned long, Record const&) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               Record* std::__fill_n_a<Record*, unsigned long, Record>(Record*, unsigned long, Record const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               __gnu_cxx::__enable_if<!std::__is_scalar<Record>::__value, void>::__type std::__fill_a1<Record*, Record>(Record*, Record*, Record const&) (inlined)
+               0xffffffff92400ba0
+
+    12.92%     0.00%  before   before                [.] lab::random() (inlined)
+            |
+            ---lab::random() (inlined)
+
+     0.10%     0.10%  before   [unknown]             [k] 0xffffffff92400f30
+     0.05%     0.05%  before   libstdc++.so.6.0.33   [.] std::ostream::operator<<(int)
+     0.05%     0.00%  before   before                [.] lab::result(char const*, int, unsigned long, std::chrono::time_point<std::chrono::_V2::steady_clock, std::chrono::duration<long, std::ratio<1l, 1000000000l> > >, unsigned long) (inlined)
+     0.01%     0.01%  before   ld-linux-x86-64.so.2  [.] 0x0000000000012b9b
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f85a759f
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f858d823
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f858d71e
+     0.01%     0.00%  before   libstdc++.so.6.0.33   [.] 0x00007866f82b750b
+     0.01%     0.00%  before   libstdc++.so.6.0.33   [.] std::ios_base_library_init()
+     0.01%     0.00%  before   libstdc++.so.6.0.33   [.] std::basic_ios<char, std::char_traits<char> >::init(std::basic_streambuf<char, std::char_traits<char> >*)
+     0.01%     0.00%  before   libstdc++.so.6.0.33   [.] std::ios_base::_M_init()
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f859d36d
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f859ab9b
+     0.01%     0.01%  before   ld-linux-x86-64.so.2  [.] 0x000000000000fb4e
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f85a7547
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f85a875d
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f85a6f45
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f85aa788
+     0.01%     0.00%  before   ld-linux-x86-64.so.2  [.] 0x00007866f8597b4e
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

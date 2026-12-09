@@ -1,0 +1,26 @@
+results/formal-20261128-223837/assembly/before-main.txt-46-    277c:	bb 09 00 00 00       	mov    ebx,0x9
+results/formal-20261128-223837/assembly/before-main.txt-47-    2781:	e8 6a 04 00 00       	call   2bf0 <lab::PerfControl::command(char const*)>
+results/formal-20261128-223837/assembly/before-main.txt-48-    2786:	e8 75 fc ff ff       	call   2400 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-223837/assembly/before-main.txt-49-    278b:	31 d2                	xor    edx,edx
+results/formal-20261128-223837/assembly/before-main.txt-50-    278d:	49 89 c4             	mov    r12,rax
+results/formal-20261128-223837/assembly/before-main.txt-51-    2790:	48 85 ed             	test   rbp,rbp
+results/formal-20261128-223837/assembly/before-main.txt-52-    2793:	74 17                	je     27ac <main+0xac>
+results/formal-20261128-223837/assembly/before-main.txt-53-    2795:	0f 1f 00             	nop    DWORD PTR [rax]
+results/formal-20261128-223837/assembly/before-main.txt-54-    2798:	48 89 df             	mov    rdi,rbx
+results/formal-20261128-223837/assembly/before-main.txt-55-    279b:	48 83 c2 01          	add    rdx,0x1
+results/formal-20261128-223837/assembly/before-main.txt:56:    279f:	e8 cc 03 00 00       	call   2b70 <step(unsigned long)>
+results/formal-20261128-223837/assembly/before-main.txt-57-    27a4:	48 89 c3             	mov    rbx,rax
+results/formal-20261128-223837/assembly/before-main.txt-58-    27a7:	48 39 d5             	cmp    rbp,rdx
+results/formal-20261128-223837/assembly/before-main.txt-59-    27aa:	75 ec                	jne    2798 <main+0x98>
+results/formal-20261128-223837/assembly/before-main.txt-60-    27ac:	e8 4f fc ff ff       	call   2400 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-223837/assembly/before-main.txt-61-    27b1:	4c 29 e0             	sub    rax,r12
+results/formal-20261128-223837/assembly/before-main.txt-62-    27b4:	49 89 c6             	mov    r14,rax
+results/formal-20261128-223837/assembly/before-main.txt-63-    27b7:	0f b6 05 aa 39 00 00 	movzx  eax,BYTE PTR [rip+0x39aa]        # 6168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-223837/assembly/before-main.txt-64-    27be:	84 c0                	test   al,al
+results/formal-20261128-223837/assembly/before-main.txt-65-    27c0:	0f 84 4a 01 00 00    	je     2910 <main+0x210>
+results/formal-20261128-223837/assembly/before-main.txt-66-    27c6:	4c 8d 25 73 38 00 00 	lea    r12,[rip+0x3873]        # 6040 <std::cout@GLIBCXX_3.4>
+results/formal-20261128-223837/assembly/before-main.txt-67-    27cd:	48 8d 35 64 19 00 00 	lea    rsi,[rip+0x1964]        # 4138 <_IO_stdin_used+0x138>
+results/formal-20261128-223837/assembly/before-main.txt-68-    27d4:	4c 89 ff             	mov    rdi,r15
+results/formal-20261128-223837/assembly/before-main.txt-69-    27d7:	e8 14 04 00 00       	call   2bf0 <lab::PerfControl::command(char const*)>
+results/formal-20261128-223837/assembly/before-main.txt-70-    27dc:	4c 89 e7             	mov    rdi,r12
+results/formal-20261128-223837/assembly/before-main.txt-71-    27df:	ba 06 00 00 00       	mov    edx,0x6

@@ -1,0 +1,18 @@
+Paired timing differences (ms):
+Trial  1: 0.542319
+Trial  2: 0.599815
+Trial  3: 0.565921
+Trial  4: 0.603993
+Trial  5: 0.602988
+Trial  6: 0.590054
+Trial  7: 0.560935
+Trial  8: 0.607210
+Trial  9: 0.572550
+Trial 10: 0.604747
+
+Faster trials: 10/10
+Mean time saved: 0.585053 ms
+SD of differences: 0.022931 ms
+95% confidence interval: [0.568650, 0.601457] ms
+Sign test p-value: 0.001953
+Statistically significant at alpha=0.05.

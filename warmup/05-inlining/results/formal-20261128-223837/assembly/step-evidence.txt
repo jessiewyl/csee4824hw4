@@ -1,0 +1,16 @@
+779:0000000000002b70 <step(unsigned long)>:
+780-    2b70:	f3 0f 1e fa          	endbr64
+781-    2b74:	48 89 f8             	mov    rax,rdi
+782-    2b77:	48 c1 e0 05          	shl    rax,0x5
+783-    2b7b:	48 01 f8             	add    rax,rdi
+784-    2b7e:	48 c1 ef 07          	shr    rdi,0x7
+785-    2b82:	48 31 f8             	xor    rax,rdi
+786-    2b85:	c3                   	ret
+787-    2b86:	66 2e 0f 1f 84 00 00 00 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+788-
+789-0000000000002b90 <lab::PerfControl::~PerfControl()>:
+790-    2b90:	f3 0f 1e fa          	endbr64
+791-    2b94:	53                   	push   rbx
+792-    2b95:	48 89 fb             	mov    rbx,rdi
+793-    2b98:	8b 3f                	mov    edi,DWORD PTR [rdi]
+794-    2b9a:	85 ff                	test   edi,edi

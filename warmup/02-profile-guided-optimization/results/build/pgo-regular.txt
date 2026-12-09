@@ -1,0 +1,8 @@
+mkdir -p profiles
+rm -f profiles/*.gcda
+g++ -O3 -std=c++20 -Wall -Wextra -g -fprofile-generate=profiles after.cpp -o after
+./after --n 1000000 --repeats 3 --distribution regular
+scope=setup+kernel+cleanup rep=0 n=1000000 ns=15218196 checksum=107700000
+scope=setup+kernel+cleanup rep=1 n=1000000 ns=8653641 checksum=107700000
+scope=setup+kernel+cleanup rep=2 n=1000000 ns=3465104 checksum=107700000
+g++ -O3 -std=c++20 -Wall -Wextra -g -Werror=missing-profile -fprofile-use=profiles after.cpp -o after

@@ -1,0 +1,62 @@
+
+./after:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .plt.sec:
+
+Disassembly of section .text:
+
+0000000000002e60 <kernel(float*, float const*, float const*, unsigned long)>:
+    2e60:	f3 0f 1e fa          	endbr64
+    2e64:	48 85 c9             	test   rcx,rcx
+    2e67:	0f 84 9a 00 00 00    	je     2f07 <kernel(float*, float const*, float const*, unsigned long)+0xa7>
+    2e6d:	48 8d 41 ff          	lea    rax,[rcx-0x1]
+    2e71:	48 83 f8 02          	cmp    rax,0x2
+    2e75:	0f 86 8d 00 00 00    	jbe    2f08 <kernel(float*, float const*, float const*, unsigned long)+0xa8>
+    2e7b:	49 89 c8             	mov    r8,rcx
+    2e7e:	f3 0f 10 0d 7a 24 00 00 	movss  xmm1,DWORD PTR [rip+0x247a]        # 5300 <_IO_stdin_used+0x300>
+    2e86:	31 c0                	xor    eax,eax
+    2e88:	49 c1 e8 02          	shr    r8,0x2
+    2e8c:	49 c1 e0 04          	shl    r8,0x4
+    2e90:	0f c6 c9 00          	shufps xmm1,xmm1,0x0
+    2e94:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2e98:	0f 10 04 02          	movups xmm0,XMMWORD PTR [rdx+rax*1]
+    2e9c:	0f 10 14 06          	movups xmm2,XMMWORD PTR [rsi+rax*1]
+    2ea0:	0f 59 c1             	mulps  xmm0,xmm1
+    2ea3:	0f 58 c2             	addps  xmm0,xmm2
+    2ea6:	0f 11 04 07          	movups XMMWORD PTR [rdi+rax*1],xmm0
+    2eaa:	48 83 c0 10          	add    rax,0x10
+    2eae:	4c 39 c0             	cmp    rax,r8
+    2eb1:	75 e5                	jne    2e98 <kernel(float*, float const*, float const*, unsigned long)+0x38>
+    2eb3:	f6 c1 03             	test   cl,0x3
+    2eb6:	74 4f                	je     2f07 <kernel(float*, float const*, float const*, unsigned long)+0xa7>
+    2eb8:	48 89 c8             	mov    rax,rcx
+    2ebb:	48 83 e0 fc          	and    rax,0xfffffffffffffffc
+    2ebf:	48 29 c1             	sub    rcx,rax
+    2ec2:	48 83 f9 01          	cmp    rcx,0x1
+    2ec6:	74 28                	je     2ef0 <kernel(float*, float const*, float const*, unsigned long)+0x90>
+    2ec8:	f3 0f 7e 0d 30 24 00 00 	movq   xmm1,QWORD PTR [rip+0x2430]        # 5300 <_IO_stdin_used+0x300>
+    2ed0:	f3 0f 7e 04 82       	movq   xmm0,QWORD PTR [rdx+rax*4]
+    2ed5:	0f 59 c1             	mulps  xmm0,xmm1
+    2ed8:	f3 0f 7e 0c 86       	movq   xmm1,QWORD PTR [rsi+rax*4]
+    2edd:	0f 58 c1             	addps  xmm0,xmm1
+    2ee0:	0f 13 04 87          	movlps QWORD PTR [rdi+rax*4],xmm0
+    2ee4:	f6 c1 01             	test   cl,0x1
+    2ee7:	74 1e                	je     2f07 <kernel(float*, float const*, float const*, unsigned long)+0xa7>
+    2ee9:	48 83 e1 fe          	and    rcx,0xfffffffffffffffe
+    2eed:	48 01 c8             	add    rax,rcx
+    2ef0:	f3 0f 10 05 08 24 00 00 	movss  xmm0,DWORD PTR [rip+0x2408]        # 5300 <_IO_stdin_used+0x300>
+    2ef8:	f3 0f 59 04 82       	mulss  xmm0,DWORD PTR [rdx+rax*4]
+    2efd:	f3 0f 58 04 86       	addss  xmm0,DWORD PTR [rsi+rax*4]
+    2f02:	f3 0f 11 04 87       	movss  DWORD PTR [rdi+rax*4],xmm0
+    2f07:	c3                   	ret
+    2f08:	31 c0                	xor    eax,eax
+    2f0a:	eb b3                	jmp    2ebf <kernel(float*, float const*, float const*, unsigned long)+0x5f>
+
+Disassembly of section .fini:

@@ -1,0 +1,31 @@
+results/formal-20261128-203707/assembly/after.txt-679-    29fa:	c3                   	ret
+results/formal-20261128-203707/assembly/after.txt-680-    29fb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+results/formal-20261128-203707/assembly/after.txt:681:    2a00:	8d 34 52             	lea    esi,[rdx+rdx*2]
+results/formal-20261128-203707/assembly/after.txt-682-    2a03:	8d 14 b2             	lea    edx,[rdx+rsi*4]
+results/formal-20261128-203707/assembly/after.txt-683-    2a06:	e9 90 fe ff ff       	jmp    289b <main+0x17b>
+results/formal-20261128-203707/assembly/after.txt-684-    2a0b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+results/formal-20261128-203707/assembly/after.txt-685-    2a10:	be 0a 00 00 00       	mov    esi,0xa
+results/formal-20261128-203707/assembly/after.txt-686-    2a15:	41 83 c4 01          	add    r12d,0x1
+results/formal-20261128-203707/assembly/after.txt-687-    2a19:	e8 72 f8 ff ff       	call   2290 <std::ostream::put(char)@plt>
+results/formal-20261128-203707/assembly/after.txt-688-    2a1e:	8b 44 24 14          	mov    eax,DWORD PTR [rsp+0x14]
+results/formal-20261128-203707/assembly/after.txt-689-    2a22:	41 39 c4             	cmp    r12d,eax
+results/formal-20261128-203707/assembly/after.txt-690-    2a25:	0f 85 4d fd ff ff    	jne    2778 <main+0x58>
+results/formal-20261128-203707/assembly/after.txt-691-    2a2b:	eb a9                	jmp    29d6 <main+0x2b6>
+results/formal-20261128-203707/assembly/after.txt-692-    2a2d:	0f 1f 00             	nop    DWORD PTR [rax]
+results/formal-20261128-203707/assembly/after.txt-693-    2a30:	48 89 c8             	mov    rax,rcx
+--
+results/formal-20261128-203707/assembly/after_wrong.txt-680-    29fa:	c3                   	ret
+results/formal-20261128-203707/assembly/after_wrong.txt-681-    29fb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+results/formal-20261128-203707/assembly/after_wrong.txt:682:    2a00:	8d 34 52             	lea    esi,[rdx+rdx*2]
+results/formal-20261128-203707/assembly/after_wrong.txt-683-    2a03:	8d 14 b2             	lea    edx,[rdx+rsi*4]
+results/formal-20261128-203707/assembly/after_wrong.txt-684-    2a06:	e9 90 fe ff ff       	jmp    289b <main+0x17b>
+results/formal-20261128-203707/assembly/after_wrong.txt-685-    2a0b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+results/formal-20261128-203707/assembly/after_wrong.txt-686-    2a10:	be 0a 00 00 00       	mov    esi,0xa
+results/formal-20261128-203707/assembly/after_wrong.txt-687-    2a15:	41 83 c4 01          	add    r12d,0x1
+results/formal-20261128-203707/assembly/after_wrong.txt-688-    2a19:	e8 72 f8 ff ff       	call   2290 <std::ostream::put(char)@plt>
+results/formal-20261128-203707/assembly/after_wrong.txt-689-    2a1e:	8b 44 24 14          	mov    eax,DWORD PTR [rsp+0x14]
+results/formal-20261128-203707/assembly/after_wrong.txt-690-    2a22:	41 39 c4             	cmp    r12d,eax
+results/formal-20261128-203707/assembly/after_wrong.txt-691-    2a25:	0f 85 4d fd ff ff    	jne    2778 <main+0x58>
+results/formal-20261128-203707/assembly/after_wrong.txt-692-    2a2b:	eb a9                	jmp    29d6 <main+0x2b6>
+results/formal-20261128-203707/assembly/after_wrong.txt-693-    2a2d:	0f 1f 00             	nop    DWORD PTR [rax]
+results/formal-20261128-203707/assembly/after_wrong.txt-694-    2a30:	48 89 c8             	mov    rax,rcx

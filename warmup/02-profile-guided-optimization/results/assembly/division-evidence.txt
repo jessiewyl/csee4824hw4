@@ -1,0 +1,63 @@
+results/assembly/after_random.txt-358-    24c4:	ff 25 ee 3a 00 00    	jmp    QWORD PTR [rip+0x3aee]        # 5fb8 <__cxa_guard_acquire@CXXABI_1.3>
+results/assembly/after_random.txt-359-    24ca:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+results/assembly/after_random.txt-360-
+results/assembly/after_random.txt-361-00000000000024d0 <close@plt>:
+results/assembly/after_random.txt-362-    24d0:	f3 0f 1e fa          	endbr64
+results/assembly/after_random.txt-363-    24d4:	ff 25 e6 3a 00 00    	jmp    QWORD PTR [rip+0x3ae6]        # 5fc0 <close@GLIBC_2.2.5>
+results/assembly/after_random.txt-364-    24da:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+results/assembly/after_random.txt-365-
+results/assembly/after_random.txt-366-Disassembly of section .text:
+results/assembly/after_random.txt-367-
+results/assembly/after_random.txt-368-00000000000024e0 <main.cold>:
+results/assembly/after_random.txt-369-    24e0:	31 c9                	xor    ecx,ecx
+results/assembly/after_random.txt-370-    24e2:	be 64 00 00 00       	mov    esi,0x64
+results/assembly/after_random.txt-371-    24e7:	48 89 c8             	mov    rax,rcx
+results/assembly/after_random.txt-372-    24ea:	31 d2                	xor    edx,edx
+results/assembly/after_random.txt:373:    24ec:	48 f7 f6             	div    rsi
+results/assembly/after_random.txt-374-    24ef:	41 89 54 8d 00       	mov    DWORD PTR [r13+rcx*4+0x0],edx
+results/assembly/after_random.txt-375-    24f4:	48 83 c1 01          	add    rcx,0x1
+results/assembly/after_random.txt-376-    24f8:	49 39 cc             	cmp    r12,rcx
+results/assembly/after_random.txt-377-    24fb:	75 ea                	jne    24e7 <main.cold+0x7>
+results/assembly/after_random.txt-378-    24fd:	e9 ea 04 00 00       	jmp    29ec <main+0x19c>
+results/assembly/after_random.txt-379-    2502:	80 7c 24 1c 00       	cmp    BYTE PTR [rsp+0x1c],0x0
+results/assembly/after_random.txt-380-    2507:	48 8b 15 4a 3c 00 00 	mov    rdx,QWORD PTR [rip+0x3c4a]        # 6158 <lab::state>
+results/assembly/after_random.txt-381-    250e:	48 89 fd             	mov    rbp,rdi
+results/assembly/after_random.txt-382-    2511:	0f 85 1a 04 00 00    	jne    2931 <main+0xe1>
+results/assembly/after_random.txt-383-    2517:	e9 d0 04 00 00       	jmp    29ec <main+0x19c>
+results/assembly/after_random.txt-384-    251c:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+results/assembly/after_random.txt-385-    2521:	64 48 2b 04 25 28 00 00 00 	sub    rax,QWORD PTR fs:0x28
+results/assembly/after_random.txt-386-    252a:	75 1c                	jne    2548 <main.cold+0x68>
+results/assembly/after_random.txt-387-    252c:	48 8d 3d 45 1c 00 00 	lea    rdi,[rip+0x1c45]        # 4178 <_IO_stdin_used+0x178>
+results/assembly/after_random.txt-388-    2533:	e8 d8 fd ff ff       	call   2310 <std::__throw_length_error(char const*)@plt>
+--
+results/assembly/after_regular.txt-376-    250b:	49 b8 eb 11 31 13 bb 49 d0 94 	movabs r8,0x94d049bb133111eb
+results/assembly/after_regular.txt-377-    2515:	bf 64 00 00 00       	mov    edi,0x64
+results/assembly/after_regular.txt-378-    251a:	4d 01 d3             	add    r11,r10
+results/assembly/after_regular.txt-379-    251d:	4c 89 da             	mov    rdx,r11
+results/assembly/after_regular.txt-380-    2520:	48 c1 ea 1e          	shr    rdx,0x1e
+results/assembly/after_regular.txt-381-    2524:	4c 31 da             	xor    rdx,r11
+results/assembly/after_regular.txt-382-    2527:	49 0f af d1          	imul   rdx,r9
+results/assembly/after_regular.txt-383-    252b:	48 89 d0             	mov    rax,rdx
+results/assembly/after_regular.txt-384-    252e:	48 c1 e8 1b          	shr    rax,0x1b
+results/assembly/after_regular.txt-385-    2532:	48 31 d0             	xor    rax,rdx
+results/assembly/after_regular.txt-386-    2535:	49 0f af c0          	imul   rax,r8
+results/assembly/after_regular.txt-387-    2539:	48 89 c2             	mov    rdx,rax
+results/assembly/after_regular.txt-388-    253c:	48 c1 ea 1f          	shr    rdx,0x1f
+results/assembly/after_regular.txt-389-    2540:	48 31 d0             	xor    rax,rdx
+results/assembly/after_regular.txt-390-    2543:	31 d2                	xor    edx,edx
+results/assembly/after_regular.txt:391:    2545:	48 f7 f7             	div    rdi
+results/assembly/after_regular.txt-392-    2548:	89 54 b5 00          	mov    DWORD PTR [rbp+rsi*4+0x0],edx
+results/assembly/after_regular.txt-393-    254c:	48 83 c6 01          	add    rsi,0x1
+results/assembly/after_regular.txt-394-    2550:	49 39 f4             	cmp    r12,rsi
+results/assembly/after_regular.txt-395-    2553:	75 c5                	jne    251a <main.cold+0x3a>
+results/assembly/after_regular.txt-396-    2555:	4c 89 1d fc 3b 00 00 	mov    QWORD PTR [rip+0x3bfc],r11        # 6158 <lab::state>
+results/assembly/after_regular.txt-397-    255c:	e9 45 04 00 00       	jmp    29a6 <main+0x116>
+results/assembly/after_regular.txt-398-    2561:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+results/assembly/after_regular.txt-399-    2566:	64 48 2b 04 25 28 00 00 00 	sub    rax,QWORD PTR fs:0x28
+results/assembly/after_regular.txt-400-    256f:	75 14                	jne    2585 <main.cold+0xa5>
+results/assembly/after_regular.txt-401-    2571:	48 8d 3d 00 1c 00 00 	lea    rdi,[rip+0x1c00]        # 4178 <_IO_stdin_used+0x178>
+results/assembly/after_regular.txt-402-    2578:	e8 93 fd ff ff       	call   2310 <std::__throw_length_error(char const*)@plt>
+results/assembly/after_regular.txt-403-    257d:	45 31 c0             	xor    r8d,r8d
+results/assembly/after_regular.txt-404-    2580:	e9 65 04 00 00       	jmp    29ea <main+0x15a>
+results/assembly/after_regular.txt-405-    2585:	e8 66 fe ff ff       	call   23f0 <__stack_chk_fail@plt>
+results/assembly/after_regular.txt-406-    258a:	45 31 c0             	xor    r8d,r8d

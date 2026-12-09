@@ -1,0 +1,7 @@
+Element-wise PASS: n=1
+Element-wise PASS: n=2
+Element-wise PASS: n=3
+Element-wise PASS: n=4
+Element-wise PASS: n=5
+Element-wise PASS: n=17
+Element-wise PASS: n=1048576

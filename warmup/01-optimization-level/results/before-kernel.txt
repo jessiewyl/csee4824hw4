@@ -1,0 +1,21 @@
+
+before.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <kernel(float*, float const*, float const*, unsigned long)>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	48 85 c9             	test   rcx,rcx
+   7:	74 2b                	je     34 <kernel(float*, float const*, float const*, unsigned long)+0x34>
+   9:	f3 0f 10 0d 00 00 00 00 	movss  xmm1,DWORD PTR [rip+0x0]        # 11 <kernel(float*, float const*, float const*, unsigned long)+0x11>	d: R_X86_64_PC32	.LC0-0x4
+  11:	31 c0                	xor    eax,eax
+  13:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  18:	f3 0f 10 04 82       	movss  xmm0,DWORD PTR [rdx+rax*4]
+  1d:	f3 0f 59 c1          	mulss  xmm0,xmm1
+  21:	f3 0f 58 04 86       	addss  xmm0,DWORD PTR [rsi+rax*4]
+  26:	f3 0f 11 04 87       	movss  DWORD PTR [rdi+rax*4],xmm0
+  2b:	48 83 c0 01          	add    rax,0x1
+  2f:	48 39 c1             	cmp    rcx,rax
+  32:	75 e4                	jne    18 <kernel(float*, float const*, float const*, unsigned long)+0x18>
+  34:	c3                   	ret

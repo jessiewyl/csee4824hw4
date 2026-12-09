@@ -1,0 +1,9 @@
+--- before.cpp	2026-11-28 11:53:27.192477485 -0600
++++ after.cpp	2026-11-28 11:53:27.191477468 -0600
+@@ -1,5 +1,5 @@
+ #include "include/experiment.hpp"
+-__attribute__((noinline)) uint64_t step(uint64_t x) { return (x * 33) ^ (x >> 7); }
++__attribute__((always_inline)) inline uint64_t step(uint64_t x) { return (x * 33) ^ (x >> 7); }
+ int main(int argc, char** argv) {
+     return lab::run(argc, argv, [](const lab::Options& o) -> uint64_t {
+         const size_t n = o.n;

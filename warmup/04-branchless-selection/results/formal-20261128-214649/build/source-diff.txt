@@ -1,0 +1,13 @@
+--- before.cpp	2026-11-28 11:53:27.186477378 -0600
++++ after.cpp	2026-11-28 11:53:27.184477343 -0600
+@@ -6,9 +6,7 @@
+         std::vector<uint32_t> x(n), y(n, uint32_t(n / 2));
+         for (size_t i = 0; i < n; ++i) x[i] = o.random ? uint32_t(lab::random()) : uint32_t(i);
+         uint64_t sum = 0;
+-        for (size_t i = 0; i < n; ++i) {
+-            if (x[i] > y[i]) sum += x[i]; else sum += y[i];
+-        }
++        for (size_t i = 0; i < n; ++i) sum += (x[i] > y[i]) ? x[i] : y[i];
+         return sum;
+     });
+ }

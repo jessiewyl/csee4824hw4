@@ -1,0 +1,486 @@
+ Percent |	Source code & Disassembly of before for cycles:u (3641 samples, percent: local period)
+------------------------------------------------------------------------------------------------------
+         :
+         :
+         :
+         : 3    Disassembly of section .text:
+         :
+         : 5    0000000000002700 <main>:
+         : 6    #include "include/experiment.hpp"
+         :
+         : 8    int main(int argc, char** argv) {
+    0.00 :   2700:   endbr64
+    0.00 :   2704:   push   %r15
+    0.00 :   2706:   mov    %rsi,%rdx
+         : 12   perf_control().command("disable\n");
+         : 13   observed = sum;
+         : 14   std::cout << "scope=" << scope << " rep=" << rep << " n=" << n << " ns=" << ns << " checksum=" << sum << '\n';
+         : 15   }
+         : 16   template<class Function> int run(int argc, char** argv, Function kernel) {
+         : 17   auto o = options(argc, argv);
+    0.00 :   2709:   mov    %edi,%esi
+    0.00 :   270b:   push   %r14
+         : 20   for (int r = 0; r < o.repeats; ++r) {
+    0.00 :   270d:   xor    %r14d,%r14d
+    0.00 :   2710:   push   %r13
+    0.00 :   2712:   push   %r12
+    0.00 :   2714:   push   %rbp
+    0.00 :   2715:   movabs $0x9e3779b97f4a7c15,%rbp
+    0.00 :   271f:   push   %rbx
+    0.00 :   2720:   sub    $0x48,%rsp
+    0.00 :   2724:   mov    %fs:0x28,%rax
+    0.00 :   272d:   mov    %rax,0x38(%rsp)
+    0.00 :   2732:   xor    %eax,%eax
+         : 31   auto o = options(argc, argv);
+    0.00 :   2734:   lea    0x20(%rsp),%rax
+    0.00 :   2739:   mov    %rax,%rdi
+    0.00 :   273c:   call   3450 <lab::options(int, char**)>
+    0.00 :   2741:   mov    0x28(%rsp),%eax
+    0.00 :   2745:   mov    %eax,0x4(%rsp)
+         : 37   for (int r = 0; r < o.repeats; ++r) {
+    0.00 :   2749:   test   %eax,%eax
+    0.00 :   274b:   jle    2a31 <main+0x331>
+    0.00 :   2751:   nopl   0x0(%rax)
+         : 41   state = 314159;
+    0.00 :   2758:   movq   $0x4cb2f,0x39f5(%rip)        # 6158 <lab::state>
+         : 43   response += ch;
+         : 44   }
+         : 45   throw std::runtime_error("invalid perf acknowledgement");
+         : 46   }
+         : 47   };
+         : 48   inline PerfControl& perf_control() { static PerfControl control; return control; }
+    0.00 :   2763:   movzbl 0x39fe(%rip),%eax        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   276a:   test   %al,%al
+    0.00 :   276c:   je     2a80 <main+0x380>
+         : 52   perf_control().command("enable\n");
+    0.00 :   2772:   lea    0x19b7(%rip),%rsi        # 4130 <_IO_stdin_used+0x130>
+    0.00 :   2779:   lea    0x39f0(%rip),%rdi        # 6170 <lab::perf_control()::control>
+    0.00 :   2780:   call   2da0 <lab::PerfControl::command(char const*)>
+         : 56   return Clock::now();
+    0.00 :   2785:   call   2400 <std::chrono::_V2::steady_clock::now()@plt>
+    0.00 :   278a:   mov    0x20(%rsp),%r12
+    0.00 :   278f:   mov    %rax,%r13
+         :
+         : 61   // Called by constructors to check initial size.
+         : 62   static _GLIBCXX20_CONSTEXPR size_type
+         : 63   _S_check_init_len(size_type __n, const allocator_type& __a)
+         : 64   {
+         : 65   if (__n > _S_max_size(_Tp_alloc_type(__a)))
+    0.00 :   2792:   movabs $0xffffffffffffff,%rax
+    0.00 :   279c:   cmp    %r12,%rax
+    0.00 :   279f:   jb     2c11 <main+0x511>
+         : 69   return lab::run(argc, argv, [](const lab::Options& o) -> uint64_t {
+         : 70   const size_t n = o.n;
+         : 71   std::vector<Record> records(n);
+         : 72   for (auto& record : records) record.key = uint32_t(lab::random());
+         : 73   uint64_t sum = 0;
+    0.00 :   27a5:   xor    %ebx,%ebx
+         : 75   return __n != 0 ? _Tr::allocate(_M_impl, __n) : pointer();
+    0.00 :   27a7:   test   %r12,%r12
+    0.00 :   27aa:   je     2914 <main+0x214>
+         : 78   std::align_val_t __al = std::align_val_t(alignof(_Tp));
+         : 79   return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp),
+         : 80   __al));
+         : 81   }
+         : 82   #endif
+         : 83   return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp)));
+    0.00 :   27b0:   mov    %r12,%r15
+    0.00 :   27b3:   shl    $0x7,%r15
+    0.00 :   27b7:   mov    %r15,%rdi
+    0.00 :   27ba:   call   23a0 <operator new(unsigned long)@plt>
+         : 88   // Allow std::_Construct to be used in constant expressions.
+         : 89   std::construct_at(__p, std::forward<_Args>(__args)...);
+         : 90   return;
+         : 91   }
+         : 92   #endif
+         : 93   ::new((void*)__p) _Tp(std::forward<_Args>(__args)...);
+    0.00 :   27bf:   lea    0x8(%rax),%rdi
+    0.00 :   27c3:   mov    %rax,%rcx
+    0.00 :   27c6:   mov    %rax,%r8
+    0.00 :   27c9:   movq   $0x0,(%rax)
+    0.00 :   27d0:   and    $0xfffffffffffffff8,%rdi
+    0.00 :   27d4:   movq   $0x0,0x78(%rax)
+    0.00 :   27dc:   mov    %rbx,%rax
+         : 101  if (__n > 0)
+         : 102  {
+         : 103  typename iterator_traits<_ForwardIterator>::value_type* __val
+         : 104  = std::__addressof(*__first);
+         : 105  std::_Construct(__val);
+         : 106  ++__first;
+    0.00 :   27df:   lea    0x80(%r8),%rdx
+    0.00 :   27e6:   sub    %rdi,%rcx
+    0.00 :   27e9:   sub    $0xffffff80,%ecx
+    0.00 :   27ec:   shr    $0x3,%ecx
+    0.00 :   27ef:   rep stos %rax,%es:(%rdi)
+         : 112  std::random_access_iterator_tag)
+         : 113  {
+         : 114  #if __cplusplus >= 201103L
+         : 115  static_assert(is_integral<_Size>{}, "fill_n must pass integral size");
+         : 116  #endif
+         : 117  if (__n <= 0)
+    0.00 :   27f2:   cmp    $0x1,%r12
+    0.00 :   27f6:   je     2868 <main+0x168>
+         : 120  this->_M_impl._M_end_of_storage = this->_M_impl._M_start + __n;
+    0.00 :   27f8:   lea    (%r8,%r15,1),%rax
+         : 122  for (; __first != __last; ++__first)
+    0.00 :   27fc:   cmp    %rax,%rdx
+    0.00 :   27ff:   je     2860 <main+0x160>
+    0.00 :   2801:   nopl   0x0(%rax)
+         : 126  *__first = __value;
+    0.00 :   2808:   movdqu (%r8),%xmm0
+         : 128  for (; __first != __last; ++__first)
+    0.42 :   280d:   sub    $0xffffffffffffff80,%rdx
+         : 130  *__first = __value;
+    0.00 :   2811:   movups %xmm0,-0x80(%rdx)
+    1.68 :   2815:   movdqu 0x10(%r8),%xmm1
+    0.00 :   281b:   movups %xmm1,-0x70(%rdx)
+    1.22 :   281f:   movdqu 0x20(%r8),%xmm2
+    0.01 :   2825:   movups %xmm2,-0x60(%rdx)
+    1.31 :   2829:   movdqu 0x30(%r8),%xmm3
+    0.01 :   282f:   movups %xmm3,-0x50(%rdx)
+    1.55 :   2833:   movdqu 0x40(%r8),%xmm4
+    0.00 :   2839:   movups %xmm4,-0x40(%rdx)
+    1.18 :   283d:   movdqu 0x50(%r8),%xmm5
+    0.00 :   2843:   movups %xmm5,-0x30(%rdx)
+    1.36 :   2847:   movdqu 0x60(%r8),%xmm6
+    0.00 :   284d:   movups %xmm6,-0x20(%rdx)
+    1.35 :   2851:   movdqu 0x70(%r8),%xmm7
+    5.86 :   2857:   movups %xmm7,-0x10(%rdx)
+         : 146  for (; __first != __last; ++__first)
+    4.06 :   285b:   cmp    %rax,%rdx
+    0.00 :   285e:   jne    2808 <main+0x108>
+    0.00 :   2860:   mov    %rax,%rdx
+    0.00 :   2863:   jmp    286e <main+0x16e>
+    0.00 :   2865:   nopl   (%rax)
+    0.00 :   2868:   mov    $0x80,%r15d
+         : 153  for (auto& record : records) record.key = uint32_t(lab::random());
+    0.00 :   286e:   cmp    %r8,%rdx
+    0.00 :   2871:   je     2c05 <main+0x505>
+    0.00 :   2877:   mov    0x38da(%rip),%r11        # 6158 <lab::state>
+    0.00 :   287e:   mov    %r8,%rcx
+    0.00 :   2881:   mov    %r8,%rdi
+         : 159  x = (x ^ (x >> 30)) * 0xbf58476d1ce4e5b9ULL;
+    0.00 :   2884:   movabs $0xbf58476d1ce4e5b9,%r10
+         : 161  x = (x ^ (x >> 27)) * 0x94d049bb133111ebULL;
+    0.00 :   288e:   movabs $0x94d049bb133111eb,%r9
+    0.00 :   2898:   add    %rbp,%r11
+    0.00 :   289b:   mov    %r11,%rsi
+    0.00 :   289e:   xchg   %ax,%ax
+         : 166  x = (x ^ (x >> 30)) * 0xbf58476d1ce4e5b9ULL;
+    0.00 :   28a0:   mov    %rsi,%rbx
+    1.22 :   28a3:   shr    $0x1e,%rbx
+    0.00 :   28a7:   xor    %rsi,%rbx
+    0.00 :   28aa:   add    %rbp,%rsi
+    0.00 :   28ad:   imul   %r10,%rbx
+         : 172  x = (x ^ (x >> 27)) * 0x94d049bb133111ebULL;
+    1.95 :   28b1:   mov    %rbx,%rax
+    0.00 :   28b4:   shr    $0x1b,%rax
+    0.00 :   28b8:   xor    %rbx,%rax
+    0.23 :   28bb:   imul   %r9,%rax
+         : 177  return x ^ (x >> 31);
+    1.76 :   28bf:   mov    %rax,%rbx
+    0.00 :   28c2:   shr    $0x1f,%rbx
+   10.57 :   28c6:   xor    %rbx,%rax
+    4.34 :   28c9:   mov    %eax,(%rdi)
+   27.92 :   28cb:   mov    %rdi,%rax
+    0.00 :   28ce:   lea    0x80(%rdi),%rdi
+    0.00 :   28d5:   cmp    %rdi,%rdx
+    0.00 :   28d8:   jne    28a0 <main+0x1a0>
+    0.00 :   28da:   sub    %r8,%rdx
+         : 187  uint64_t sum = 0;
+    0.00 :   28dd:   xor    %ebx,%ebx
+    0.00 :   28df:   add    $0xffffffffffffff80,%rdx
+    0.00 :   28e3:   shr    $0x7,%rdx
+    0.00 :   28e7:   imul   %rbp,%rdx
+    0.00 :   28eb:   add    %r11,%rdx
+    0.00 :   28ee:   mov    %rdx,0x3863(%rip)        # 6158 <lab::state>
+         : 194  for (const auto& record : records) sum += record.key;
+    0.00 :   28f5:   nopl   (%rax)
+    0.13 :   28f8:   mov    (%rcx),%edx
+   30.63 :   28fa:   add    %rdx,%rbx
+    0.71 :   28fd:   mov    %rcx,%rdx
+    0.26 :   2900:   sub    $0xffffffffffffff80,%rcx
+    0.26 :   2904:   cmp    %rdx,%rax
+    0.00 :   2907:   jne    28f8 <main+0x1f8>
+         : 202  _GLIBCXX_OPERATOR_DELETE(_GLIBCXX_SIZED_DEALLOC(__p, __n),
+         : 203  std::align_val_t(alignof(_Tp)));
+         : 204  return;
+         : 205  }
+         : 206  #endif
+         : 207  _GLIBCXX_OPERATOR_DELETE(_GLIBCXX_SIZED_DEALLOC(__p, __n));
+    0.00 :   2909:   mov    %r15,%rsi
+    0.00 :   290c:   mov    %r8,%rdi
+    0.00 :   290f:   call   23b0 <operator delete(void*, unsigned long)@plt>
+         : 211  auto ns = std::chrono::duration_cast<std::chrono::nanoseconds>(Clock::now() - start).count();
+    0.00 :   2914:   call   2400 <std::chrono::_V2::steady_clock::now()@plt>
+         : 213  const duration<_Rep2, _Period2>& __rhs)
+         : 214  {
+         : 215  typedef duration<_Rep1, _Period1>                       __dur1;
+         : 216  typedef duration<_Rep2, _Period2>                       __dur2;
+         : 217  typedef typename common_type<__dur1,__dur2>::type       __cd;
+         : 218  return __cd(__cd(__lhs).count() - __cd(__rhs).count());
+    0.00 :   2919:   sub    %r13,%rax
+    0.00 :   291c:   mov    %rax,%r15
+    0.00 :   291f:   movzbl 0x3842(%rip),%eax        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   2926:   test   %al,%al
+    0.00 :   2928:   je     2b40 <main+0x440>
+         : 224  operator<<(basic_ostream<char, _Traits>& __out, const char* __s)
+         : 225  {
+         : 226  if (!__s)
+         : 227  __out.setstate(ios_base::badbit);
+         : 228  else
+         : 229  __ostream_insert(__out, __s,
+    0.00 :   292e:   lea    0x370b(%rip),%r13        # 6040 <std::cout@GLIBCXX_3.4>
+         : 231  perf_control().command("disable\n");
+    0.00 :   2935:   lea    0x17fc(%rip),%rsi        # 4138 <_IO_stdin_used+0x138>
+    0.00 :   293c:   lea    0x382d(%rip),%rdi        # 6170 <lab::perf_control()::control>
+    0.00 :   2943:   call   2da0 <lab::PerfControl::command(char const*)>
+    0.00 :   2948:   mov    %r13,%rdi
+    0.00 :   294b:   mov    $0x6,%edx
+    0.00 :   2950:   lea    0x17ea(%rip),%rsi        # 4141 <_IO_stdin_used+0x141>
+         : 238  observed = sum;
+    0.00 :   2957:   mov    %rbx,0x3802(%rip)        # 6160 <lab::observed>
+    0.00 :   295e:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    0.00 :   2963:   mov    %r13,%rdi
+    0.00 :   2966:   mov    $0x14,%edx
+    0.00 :   296b:   lea    0x17d6(%rip),%rsi        # 4148 <_IO_stdin_used+0x148>
+    0.00 :   2972:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    0.00 :   2977:   mov    $0x5,%edx
+    0.00 :   297c:   mov    %r13,%rdi
+    0.00 :   297f:   lea    0x17d7(%rip),%rsi        # 415d <_IO_stdin_used+0x15d>
+    0.00 :   2986:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+         : 249  std::cout << "scope=" << scope << " rep=" << rep << " n=" << n << " ns=" << ns << " checksum=" << sum << '\n';
+    0.00 :   298b:   mov    %r13,%rdi
+    0.00 :   298e:   mov    %r14d,%esi
+    0.00 :   2991:   call   2470 <std::ostream::operator<<(int)@plt>
+    0.00 :   2996:   mov    $0x3,%edx
+    0.00 :   299b:   lea    0x17c1(%rip),%rsi        # 4163 <_IO_stdin_used+0x163>
+    0.00 :   29a2:   mov    %rax,%r13
+    0.00 :   29a5:   mov    %rax,%rdi
+    0.00 :   29a8:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+         : 258  { return _M_insert(__n); }
+    0.00 :   29ad:   mov    %r12,%rsi
+    0.00 :   29b0:   mov    %r13,%rdi
+    0.00 :   29b3:   call   2330 <std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)@plt>
+         : 262  __ostream_insert(__out, __s,
+    0.00 :   29b8:   mov    $0x4,%edx
+    0.00 :   29bd:   lea    0x17a3(%rip),%rsi        # 4167 <_IO_stdin_used+0x167>
+         : 265  { return _M_insert(__n); }
+    0.00 :   29c4:   mov    %rax,%r12
+         : 267  __ostream_insert(__out, __s,
+    0.00 :   29c7:   mov    %rax,%rdi
+    0.00 :   29ca:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+         : 270  { return _M_insert(__n); }
+    0.00 :   29cf:   mov    %r12,%rdi
+    0.00 :   29d2:   mov    %r15,%rsi
+    0.00 :   29d5:   call   2390 <std::ostream& std::ostream::_M_insert<long>(long)@plt>
+         : 274  __ostream_insert(__out, __s,
+    0.00 :   29da:   mov    $0xa,%edx
+    0.00 :   29df:   lea    0x1786(%rip),%rsi        # 416c <_IO_stdin_used+0x16c>
+         : 277  { return _M_insert(__n); }
+    0.00 :   29e6:   mov    %rax,%r12
+         : 279  __ostream_insert(__out, __s,
+    0.00 :   29e9:   mov    %rax,%rdi
+    0.00 :   29ec:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+         : 282  { return _M_insert(__n); }
+    0.00 :   29f1:   mov    %r12,%rdi
+    0.00 :   29f4:   mov    %rbx,%rsi
+    0.00 :   29f7:   call   2330 <std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)@plt>
+    0.00 :   29fc:   movb   $0xa,0x1f(%rsp)
+    0.00 :   2a01:   mov    %rax,%rdi
+         : 288  if (__out.width() != 0)
+    0.00 :   2a04:   mov    (%rax),%rax
+         : 290  *
+         : 291  *  <em>Minimum field width</em> refers to the number of characters.
+         : 292  */
+         : 293  streamsize
+         : 294  width() const
+         : 295  { return _M_width; }
+    0.00 :   2a07:   mov    -0x18(%rax),%rax
+    0.00 :   2a0b:   cmpq   $0x0,0x10(%rdi,%rax,1)
+    0.00 :   2a11:   je     2a60 <main+0x360>
+         : 299  return __ostream_insert(__out, &__c, 1);
+    0.00 :   2a13:   lea    0x1f(%rsp),%rsi
+    0.00 :   2a18:   mov    $0x1,%edx
+         : 302  for (int r = 0; r < o.repeats; ++r) {
+    0.00 :   2a1d:   add    $0x1,%r14d
+    0.00 :   2a21:   call   23d0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+    0.00 :   2a26:   cmp    %r14d,0x4(%rsp)
+    0.00 :   2a2b:   jne    2758 <main+0x58>
+         : 307  return sum;
+         : 308  });
+         : 309  }
+    0.00 :   2a31:   mov    0x38(%rsp),%rax
+    0.00 :   2a36:   sub    %fs:0x28,%rax
+    0.00 :   2a3f:   jne    2c0c <main+0x50c>
+    0.00 :   2a45:   add    $0x48,%rsp
+    0.00 :   2a49:   xor    %eax,%eax
+    0.00 :   2a4b:   pop    %rbx
+    0.00 :   2a4c:   pop    %rbp
+    0.00 :   2a4d:   pop    %r12
+    0.00 :   2a4f:   pop    %r13
+    0.00 :   2a51:   pop    %r14
+    0.00 :   2a53:   pop    %r15
+    0.00 :   2a55:   ret
+    0.00 :   2a56:   cs nopw 0x0(%rax,%rax,1)
+         : 323  __out.put(__c);
+    0.00 :   2a60:   mov    $0xa,%esi
+    0.00 :   2a65:   add    $0x1,%r14d
+    0.00 :   2a69:   call   2280 <std::ostream::put(char)@plt>
+    0.00 :   2a6e:   mov    0x4(%rsp),%eax
+    0.00 :   2a72:   cmp    %eax,%r14d
+    0.00 :   2a75:   jne    2758 <main+0x58>
+    0.00 :   2a7b:   jmp    2a31 <main+0x331>
+    0.00 :   2a7d:   nopl   (%rax)
+    0.00 :   2a80:   lea    0x36e1(%rip),%rdi        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   2a87:   call   2490 <__cxa_guard_acquire@plt>
+    0.00 :   2a8c:   test   %eax,%eax
+    0.00 :   2a8e:   je     2772 <main+0x72>
+         : 336  PerfControl() {
+    0.00 :   2a94:   lea    0x36d5(%rip),%rax        # 6170 <lab::perf_control()::control>
+         : 338  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2a9b:   lea    0x1670(%rip),%rdi        # 4112 <_IO_stdin_used+0x112>
+         : 340  PerfControl() {
+    0.00 :   2aa2:   movq   $0xffffffffffffffff,(%rax)
+         : 342  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2aa9:   call   23f0 <getenv@plt>
+         : 344  const char* ack = std::getenv("LAB_PERF_ACK");
+    0.00 :   2aae:   lea    0x166e(%rip),%rdi        # 4123 <_IO_stdin_used+0x123>
+         : 346  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2ab5:   mov    %rax,%r12
+         : 348  const char* ack = std::getenv("LAB_PERF_ACK");
+    0.00 :   2ab8:   call   23f0 <getenv@plt>
+    0.00 :   2abd:   mov    %rax,%rbx
+         : 351  if (!control && !ack) return;
+    0.00 :   2ac0:   or     %r12,%rax
+    0.00 :   2ac3:   je     2b0e <main+0x40e>
+         : 354  if (!control || !ack) throw std::runtime_error("both perf pipe paths are required");
+    0.00 :   2ac5:   test   %r12,%r12
+    0.00 :   2ac8:   je     25ce <main.cold+0x88>
+    0.00 :   2ace:   test   %rbx,%rbx
+    0.00 :   2ad1:   je     25ce <main.cold+0x88>
+         : 359  if (__OPEN_NEEDS_MODE (__oflag) && __va_arg_pack_len () < 1)
+         : 360  {
+         : 361  __open_missing_mode ();
+         : 362  return __open_2 (__path, __oflag);
+         : 363  }
+         : 364  return __open_alias (__path, __oflag, __va_arg_pack ());
+    0.00 :   2ad7:   mov    $0x80002,%esi
+    0.00 :   2adc:   mov    %r12,%rdi
+    0.00 :   2adf:   xor    %eax,%eax
+    0.00 :   2ae1:   call   2360 <open@plt>
+         : 369  control_ = open(control, O_RDWR | O_CLOEXEC);
+    0.00 :   2ae6:   lea    0x3683(%rip),%r15        # 6170 <lab::perf_control()::control>
+    0.00 :   2aed:   mov    $0x80002,%esi
+    0.00 :   2af2:   mov    %rbx,%rdi
+    0.00 :   2af5:   mov    %eax,(%r15)
+    0.00 :   2af8:   xor    %eax,%eax
+    0.00 :   2afa:   call   2360 <open@plt>
+         : 376  ack_ = open(ack, O_RDWR | O_CLOEXEC);
+    0.00 :   2aff:   mov    %eax,0x366f(%rip)        # 6174 <lab::perf_control()::control+0x4>
+         : 378  if (control_ < 0 || ack_ < 0) throw std::runtime_error("cannot open perf control pipes");
+    0.00 :   2b05:   or     (%r15),%eax
+    0.00 :   2b08:   js     2546 <main.cold>
+         : 381  inline PerfControl& perf_control() { static PerfControl control; return control; }
+    0.00 :   2b0e:   lea    0x34f3(%rip),%rdx        # 6008 <__dso_handle>
+    0.00 :   2b15:   lea    0x3654(%rip),%rsi        # 6170 <lab::perf_control()::control>
+    0.00 :   2b1c:   lea    0x21d(%rip),%rdi        # 2d40 <lab::PerfControl::~PerfControl()>
+    0.00 :   2b23:   call   2380 <__cxa_atexit@plt>
+    0.00 :   2b28:   lea    0x3639(%rip),%rdi        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   2b2f:   call   2320 <__cxa_guard_release@plt>
+    0.00 :   2b34:   jmp    2772 <main+0x72>
+    0.00 :   2b39:   nopl   0x0(%rax)
+    0.00 :   2b40:   lea    0x3621(%rip),%rdi        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   2b47:   call   2490 <__cxa_guard_acquire@plt>
+    0.00 :   2b4c:   test   %eax,%eax
+    0.00 :   2b4e:   je     292e <main+0x22e>
+         : 394  PerfControl() {
+    0.00 :   2b54:   lea    0x3615(%rip),%rax        # 6170 <lab::perf_control()::control>
+         : 396  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2b5b:   lea    0x15b0(%rip),%rdi        # 4112 <_IO_stdin_used+0x112>
+         : 398  PerfControl() {
+    0.00 :   2b62:   movq   $0xffffffffffffffff,(%rax)
+         : 400  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2b69:   call   23f0 <getenv@plt>
+         : 402  const char* ack = std::getenv("LAB_PERF_ACK");
+    0.00 :   2b6e:   lea    0x15ae(%rip),%rdi        # 4123 <_IO_stdin_used+0x123>
+         : 404  const char* control = std::getenv("LAB_PERF_CONTROL");
+    0.00 :   2b75:   mov    %rax,0x8(%rsp)
+         : 406  const char* ack = std::getenv("LAB_PERF_ACK");
+    0.00 :   2b7a:   call   23f0 <getenv@plt>
+         : 408  if (!control && !ack) return;
+    0.00 :   2b7f:   mov    0x8(%rsp),%rdx
+         : 410  const char* ack = std::getenv("LAB_PERF_ACK");
+    0.00 :   2b84:   mov    %rax,%r13
+         : 412  if (!control && !ack) return;
+    0.00 :   2b87:   or     %rdx,%rax
+    0.00 :   2b8a:   je     2bda <main+0x4da>
+         : 415  if (!control || !ack) throw std::runtime_error("both perf pipe paths are required");
+    0.00 :   2b8c:   test   %rdx,%rdx
+    0.00 :   2b8f:   je     26a6 <main.cold+0x160>
+    0.00 :   2b95:   test   %r13,%r13
+    0.00 :   2b98:   je     26a6 <main.cold+0x160>
+    0.00 :   2b9e:   mov    $0x80002,%esi
+    0.00 :   2ba3:   mov    %rdx,%rdi
+    0.00 :   2ba6:   xor    %eax,%eax
+    0.00 :   2ba8:   call   2360 <open@plt>
+         : 424  control_ = open(control, O_RDWR | O_CLOEXEC);
+    0.00 :   2bad:   lea    0x35bc(%rip),%rcx        # 6170 <lab::perf_control()::control>
+    0.00 :   2bb4:   mov    $0x80002,%esi
+    0.00 :   2bb9:   mov    %r13,%rdi
+    0.00 :   2bbc:   mov    %eax,(%rcx)
+    0.00 :   2bbe:   xor    %eax,%eax
+    0.00 :   2bc0:   call   2360 <open@plt>
+         : 431  if (control_ < 0 || ack_ < 0) throw std::runtime_error("cannot open perf control pipes");
+    0.00 :   2bc5:   lea    0x35a4(%rip),%rcx        # 6170 <lab::perf_control()::control>
+         : 433  ack_ = open(ack, O_RDWR | O_CLOEXEC);
+    0.00 :   2bcc:   mov    %eax,0x35a2(%rip)        # 6174 <lab::perf_control()::control+0x4>
+         : 435  if (control_ < 0 || ack_ < 0) throw std::runtime_error("cannot open perf control pipes");
+    0.00 :   2bd2:   or     (%rcx),%eax
+    0.00 :   2bd4:   js     2610 <main.cold+0xca>
+         : 438  inline PerfControl& perf_control() { static PerfControl control; return control; }
+    0.00 :   2bda:   lea    0x3427(%rip),%rdx        # 6008 <__dso_handle>
+    0.00 :   2be1:   lea    0x3588(%rip),%rsi        # 6170 <lab::perf_control()::control>
+    0.00 :   2be8:   lea    0x151(%rip),%rdi        # 2d40 <lab::PerfControl::~PerfControl()>
+    0.00 :   2bef:   call   2380 <__cxa_atexit@plt>
+    0.00 :   2bf4:   lea    0x356d(%rip),%rdi        # 6168 <guard variable for lab::perf_control()::control>
+    0.00 :   2bfb:   call   2320 <__cxa_guard_release@plt>
+    0.00 :   2c00:   jmp    292e <main+0x22e>
+         : 446  uint64_t sum = 0;
+    0.00 :   2c05:   xor    %ebx,%ebx
+    0.00 :   2c07:   jmp    2909 <main+0x209>
+         : 449  }
+    0.00 :   2c0c:   call   23c0 <__stack_chk_fail@plt>
+         : 451  __throw_length_error(
+    0.00 :   2c11:   mov    0x38(%rsp),%rax
+    0.00 :   2c16:   sub    %fs:0x28,%rax
+    0.00 :   2c1f:   jne    2c2d <main+0x52d>
+    0.00 :   2c21:   lea    0x1698(%rip),%rdi        # 42c0 <_IO_stdin_used+0x2c0>
+    0.00 :   2c28:   call   22f0 <std::__throw_length_error(char const*)@plt>
+    0.00 :   2c2d:   call   23c0 <__stack_chk_fail@plt>
+    0.00 :   2c32:   endbr64
+    0.00 :   2c36:   jmp    258c <main.cold+0x46>
+    0.00 :   2c3b:   endbr64
+    0.00 :   2c3f:   jmp    2693 <main.cold+0x14d>
+ Percent |	Source code & Disassembly of libstdc++.so.6.0.33 for cycles:u (1 samples, percent: local period)
+----------------------------------------------------------------------------------------------------------------
+         :
+         :
+         :
+         : 3      Disassembly of section .text:
+         :
+         : 5      0000000000157600 <std::ostream::operator<<(int)@@GLIBCXX_3.4>:
+    0.00 :   157600: endbr64
+    0.00 :   157604: mov    (%rdi),%rax
+    0.00 :   157607: mov    -0x18(%rax),%rax
+  100.00 :   15760b: mov    0x18(%rdi,%rax,1),%eax
+    0.00 :   15760f: and    $0x4a,%eax
+    0.00 :   157612: cmp    $0x40,%eax
+    0.00 :   157615: je     157628 <std::ostream::operator<<(int)@@GLIBCXX_3.4+0x28>
+    0.00 :   157617: cmp    $0x8,%eax
+    0.00 :   15761a: je     157628 <std::ostream::operator<<(int)@@GLIBCXX_3.4+0x28>
+    0.00 :   15761c: movslq %esi,%rsi
+    0.00 :   15761f: jmp    a24c0 <std::ostream& std::ostream::_M_insert<long>(long)@plt>
+    0.00 :   157624: nopl   0x0(%rax)
+    0.00 :   157628: mov    %esi,%esi
+    0.00 :   15762a: jmp    a24c0 <std::ostream& std::ostream::_M_insert<long>(long)@plt>

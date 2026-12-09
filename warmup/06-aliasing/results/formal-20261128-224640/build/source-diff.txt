@@ -1,0 +1,9 @@
+--- before.cpp	2026-11-28 11:53:27.214477878 -0600
++++ after.cpp	2026-11-28 11:53:27.215477896 -0600
+@@ -1,5 +1,5 @@
+ #include "include/experiment.hpp"
+-__attribute__((noinline)) void kernel(float* dst, const float* a, const float* b, size_t n) {
++__attribute__((noinline)) void kernel(float* __restrict__ dst, const float* __restrict__ a, const float* __restrict__ b, size_t n) {
+     for (size_t i = 0; i < n; ++i) dst[i] = a[i] + 3.0f * b[i];
+ }
+ int main(int argc, char** argv) {

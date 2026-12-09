@@ -1,0 +1,5 @@
+   text	   data	    bss	    dec	    hex	filename
+  13853	    960	    312	  15125	   3b15	before
+  13869	    960	    312	  15141	   3b25	after
+  13853	    960	    312	  15125	   3b15	before_wrong
+  13869	    960	    312	  15141	   3b25	after_wrong

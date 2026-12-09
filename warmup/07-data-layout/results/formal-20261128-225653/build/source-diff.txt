@@ -1,0 +1,16 @@
+--- before.cpp	2026-11-28 11:53:27.244478414 -0600
++++ after.cpp	2026-11-28 11:53:27.244478414 -0600
+@@ -3,10 +3,10 @@
+ int main(int argc, char** argv) {
+     return lab::run(argc, argv, [](const lab::Options& o) -> uint64_t {
+         const size_t n = o.n;
+-        std::vector<Record> records(n);
+-        for (auto& record : records) record.key = uint32_t(lab::random());
++        std::vector<uint32_t> keys(n);
++        for (auto& key : keys) key = uint32_t(lab::random());
+         uint64_t sum = 0;
+-        for (const auto& record : records) sum += record.key;
++        for (auto key : keys) sum += key;
+         return sum;
+     });
+ }

@@ -1,0 +1,84 @@
+0000000000006010 V DW.ref.__gxx_personality_v0
+0000000000005c88 d _DYNAMIC
+0000000000005e98 d _GLOBAL_OFFSET_TABLE_
+0000000000004000 R _IO_stdin_used
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 U _Unwind_Resume@GCC_3.0
+0000000000002b70 T step(unsigned long)
+0000000000006168 u guard variable for lab::perf_control()::control
+0000000000002bf0 W lab::PerfControl::command(char const*)
+0000000000002b90 W lab::PerfControl::~PerfControl()
+0000000000002b90 W lab::PerfControl::~PerfControl()
+0000000000006158 u lab::state
+00000000000032a0 W lab::options(int, char**)
+0000000000006160 u lab::observed
+                 U std::ostream::put(char)@GLIBCXX_3.4
+                 U std::ostream& std::ostream::_M_insert<long>(long)@GLIBCXX_3.4.9
+                 U std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)@GLIBCXX_3.4.9
+                 U std::ostream::operator<<(int)@GLIBCXX_3.4
+                 U std::runtime_error::runtime_error(char const*)@GLIBCXX_3.4.21
+                 U std::runtime_error::runtime_error(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)@GLIBCXX_3.4.21
+                 U std::runtime_error::~runtime_error()@GLIBCXX_3.4
+                 U std::chrono::_V2::steady_clock::now()@GLIBCXX_3.4.19
+0000000000002bc0 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+00000000000024c0 t std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::append(char const*, unsigned long) [clone .isra.0]
+00000000000030f0 W std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long)
+                 U std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@GLIBCXX_3.4.9
+                 U std::__throw_bad_alloc()@GLIBCXX_3.4
+                 U std::__throw_logic_error(char const*)@GLIBCXX_3.4
+                 U std::__throw_length_error(char const*)@GLIBCXX_3.4
+                 U std::__throw_out_of_range(char const*)@GLIBCXX_3.4
+                 U std::ios_base_library_init()@GLIBCXX_3.4.32
+                 U std::__throw_invalid_argument(char const*)@GLIBCXX_3.4
+0000000000006040 B std::cout@GLIBCXX_3.4
+0000000000005c70 V typeinfo for std::runtime_error@GLIBCXX_3.4
+0000000000006170 u lab::perf_control()::control
+                 U operator delete(void*, unsigned long)@CXXABI_1.3.9
+                 U operator new(unsigned long)@GLIBCXX_3.4
+00000000000045bc r __FRAME_END__
+00000000000042c0 r __GNU_EH_FRAME_HDR
+0000000000006018 D __TMC_END__
+000000000000038c r __abi_tag
+0000000000006040 B __bss_start
+                 U __cxa_allocate_exception@CXXABI_1.3
+                 U __cxa_atexit@GLIBC_2.2.5
+                 w __cxa_finalize@GLIBC_2.2.5
+                 U __cxa_free_exception@CXXABI_1.3
+                 U __cxa_guard_abort@CXXABI_1.3
+                 U __cxa_guard_acquire@CXXABI_1.3
+                 U __cxa_guard_release@CXXABI_1.3
+                 U __cxa_throw@CXXABI_1.3
+0000000000006000 D __data_start
+0000000000002b20 t __do_global_dtors_aux
+0000000000005c68 d __do_global_dtors_aux_fini_array_entry
+0000000000006008 D __dso_handle
+                 U __errno_location@GLIBC_2.2.5
+0000000000005c60 d __frame_dummy_init_array_entry
+                 w __gmon_start__
+                 U __gxx_personality_v0@CXXABI_1.3
+                 U __isoc23_strtol@GLIBC_2.38
+                 U __isoc23_strtoull@GLIBC_2.38
+                 U __libc_start_main@GLIBC_2.34
+                 U __stack_chk_fail@GLIBC_2.4
+0000000000006018 D _edata
+0000000000006178 B _end
+0000000000003c88 T _fini
+0000000000002000 T _init
+0000000000002a80 T _start
+                 U close@GLIBC_2.2.5
+0000000000006150 b completed.0
+0000000000006000 W data_start
+0000000000002ab0 t deregister_tm_clones
+                 U exit@GLIBC_2.2.5
+0000000000002b60 t frame_dummy
+                 U getenv@GLIBC_2.2.5
+0000000000002700 T main
+0000000000002546 t main.cold
+                 U memcpy@GLIBC_2.14
+                 U open@GLIBC_2.2.5
+                 U poll@GLIBC_2.2.5
+                 U read@GLIBC_2.2.5
+0000000000002ae0 t register_tm_clones
+                 U strlen@GLIBC_2.2.5
+                 U write@GLIBC_2.2.5

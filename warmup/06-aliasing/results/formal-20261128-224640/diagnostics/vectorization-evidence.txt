@@ -1,0 +1,5 @@
+results/formal-20261128-224640/diagnostics/before-vectorization.txt:5:before.cpp:3:26: optimized: loop vectorized using 16 byte vectors
+results/formal-20261128-224640/diagnostics/before-vectorization.txt:6:before.cpp:3:26: optimized:  loop versioned for vectorization because of possible aliasing
+results/formal-20261128-224640/diagnostics/before-vectorization.txt:7:before.cpp:3:26: optimized: loop vectorized using 8 byte vectors
+results/formal-20261128-224640/diagnostics/after-vectorization.txt:5:after.cpp:3:26: optimized: loop vectorized using 16 byte vectors
+results/formal-20261128-224640/diagnostics/after-vectorization.txt:6:after.cpp:3:26: optimized: loop vectorized using 8 byte vectors

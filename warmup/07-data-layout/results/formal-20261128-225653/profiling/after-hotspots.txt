@@ -1,0 +1,281 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 109  of event 'cycles:u'
+# Event count (approx.): 510017721
+#
+# Children      Self  Command  Shared Object         Symbol                                                                                                                                                                          
+# ........  ........  .......  ....................  ................................................................................................................................................................................
+#
+    99.81%     0.00%  after    after                 [.] _start
+            |
+            ---_start
+               __libc_start_main
+               0x74f6f802a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--92.85%--operator() (inlined)
+               |          |          
+               |          |--58.44%--lab::random() (inlined)
+               |          |          
+               |           --6.36%--std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               |                     std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               |                     unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               |                     void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     0x74f6f819973a
+               |          
+                --6.96%--main
+
+    99.81%     0.00%  after    libc.so.6             [.] __libc_start_main
+            |
+            ---__libc_start_main
+               0x74f6f802a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--92.85%--operator() (inlined)
+               |          |          
+               |          |--58.44%--lab::random() (inlined)
+               |          |          
+               |           --6.36%--std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               |                     std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               |                     unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               |                     void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     0x74f6f819973a
+               |          
+                --6.96%--main
+
+    99.81%     0.00%  after    libc.so.6             [.] 0x000074f6f802a1c9
+            |
+            ---0x74f6f802a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--92.85%--operator() (inlined)
+               |          |          
+               |          |--58.44%--lab::random() (inlined)
+               |          |          
+               |           --6.36%--std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               |                     std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               |                     unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               |                     void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     0x74f6f819973a
+               |          
+                --6.96%--main
+
+    99.81%    93.45%  after    after                 [.] main
+            |          
+            |--93.45%--_start
+            |          __libc_start_main
+            |          0x74f6f802a1c9
+            |          main
+            |          run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+            |          |          
+            |          |--86.49%--operator() (inlined)
+            |          |          |          
+            |          |           --58.44%--lab::random() (inlined)
+            |          |          
+            |           --6.96%--main
+            |          
+             --6.36%--main
+                       run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+                       operator() (inlined)
+                       std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+                       std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+                       unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+                       unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                       unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                       unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                       unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+                       unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+                       void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+                       __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+                       0x74f6f819973a
+
+    99.81%     0.00%  after    after                 [.] run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+            |
+            ---run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               |          
+               |--92.85%--operator() (inlined)
+               |          |          
+               |          |--58.44%--lab::random() (inlined)
+               |          |          
+               |           --6.36%--std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               |                     std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               |                     unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               |                     unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               |                     void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               |                     0x74f6f819973a
+               |          
+                --6.96%--main
+
+    92.85%     0.00%  after    after                 [.] operator() (inlined)
+            |
+            ---operator() (inlined)
+               |          
+               |--58.44%--lab::random() (inlined)
+               |          
+                --6.36%--std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+                          std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+                          unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+                          unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                          unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                          unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+                          unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+                          unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+                          void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+                          __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+                          0x74f6f819973a
+
+    58.44%     0.00%  after    after                 [.] lab::random() (inlined)
+            |
+            ---lab::random() (inlined)
+
+     6.36%     0.00%  after    after                 [.] std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+            |
+            ---std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+            |
+            ---std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+            |
+            ---unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+            |
+            ---unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+            |
+            ---unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+            |
+            ---unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+            |
+            ---unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+            |
+            ---void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    after                 [.] __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+            |
+            ---__gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     6.36%     0.00%  after    libc.so.6             [.] 0x000074f6f819973a
+            |
+            ---0x74f6f819973a
+
+     6.12%     6.12%  after    libc.so.6             [.] 0x000000000019973a
+            |
+            ---_start
+               __libc_start_main
+               0x74f6f802a1c9
+               main
+               run<main(int, char**)::<lambda(const lab::Options&)> > (inlined)
+               operator() (inlined)
+               std::vector<unsigned int, std::allocator<unsigned int> >::vector(unsigned long, std::allocator<unsigned int> const&) (inlined)
+               std::vector<unsigned int, std::allocator<unsigned int> >::_M_default_initialize(unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, std::allocator<unsigned int>&) (inlined)
+               unsigned int* std::__uninitialized_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::__uninitialized_default_n_1<true>::__uninit_default_n<unsigned int*, unsigned long>(unsigned int*, unsigned long) (inlined)
+               unsigned int* std::fill_n<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&) (inlined)
+               unsigned int* std::__fill_n_a<unsigned int*, unsigned long, unsigned int>(unsigned int*, unsigned long, unsigned int const&, std::random_access_iterator_tag) (inlined)
+               void std::__fill_a<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               __gnu_cxx::__enable_if<std::__is_scalar<unsigned int>::__value, void>::__type std::__fill_a1<unsigned int*, unsigned int>(unsigned int*, unsigned int*, unsigned int const&) (inlined)
+               0x74f6f819973a
+
+     0.24%     0.24%  after    [unknown]             [k] 0xffffffff92400ba0
+     0.19%     0.19%  after    ld-linux-x86-64.so.2  [.] 0x000000000000fb11
+     0.19%     0.00%  after    ld-linux-x86-64.so.2  [.] 0x000074f6f8713547
+     0.19%     0.00%  after    ld-linux-x86-64.so.2  [.] 0x000074f6f871475d
+     0.19%     0.00%  after    ld-linux-x86-64.so.2  [.] 0x000074f6f8712f45
+     0.19%     0.00%  after    ld-linux-x86-64.so.2  [.] 0x000074f6f8716788
+     0.19%     0.00%  after    ld-linux-x86-64.so.2  [.] 0x000074f6f8703b11
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

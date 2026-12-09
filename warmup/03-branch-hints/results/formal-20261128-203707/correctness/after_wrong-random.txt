@@ -1,0 +1,5 @@
+scope=setup+kernel+cleanup rep=0 n=1048576 ns=10916137 checksum=1843340241
+scope=setup+kernel+cleanup rep=1 n=1048576 ns=8267193 checksum=1843340241
+scope=setup+kernel+cleanup rep=2 n=1048576 ns=5630641 checksum=1843340241
+scope=setup+kernel+cleanup rep=3 n=1048576 ns=5615154 checksum=1843340241
+scope=setup+kernel+cleanup rep=4 n=1048576 ns=5612195 checksum=1843340241

@@ -1,0 +1,3 @@
+   text	   data	    bss	    dec	    hex	filename
+  14085	    960	    312	  15357	   3bfd	before
+  14277	    960	    312	  15549	   3cbd	after

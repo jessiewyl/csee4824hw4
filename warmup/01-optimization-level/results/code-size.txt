@@ -1,0 +1,5 @@
+   text	   data	    bss	    dec	    hex	filename
+  14499	    960	    312	  15771	   3d9b	before
+  14751	    960	    312	  16023	   3e97	after
+    137	      0	      0	    137	     89	before.o
+    378	      0	      0	    378	    17a	after.o

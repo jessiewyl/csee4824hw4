@@ -1,0 +1,143 @@
+results/formal-20261128-203707/assembly/before.txt-583-    2866:	48 29 c2             	sub    rdx,rax
+results/formal-20261128-203707/assembly/before.txt-584-    2869:	41 89 54 b5 00       	mov    DWORD PTR [r13+rsi*4+0x0],edx
+results/formal-20261128-203707/assembly/before.txt-585-    286e:	48 83 c6 01          	add    rsi,0x1
+results/formal-20261128-203707/assembly/before.txt-586-    2872:	48 39 f3             	cmp    rbx,rsi
+results/formal-20261128-203707/assembly/before.txt-587-    2875:	75 c9                	jne    2840 <main+0x120>
+results/formal-20261128-203707/assembly/before.txt-588-    2877:	48 89 c8             	mov    rax,rcx
+results/formal-20261128-203707/assembly/before.txt-589-    287a:	4d 39 f5             	cmp    r13,r14
+results/formal-20261128-203707/assembly/before.txt-590-    287d:	0f 84 07 04 00 00    	je     2c8a <main+0x56a>
+results/formal-20261128-203707/assembly/before.txt-591-    2883:	4c 89 e9             	mov    rcx,r13
+results/formal-20261128-203707/assembly/before.txt-592-    2886:	45 31 ff             	xor    r15d,r15d
+results/formal-20261128-203707/assembly/before.txt-593-    2889:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+results/formal-20261128-203707/assembly/before.txt-594-    2890:	8b 11                	mov    edx,DWORD PTR [rcx]
+results/formal-20261128-203707/assembly/before.txt:595:    2892:	83 fa 5e             	cmp    edx,0x5e
+results/formal-20261128-203707/assembly/before.txt-596-    2895:	76 06                	jbe    289d <main+0x17d>
+results/formal-20261128-203707/assembly/before.txt-597-    2897:	8d 34 52             	lea    esi,[rdx+rdx*2]
+results/formal-20261128-203707/assembly/before.txt-598-    289a:	8d 14 b2             	lea    edx,[rdx+rsi*4]
+results/formal-20261128-203707/assembly/before.txt-599-    289d:	48 83 c1 04          	add    rcx,0x4
+results/formal-20261128-203707/assembly/before.txt-600-    28a1:	49 01 d7             	add    r15,rdx
+results/formal-20261128-203707/assembly/before.txt-601-    28a4:	49 39 ce             	cmp    r14,rcx
+results/formal-20261128-203707/assembly/before.txt-602-    28a7:	75 e7                	jne    2890 <main+0x170>
+results/formal-20261128-203707/assembly/before.txt-603-    28a9:	48 89 c6             	mov    rsi,rax
+results/formal-20261128-203707/assembly/before.txt-604-    28ac:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/before.txt-605-    28af:	e8 1c fb ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-203707/assembly/before.txt-606-    28b4:	e8 67 fb ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-203707/assembly/before.txt-607-    28b9:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+results/formal-20261128-203707/assembly/before.txt-608-    28be:	48 29 f8             	sub    rax,rdi
+results/formal-20261128-203707/assembly/before.txt-609-    28c1:	49 89 c6             	mov    r14,rax
+results/formal-20261128-203707/assembly/before.txt-610-    28c4:	0f b6 05 9d 38 00 00 	movzx  eax,BYTE PTR [rip+0x389d]        # 6168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-203707/assembly/before.txt-611-    28cb:	84 c0                	test   al,al
+results/formal-20261128-203707/assembly/before.txt-612-    28cd:	0f 84 bd 02 00 00    	je     2b90 <main+0x470>
+results/formal-20261128-203707/assembly/before.txt-613-    28d3:	4c 8d 2d 66 37 00 00 	lea    r13,[rip+0x3766]        # 6040 <std::cout@GLIBCXX_3.4>
+results/formal-20261128-203707/assembly/before.txt-614-    28da:	48 8d 35 57 18 00 00 	lea    rsi,[rip+0x1857]        # 4138 <_IO_stdin_used+0x138>
+results/formal-20261128-203707/assembly/before.txt-615-    28e1:	48 8d 3d 88 38 00 00 	lea    rdi,[rip+0x3888]        # 6170 <lab::perf_control()::control>
+results/formal-20261128-203707/assembly/before.txt-616-    28e8:	e8 33 05 00 00       	call   2e20 <lab::PerfControl::command(char const*)>
+results/formal-20261128-203707/assembly/before.txt-617-    28ed:	4c 89 ef             	mov    rdi,r13
+--
+results/formal-20261128-203707/assembly/after.txt-583-    2866:	48 29 c2             	sub    rdx,rax
+results/formal-20261128-203707/assembly/after.txt-584-    2869:	41 89 54 b5 00       	mov    DWORD PTR [r13+rsi*4+0x0],edx
+results/formal-20261128-203707/assembly/after.txt-585-    286e:	48 83 c6 01          	add    rsi,0x1
+results/formal-20261128-203707/assembly/after.txt-586-    2872:	48 39 f3             	cmp    rbx,rsi
+results/formal-20261128-203707/assembly/after.txt-587-    2875:	75 c9                	jne    2840 <main+0x120>
+results/formal-20261128-203707/assembly/after.txt-588-    2877:	48 89 c8             	mov    rax,rcx
+results/formal-20261128-203707/assembly/after.txt-589-    287a:	4d 39 ee             	cmp    r14,r13
+results/formal-20261128-203707/assembly/after.txt-590-    287d:	0f 84 17 04 00 00    	je     2c9a <main+0x57a>
+results/formal-20261128-203707/assembly/after.txt-591-    2883:	4c 89 e9             	mov    rcx,r13
+results/formal-20261128-203707/assembly/after.txt-592-    2886:	45 31 ff             	xor    r15d,r15d
+results/formal-20261128-203707/assembly/after.txt-593-    2889:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+results/formal-20261128-203707/assembly/after.txt-594-    2890:	8b 11                	mov    edx,DWORD PTR [rcx]
+results/formal-20261128-203707/assembly/after.txt:595:    2892:	83 fa 5e             	cmp    edx,0x5e
+results/formal-20261128-203707/assembly/after.txt-596-    2895:	0f 87 65 01 00 00    	ja     2a00 <main+0x2e0>
+results/formal-20261128-203707/assembly/after.txt-597-    289b:	48 83 c1 04          	add    rcx,0x4
+results/formal-20261128-203707/assembly/after.txt-598-    289f:	49 01 d7             	add    r15,rdx
+results/formal-20261128-203707/assembly/after.txt-599-    28a2:	49 39 ce             	cmp    r14,rcx
+results/formal-20261128-203707/assembly/after.txt-600-    28a5:	75 e9                	jne    2890 <main+0x170>
+results/formal-20261128-203707/assembly/after.txt-601-    28a7:	48 89 c6             	mov    rsi,rax
+results/formal-20261128-203707/assembly/after.txt-602-    28aa:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/after.txt-603-    28ad:	e8 1e fb ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-203707/assembly/after.txt-604-    28b2:	e8 69 fb ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-203707/assembly/after.txt-605-    28b7:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+results/formal-20261128-203707/assembly/after.txt-606-    28bc:	48 29 f8             	sub    rax,rdi
+results/formal-20261128-203707/assembly/after.txt-607-    28bf:	49 89 c6             	mov    r14,rax
+results/formal-20261128-203707/assembly/after.txt-608-    28c2:	0f b6 05 9f 38 00 00 	movzx  eax,BYTE PTR [rip+0x389f]        # 6168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-203707/assembly/after.txt-609-    28c9:	84 c0                	test   al,al
+results/formal-20261128-203707/assembly/after.txt-610-    28cb:	0f 84 cf 02 00 00    	je     2ba0 <main+0x480>
+results/formal-20261128-203707/assembly/after.txt-611-    28d1:	4c 8d 2d 68 37 00 00 	lea    r13,[rip+0x3768]        # 6040 <std::cout@GLIBCXX_3.4>
+results/formal-20261128-203707/assembly/after.txt-612-    28d8:	48 8d 35 59 18 00 00 	lea    rsi,[rip+0x1859]        # 4138 <_IO_stdin_used+0x138>
+results/formal-20261128-203707/assembly/after.txt-613-    28df:	48 8d 3d 8a 38 00 00 	lea    rdi,[rip+0x388a]        # 6170 <lab::perf_control()::control>
+results/formal-20261128-203707/assembly/after.txt-614-    28e6:	e8 45 05 00 00       	call   2e30 <lab::PerfControl::command(char const*)>
+results/formal-20261128-203707/assembly/after.txt-615-    28eb:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/after.txt-616-    28ee:	ba 06 00 00 00       	mov    edx,0x6
+results/formal-20261128-203707/assembly/after.txt-617-    28f3:	48 8d 35 47 18 00 00 	lea    rsi,[rip+0x1847]        # 4141 <_IO_stdin_used+0x141>
+--
+results/formal-20261128-203707/assembly/before_wrong.txt-584-    2869:	83 c0 5a             	add    eax,0x5a
+results/formal-20261128-203707/assembly/before_wrong.txt-585-    286c:	41 89 44 b5 00       	mov    DWORD PTR [r13+rsi*4+0x0],eax
+results/formal-20261128-203707/assembly/before_wrong.txt-586-    2871:	48 83 c6 01          	add    rsi,0x1
+results/formal-20261128-203707/assembly/before_wrong.txt-587-    2875:	48 39 f3             	cmp    rbx,rsi
+results/formal-20261128-203707/assembly/before_wrong.txt-588-    2878:	75 c6                	jne    2840 <main+0x120>
+results/formal-20261128-203707/assembly/before_wrong.txt-589-    287a:	48 89 c8             	mov    rax,rcx
+results/formal-20261128-203707/assembly/before_wrong.txt-590-    287d:	4d 39 f5             	cmp    r13,r14
+results/formal-20261128-203707/assembly/before_wrong.txt-591-    2880:	0f 84 0c 04 00 00    	je     2c92 <main+0x572>
+results/formal-20261128-203707/assembly/before_wrong.txt-592-    2886:	4c 89 e9             	mov    rcx,r13
+results/formal-20261128-203707/assembly/before_wrong.txt-593-    2889:	45 31 ff             	xor    r15d,r15d
+results/formal-20261128-203707/assembly/before_wrong.txt-594-    288c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+results/formal-20261128-203707/assembly/before_wrong.txt-595-    2890:	8b 11                	mov    edx,DWORD PTR [rcx]
+results/formal-20261128-203707/assembly/before_wrong.txt:596:    2892:	83 fa 5e             	cmp    edx,0x5e
+results/formal-20261128-203707/assembly/before_wrong.txt-597-    2895:	76 06                	jbe    289d <main+0x17d>
+results/formal-20261128-203707/assembly/before_wrong.txt-598-    2897:	8d 34 52             	lea    esi,[rdx+rdx*2]
+results/formal-20261128-203707/assembly/before_wrong.txt-599-    289a:	8d 14 b2             	lea    edx,[rdx+rsi*4]
+results/formal-20261128-203707/assembly/before_wrong.txt-600-    289d:	48 83 c1 04          	add    rcx,0x4
+results/formal-20261128-203707/assembly/before_wrong.txt-601-    28a1:	49 01 d7             	add    r15,rdx
+results/formal-20261128-203707/assembly/before_wrong.txt-602-    28a4:	49 39 ce             	cmp    r14,rcx
+results/formal-20261128-203707/assembly/before_wrong.txt-603-    28a7:	75 e7                	jne    2890 <main+0x170>
+results/formal-20261128-203707/assembly/before_wrong.txt-604-    28a9:	48 89 c6             	mov    rsi,rax
+results/formal-20261128-203707/assembly/before_wrong.txt-605-    28ac:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/before_wrong.txt-606-    28af:	e8 1c fb ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-203707/assembly/before_wrong.txt-607-    28b4:	e8 67 fb ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-203707/assembly/before_wrong.txt-608-    28b9:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+results/formal-20261128-203707/assembly/before_wrong.txt-609-    28be:	48 29 f8             	sub    rax,rdi
+results/formal-20261128-203707/assembly/before_wrong.txt-610-    28c1:	49 89 c6             	mov    r14,rax
+results/formal-20261128-203707/assembly/before_wrong.txt-611-    28c4:	0f b6 05 9d 38 00 00 	movzx  eax,BYTE PTR [rip+0x389d]        # 6168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-203707/assembly/before_wrong.txt-612-    28cb:	84 c0                	test   al,al
+results/formal-20261128-203707/assembly/before_wrong.txt-613-    28cd:	0f 84 bd 02 00 00    	je     2b90 <main+0x470>
+results/formal-20261128-203707/assembly/before_wrong.txt-614-    28d3:	4c 8d 2d 66 37 00 00 	lea    r13,[rip+0x3766]        # 6040 <std::cout@GLIBCXX_3.4>
+results/formal-20261128-203707/assembly/before_wrong.txt-615-    28da:	48 8d 35 57 18 00 00 	lea    rsi,[rip+0x1857]        # 4138 <_IO_stdin_used+0x138>
+results/formal-20261128-203707/assembly/before_wrong.txt-616-    28e1:	48 8d 3d 88 38 00 00 	lea    rdi,[rip+0x3888]        # 6170 <lab::perf_control()::control>
+results/formal-20261128-203707/assembly/before_wrong.txt-617-    28e8:	e8 33 05 00 00       	call   2e20 <lab::PerfControl::command(char const*)>
+results/formal-20261128-203707/assembly/before_wrong.txt-618-    28ed:	4c 89 ef             	mov    rdi,r13
+--
+results/formal-20261128-203707/assembly/after_wrong.txt-584-    2869:	83 c0 5a             	add    eax,0x5a
+results/formal-20261128-203707/assembly/after_wrong.txt-585-    286c:	41 89 44 b5 00       	mov    DWORD PTR [r13+rsi*4+0x0],eax
+results/formal-20261128-203707/assembly/after_wrong.txt-586-    2871:	48 83 c6 01          	add    rsi,0x1
+results/formal-20261128-203707/assembly/after_wrong.txt-587-    2875:	48 39 f3             	cmp    rbx,rsi
+results/formal-20261128-203707/assembly/after_wrong.txt-588-    2878:	75 c6                	jne    2840 <main+0x120>
+results/formal-20261128-203707/assembly/after_wrong.txt-589-    287a:	48 89 c8             	mov    rax,rcx
+results/formal-20261128-203707/assembly/after_wrong.txt-590-    287d:	4d 39 f5             	cmp    r13,r14
+results/formal-20261128-203707/assembly/after_wrong.txt-591-    2880:	0f 84 1c 04 00 00    	je     2ca2 <main+0x582>
+results/formal-20261128-203707/assembly/after_wrong.txt-592-    2886:	4c 89 e9             	mov    rcx,r13
+results/formal-20261128-203707/assembly/after_wrong.txt-593-    2889:	45 31 ff             	xor    r15d,r15d
+results/formal-20261128-203707/assembly/after_wrong.txt-594-    288c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+results/formal-20261128-203707/assembly/after_wrong.txt-595-    2890:	8b 11                	mov    edx,DWORD PTR [rcx]
+results/formal-20261128-203707/assembly/after_wrong.txt:596:    2892:	83 fa 5e             	cmp    edx,0x5e
+results/formal-20261128-203707/assembly/after_wrong.txt-597-    2895:	0f 87 65 01 00 00    	ja     2a00 <main+0x2e0>
+results/formal-20261128-203707/assembly/after_wrong.txt-598-    289b:	48 83 c1 04          	add    rcx,0x4
+results/formal-20261128-203707/assembly/after_wrong.txt-599-    289f:	49 01 d7             	add    r15,rdx
+results/formal-20261128-203707/assembly/after_wrong.txt-600-    28a2:	49 39 ce             	cmp    r14,rcx
+results/formal-20261128-203707/assembly/after_wrong.txt-601-    28a5:	75 e9                	jne    2890 <main+0x170>
+results/formal-20261128-203707/assembly/after_wrong.txt-602-    28a7:	48 89 c6             	mov    rsi,rax
+results/formal-20261128-203707/assembly/after_wrong.txt-603-    28aa:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/after_wrong.txt-604-    28ad:	e8 1e fb ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-203707/assembly/after_wrong.txt-605-    28b2:	e8 69 fb ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-203707/assembly/after_wrong.txt-606-    28b7:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+results/formal-20261128-203707/assembly/after_wrong.txt-607-    28bc:	48 29 f8             	sub    rax,rdi
+results/formal-20261128-203707/assembly/after_wrong.txt-608-    28bf:	49 89 c6             	mov    r14,rax
+results/formal-20261128-203707/assembly/after_wrong.txt-609-    28c2:	0f b6 05 9f 38 00 00 	movzx  eax,BYTE PTR [rip+0x389f]        # 6168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-203707/assembly/after_wrong.txt-610-    28c9:	84 c0                	test   al,al
+results/formal-20261128-203707/assembly/after_wrong.txt-611-    28cb:	0f 84 cf 02 00 00    	je     2ba0 <main+0x480>
+results/formal-20261128-203707/assembly/after_wrong.txt-612-    28d1:	4c 8d 2d 68 37 00 00 	lea    r13,[rip+0x3768]        # 6040 <std::cout@GLIBCXX_3.4>
+results/formal-20261128-203707/assembly/after_wrong.txt-613-    28d8:	48 8d 35 59 18 00 00 	lea    rsi,[rip+0x1859]        # 4138 <_IO_stdin_used+0x138>
+results/formal-20261128-203707/assembly/after_wrong.txt-614-    28df:	48 8d 3d 8a 38 00 00 	lea    rdi,[rip+0x388a]        # 6170 <lab::perf_control()::control>
+results/formal-20261128-203707/assembly/after_wrong.txt-615-    28e6:	e8 45 05 00 00       	call   2e30 <lab::PerfControl::command(char const*)>
+results/formal-20261128-203707/assembly/after_wrong.txt-616-    28eb:	4c 89 ef             	mov    rdi,r13
+results/formal-20261128-203707/assembly/after_wrong.txt-617-    28ee:	ba 06 00 00 00       	mov    edx,0x6
+results/formal-20261128-203707/assembly/after_wrong.txt-618-    28f3:	48 8d 35 47 18 00 00 	lea    rsi,[rip+0x1847]        # 4141 <_IO_stdin_used+0x141>

@@ -1,0 +1,139 @@
+
+======================================================================
+Distribution: random
+======================================================================
+
+Configuration: before
+Metric                            Median        Mean          SD         IQR
+Time (ms)                       9.119974    9.124415    0.015680    0.021537
+Cycles / element               10.344228   10.344056    0.006920    0.003708
+Instructions / element         26.628794   26.628795    0.000001    0.000002
+IPC                             2.574266    2.574310    0.001722    0.000923
+Branches / element              2.127380    2.127380    0.000001    0.000000
+Branch misses / element         0.000062    0.000062    0.000002    0.000002
+Branch miss rate (%)            0.002896    0.002892    0.000073    0.000101
+Correctness: PASS (600 checksums)
+
+Configuration: after
+Metric                            Median        Mean          SD         IQR
+Time (ms)                       7.971243    7.972547    0.010208    0.009432
+Cycles / element                7.644300    7.641602    0.023364    0.040777
+Instructions / element         21.128806   21.128806    0.000001    0.000000
+IPC                             2.764000    2.764994    0.008455    0.014758
+Branches / element              1.377380    1.377380    0.000001    0.000000
+Branch misses / element         0.000062    0.000062    0.000001    0.000001
+Branch miss rate (%)            0.004480    0.004478    0.000082    0.000100
+Correctness: PASS (600 checksums)
+
+Performance changes:
+Time (ms)                   : 9.119974 -> 7.971243 (-12.60%)
+Cycles / element            : 10.344228 -> 7.644300 (-26.10%)
+Instructions / element      : 26.628794 -> 21.128806 (-20.65%)
+IPC                         : 2.574266 -> 2.764000 (+7.37%)
+Branches / element          : 2.127380 -> 1.377380 (-35.25%)
+Branch misses / element     : 0.000062 -> 0.000062 (+0.15%)
+Branch miss rate (%)        : 0.002896 -> 0.004480 (+54.69%)
+
+Paired statistical analysis:
+Overall speedup: 1.144109x
+Median paired speedup: 1.143052x
+After faster: 10/10
+After slower: 0/10
+Mean time saved: 1.151869 ms
+95% CI: [1.137597, 1.166140] ms
+Sign test p-value: 0.001953
+Significant at alpha=0.05: True
+Significant after Bonferroni: True
+
+======================================================================
+Distribution: regular
+======================================================================
+
+Configuration: before
+Metric                            Median        Mean          SD         IQR
+Time (ms)                       7.782017    7.784576    0.017090    0.014050
+Cycles / element                7.175151    7.172166    0.011363    0.008336
+Instructions / element         12.878796   12.878796    0.000001    0.000002
+IPC                             1.794916    1.795667    0.002850    0.002085
+Branches / element              1.377380    1.377379    0.000001    0.000001
+Branch misses / element         0.000062    0.000062    0.000001    0.000001
+Branch miss rate (%)            0.004473    0.004482    0.000085    0.000059
+Correctness: PASS (600 checksums)
+
+Configuration: after
+Metric                            Median        Mean          SD         IQR
+Time (ms)                       6.639068    6.637828    0.011393    0.016664
+Cycles / element                4.478419    4.472677    0.021895    0.030907
+Instructions / element          7.378806    7.378806    0.000001    0.000001
+IPC                             1.647636    1.649787    0.008079    0.011419
+Branches / element              0.627380    0.627380    0.000001    0.000000
+Branch misses / element         0.000062    0.000062    0.000001    0.000002
+Branch miss rate (%)            0.009831    0.009875    0.000233    0.000333
+Correctness: PASS (600 checksums)
+
+Performance changes:
+Time (ms)                   : 7.782017 -> 6.639068 (-14.69%)
+Cycles / element            : 7.175151 -> 4.478419 (-37.58%)
+Instructions / element      : 12.878796 -> 7.378806 (-42.71%)
+IPC                         : 1.794916 -> 1.647636 (-8.21%)
+Branches / element          : 1.377380 -> 0.627380 (-54.45%)
+Branch misses / element     : 0.000062 -> 0.000062 (+0.12%)
+Branch miss rate (%)        : 0.004473 -> 0.009831 (+119.80%)
+
+Paired statistical analysis:
+Overall speedup: 1.172155x
+Median paired speedup: 1.172353x
+After faster: 10/10
+After slower: 0/10
+Mean time saved: 1.146749 ms
+95% CI: [1.130421, 1.163077] ms
+Sign test p-value: 0.001953
+Significant at alpha=0.05: True
+Significant after Bonferroni: True
+
+======================================================================
+SUPPLEMENTARY WHOLE-PROCESS COUNTERS
+======================================================================
+
+before | random
+  branch-misses:u     : 17,028
+  branches:u          : 44,945,769
+  cycles:u            : 218,332,127
+  instructions:u      : 560,321,220
+  IPC: 2.566371
+  Branch miss rate: 0.037886%
+
+after | random
+  branch-misses:u     : 17,074
+  branches:u          : 29,217,128
+  cycles:u            : 160,912,917
+  instructions:u      : 444,978,101
+  IPC: 2.765335
+  Branch miss rate: 0.058438%
+
+before | regular
+  branch-misses:u     : 17,098
+  branches:u          : 29,217,066
+  cycles:u            : 151,541,139
+  instructions:u      : 271,961,781
+  IPC: 1.794640
+  Branch miss rate: 0.058521%
+
+after | regular
+  branch-misses:u     : 17,084
+  branches:u          : 13,488,423
+  cycles:u            : 94,434,214
+  instructions:u      : 156,618,631
+  IPC: 1.658495
+  Branch miss rate: 0.126657%
+
+======================================================================
+VALIDATION SUMMARY
+======================================================================
+All checksum validations passed.
+Formal paired experiments: 2400 checksum checks
+Supplementary process experiments: 800 checksum checks
+Minimum scoped event running: 100.00%
+Maximum scoped event running: 100.00%
+Normalization denominator: 20971520
+Declared measurement scope: setup+kernel+cleanup

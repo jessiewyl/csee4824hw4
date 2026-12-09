@@ -1,0 +1,81 @@
+results/formal-20261128-214649/assembly/before-main.txt-147-    295b:	45 31 e4             	xor    r12d,r12d
+results/formal-20261128-214649/assembly/before-main.txt-148-    295e:	31 c0                	xor    eax,eax
+results/formal-20261128-214649/assembly/before-main.txt-149-    2960:	8b 54 85 00          	mov    edx,DWORD PTR [rbp+rax*4+0x0]
+results/formal-20261128-214649/assembly/before-main.txt-150-    2964:	44 8b 04 87          	mov    r8d,DWORD PTR [rdi+rax*4]
+results/formal-20261128-214649/assembly/before-main.txt-151-    2968:	48 89 d1             	mov    rcx,rdx
+results/formal-20261128-214649/assembly/before-main.txt-152-    296b:	4c 01 e2             	add    rdx,r12
+results/formal-20261128-214649/assembly/before-main.txt-153-    296e:	4d 01 c4             	add    r12,r8
+results/formal-20261128-214649/assembly/before-main.txt-154-    2971:	41 39 c8             	cmp    r8d,ecx
+results/formal-20261128-214649/assembly/before-main.txt:155:    2974:	4c 0f 42 e2          	cmovb  r12,rdx
+results/formal-20261128-214649/assembly/before-main.txt-156-    2978:	48 83 c0 01          	add    rax,0x1
+results/formal-20261128-214649/assembly/before-main.txt-157-    297c:	48 39 c3             	cmp    rbx,rax
+results/formal-20261128-214649/assembly/before-main.txt-158-    297f:	75 df                	jne    2960 <main+0x210>
+results/formal-20261128-214649/assembly/before-main.txt-159-    2981:	4c 89 f6             	mov    rsi,r14
+results/formal-20261128-214649/assembly/before-main.txt-160-    2984:	e8 47 fa ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-214649/assembly/before-main.txt-161-    2989:	4c 89 f6             	mov    rsi,r14
+results/formal-20261128-214649/assembly/before-main.txt-162-    298c:	48 89 ef             	mov    rdi,rbp
+results/formal-20261128-214649/assembly/before-main.txt-163-    298f:	e8 3c fa ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-214649/assembly/before-main.txt-164-    2994:	e8 87 fa ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-214649/assembly/before-main.txt-165-    2999:	48 8b 0c 24          	mov    rcx,QWORD PTR [rsp]
+results/formal-20261128-214649/assembly/before-main.txt-166-    299d:	48 29 c8             	sub    rax,rcx
+results/formal-20261128-214649/assembly/before-main.txt-167-    29a0:	48 89 c5             	mov    rbp,rax
+--
+results/formal-20261128-214649/assembly/after-main.txt-156-    297a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+results/formal-20261128-214649/assembly/after-main.txt-157-    2980:	f3 0f 6f 0c 07       	movdqu xmm1,XMMWORD PTR [rdi+rax*1]
+results/formal-20261128-214649/assembly/after-main.txt-158-    2985:	f3 0f 6f 24 03       	movdqu xmm4,XMMWORD PTR [rbx+rax*1]
+results/formal-20261128-214649/assembly/after-main.txt-159-    298a:	66 0f fa 25 9e 29 00 00 	psubd  xmm4,XMMWORD PTR [rip+0x299e]        # 5330 <_IO_stdin_used+0x330>
+results/formal-20261128-214649/assembly/after-main.txt-160-    2992:	f3 0f 6f 2c 03       	movdqu xmm5,XMMWORD PTR [rbx+rax*1]
+results/formal-20261128-214649/assembly/after-main.txt-161-    2997:	48 83 c0 10          	add    rax,0x10
+results/formal-20261128-214649/assembly/after-main.txt-162-    299b:	66 0f 6f c1          	movdqa xmm0,xmm1
+results/formal-20261128-214649/assembly/after-main.txt-163-    299f:	66 0f fa 05 89 29 00 00 	psubd  xmm0,XMMWORD PTR [rip+0x2989]        # 5330 <_IO_stdin_used+0x330>
+results/formal-20261128-214649/assembly/after-main.txt:164:    29a7:	66 0f 66 c4          	pcmpgtd xmm0,xmm4
+results/formal-20261128-214649/assembly/after-main.txt-165-    29ab:	66 0f db c8          	pand   xmm1,xmm0
+results/formal-20261128-214649/assembly/after-main.txt-166-    29af:	66 0f df c5          	pandn  xmm0,xmm5
+results/formal-20261128-214649/assembly/after-main.txt-167-    29b3:	66 0f eb c1          	por    xmm0,xmm1
+results/formal-20261128-214649/assembly/after-main.txt-168-    29b7:	66 0f 6f c8          	movdqa xmm1,xmm0
+results/formal-20261128-214649/assembly/after-main.txt-169-    29bb:	66 0f 62 c3          	punpckldq xmm0,xmm3
+results/formal-20261128-214649/assembly/after-main.txt-170-    29bf:	66 0f 6a cb          	punpckhdq xmm1,xmm3
+results/formal-20261128-214649/assembly/after-main.txt-171-    29c3:	66 0f d4 c1          	paddq  xmm0,xmm1
+results/formal-20261128-214649/assembly/after-main.txt-172-    29c7:	66 0f d4 d0          	paddq  xmm2,xmm0
+results/formal-20261128-214649/assembly/after-main.txt-173-    29cb:	48 39 c2             	cmp    rdx,rax
+results/formal-20261128-214649/assembly/after-main.txt-174-    29ce:	75 b0                	jne    2980 <main+0x230>
+results/formal-20261128-214649/assembly/after-main.txt-175-    29d0:	66 0f 6f c2          	movdqa xmm0,xmm2
+results/formal-20261128-214649/assembly/after-main.txt-176-    29d4:	66 0f 73 d8 08       	psrldq xmm0,0x8
+--
+results/formal-20261128-214649/assembly/after-main.txt-179-    29e2:	40 f6 c5 03          	test   bpl,0x3
+results/formal-20261128-214649/assembly/after-main.txt-180-    29e6:	74 52                	je     2a3a <main+0x2ea>
+results/formal-20261128-214649/assembly/after-main.txt-181-    29e8:	48 89 e8             	mov    rax,rbp
+results/formal-20261128-214649/assembly/after-main.txt-182-    29eb:	48 83 e0 fc          	and    rax,0xfffffffffffffffc
+results/formal-20261128-214649/assembly/after-main.txt-183-    29ef:	8b 14 87             	mov    edx,DWORD PTR [rdi+rax*4]
+results/formal-20261128-214649/assembly/after-main.txt-184-    29f2:	8b 34 83             	mov    esi,DWORD PTR [rbx+rax*4]
+results/formal-20261128-214649/assembly/after-main.txt-185-    29f5:	48 8d 0c 85 00 00 00 00 	lea    rcx,[rax*4+0x0]
+results/formal-20261128-214649/assembly/after-main.txt-186-    29fd:	39 f2                	cmp    edx,esi
+results/formal-20261128-214649/assembly/after-main.txt:187:    29ff:	48 0f 42 d6          	cmovb  rdx,rsi
+results/formal-20261128-214649/assembly/after-main.txt-188-    2a03:	49 01 d4             	add    r12,rdx
+results/formal-20261128-214649/assembly/after-main.txt-189-    2a06:	48 8d 50 01          	lea    rdx,[rax+0x1]
+results/formal-20261128-214649/assembly/after-main.txt-190-    2a0a:	48 39 ea             	cmp    rdx,rbp
+results/formal-20261128-214649/assembly/after-main.txt-191-    2a0d:	73 2b                	jae    2a3a <main+0x2ea>
+results/formal-20261128-214649/assembly/after-main.txt-192-    2a0f:	8b 54 0b 04          	mov    edx,DWORD PTR [rbx+rcx*1+0x4]
+results/formal-20261128-214649/assembly/after-main.txt-193-    2a13:	8b 74 0f 04          	mov    esi,DWORD PTR [rdi+rcx*1+0x4]
+results/formal-20261128-214649/assembly/after-main.txt-194-    2a17:	39 f2                	cmp    edx,esi
+results/formal-20261128-214649/assembly/after-main.txt:195:    2a19:	48 0f 42 d6          	cmovb  rdx,rsi
+results/formal-20261128-214649/assembly/after-main.txt-196-    2a1d:	48 83 c0 02          	add    rax,0x2
+results/formal-20261128-214649/assembly/after-main.txt-197-    2a21:	49 01 d4             	add    r12,rdx
+results/formal-20261128-214649/assembly/after-main.txt-198-    2a24:	48 39 e8             	cmp    rax,rbp
+results/formal-20261128-214649/assembly/after-main.txt-199-    2a27:	73 11                	jae    2a3a <main+0x2ea>
+results/formal-20261128-214649/assembly/after-main.txt-200-    2a29:	8b 44 0f 08          	mov    eax,DWORD PTR [rdi+rcx*1+0x8]
+results/formal-20261128-214649/assembly/after-main.txt-201-    2a2d:	8b 54 0b 08          	mov    edx,DWORD PTR [rbx+rcx*1+0x8]
+results/formal-20261128-214649/assembly/after-main.txt-202-    2a31:	39 d0                	cmp    eax,edx
+results/formal-20261128-214649/assembly/after-main.txt:203:    2a33:	48 0f 42 c2          	cmovb  rax,rdx
+results/formal-20261128-214649/assembly/after-main.txt-204-    2a37:	49 01 c4             	add    r12,rax
+results/formal-20261128-214649/assembly/after-main.txt-205-    2a3a:	4c 89 f6             	mov    rsi,r14
+results/formal-20261128-214649/assembly/after-main.txt-206-    2a3d:	e8 8e f9 ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-214649/assembly/after-main.txt-207-    2a42:	4c 89 f6             	mov    rsi,r14
+results/formal-20261128-214649/assembly/after-main.txt-208-    2a45:	48 89 df             	mov    rdi,rbx
+results/formal-20261128-214649/assembly/after-main.txt-209-    2a48:	e8 83 f9 ff ff       	call   23d0 <operator delete(void*, unsigned long)@plt>
+results/formal-20261128-214649/assembly/after-main.txt-210-    2a4d:	e8 ce f9 ff ff       	call   2420 <std::chrono::_V2::steady_clock::now()@plt>
+results/formal-20261128-214649/assembly/after-main.txt-211-    2a52:	48 8b 0c 24          	mov    rcx,QWORD PTR [rsp]
+results/formal-20261128-214649/assembly/after-main.txt-212-    2a56:	48 29 c8             	sub    rax,rcx
+results/formal-20261128-214649/assembly/after-main.txt-213-    2a59:	48 89 c3             	mov    rbx,rax
+results/formal-20261128-214649/assembly/after-main.txt-214-    2a5c:	0f b6 05 05 47 00 00 	movzx  eax,BYTE PTR [rip+0x4705]        # 7168 <guard variable for lab::perf_control()::control>
+results/formal-20261128-214649/assembly/after-main.txt-215-    2a63:	84 c0                	test   al,al

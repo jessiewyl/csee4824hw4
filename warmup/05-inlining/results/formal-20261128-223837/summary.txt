@@ -1,0 +1,82 @@
+======================================================================
+WARMUP 5: INLINING
+======================================================================
+
+Configuration: before
+Metric                              Median        Mean          SD         IQR
+Time (ms)                         5.894121    5.894507    0.001618    0.002165
+Cycles / iteration               14.006271   14.006337    0.000979    0.001861
+Instructions / iteration         13.000571   13.000571    0.000001    0.000002
+IPC                               0.928197    0.928192    0.000065    0.000123
+Branches / iteration              3.000170    3.000169    0.000000    0.000000
+Branch misses / iteration         0.000025    0.000025    0.000000    0.000000
+Branch miss rate (%)              0.000832    0.000833    0.000013    0.000015
+Correctness: PASS (600 checksums)
+
+Configuration: after
+Metric                              Median        Mean          SD         IQR
+Time (ms)                         1.371866    1.383418    0.037377    0.002389
+Cycles / iteration                3.256624    3.256548    0.002444    0.004052
+Instructions / iteration          8.000566    8.000567    0.000003    0.000001
+IPC                               2.456707    2.456764    0.001844    0.003057
+Branches / iteration              1.000165    1.000165    0.000000    0.000000
+Branch misses / iteration         0.000025    0.000025    0.000001    0.000001
+Branch miss rate (%)              0.002477    0.002485    0.000060    0.000077
+Correctness: PASS (600 checksums)
+
+Performance changes:
+Time (ms)                     : 5.894121 -> 1.371866 (-76.72%)
+Cycles / iteration            : 14.006271 -> 3.256624 (-76.75%)
+Instructions / iteration      : 13.000571 -> 8.000566 (-38.46%)
+IPC                           : 0.928197 -> 2.456707 (+164.68%)
+Branches / iteration          : 3.000170 -> 1.000165 (-66.66%)
+Branch misses / iteration     : 0.000025 -> 0.000025 (-0.76%)
+Branch miss rate (%)          : 0.000832 -> 0.002477 (+197.68%)
+
+Paired statistical analysis:
+Overall speedup: 4.296427x
+Median paired speedup: 4.297018x
+After faster: 10/10
+After slower: 0/10
+Mean time saved: 4.511089 ms
+95% CI: [4.484640, 4.537537] ms
+Sign test p-value: 0.001953
+Significant at alpha=0.05: True
+
+Absolute counter reductions:
+Instructions / iteration      : 5.000005
+Branches / iteration          : 2.000004
+Cycles / iteration            : 10.749646
+
+======================================================================
+SUPPLEMENTARY WHOLE-PROCESS COUNTERS
+======================================================================
+
+before
+  branch-misses:u     : 16,460
+  branches:u          : 63,249,407
+  cycles:u            : 295,227,606
+  instructions:u      : 274,516,779
+  IPC: 0.929848
+  Branch miss rate: 0.026024%
+
+after
+  branch-misses:u     : 16,331
+  branches:u          : 21,306,276
+  cycles:u            : 69,773,865
+  instructions:u      : 169,659,083
+  IPC: 2.431556
+  Branch miss rate: 0.076649%
+
+======================================================================
+VALIDATION SUMMARY
+======================================================================
+Expected checksum: 9685146607212714244
+All checksum validations passed.
+Initial correctness checks: 10
+Formal paired experiments: 1200 checksum checks
+Supplementary process experiments: 400 checksum checks
+Minimum scoped event running: 100.00%
+Maximum scoped event running: 100.00%
+Normalization denominator: 20971520
+Declared measurement scope: setup+kernel+cleanup

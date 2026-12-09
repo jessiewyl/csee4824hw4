@@ -1,0 +1,2 @@
+g++ -O3 -std=c++20 -Wall -Wextra -g -pthread before.cpp -o before
+g++ -O3 -std=c++20 -Wall -Wextra -g -pthread after.cpp -o after
