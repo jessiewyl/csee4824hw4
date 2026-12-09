@@ -1,0 +1,4 @@
+# started on Mon Dec  7 23:44:21 2026
+
+43961;;dTLB-loads;273969;100.00;;
+3;;dTLB-load-misses;273969;100.00;0.01;of all dTLB cache accesses

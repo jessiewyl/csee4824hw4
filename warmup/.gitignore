@@ -1,0 +1,6 @@
+before
+after
+*.o
+test-region.csv
+*.data
+core*

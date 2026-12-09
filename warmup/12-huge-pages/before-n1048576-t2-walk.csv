@@ -1,0 +1,5 @@
+# started on Mon Dec  7 23:44:21 2026
+
+14371;;dtlb_load_misses.stlb_hit:u;298594;100.00;;
+26954;;dtlb_load_misses.walk_completed:u;298594;100.00;;
+455493;;dtlb_load_misses.walk_active:u;298594;100.00;;

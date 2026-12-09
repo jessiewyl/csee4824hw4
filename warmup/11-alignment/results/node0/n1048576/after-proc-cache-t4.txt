@@ -1,0 +1,10 @@
+# started on Mon Dec  7 19:44:39 2026
+
+
+ Performance counter stats for './after --n 1048576 --repeats 20' (5 runs):
+
+         7,646,974      cache-references:u                                                      ( +-  0.00% )
+               102      cache-misses:u                   #    0.00% of all cache refs           ( +- 26.91% )
+
+          0.018343 +- 0.000455 seconds time elapsed  ( +-  2.48% )
+

@@ -1,0 +1,10 @@
+# started on Mon Dec  7 19:44:38 2026
+
+
+ Performance counter stats for './before --n 1048576 --repeats 20' (5 runs):
+
+         7,647,201      cache-references:u                                                      ( +-  0.00% )
+               231      cache-misses:u                   #    0.00% of all cache refs           ( +- 21.52% )
+
+          0.018692 +- 0.000134 seconds time elapsed  ( +-  0.71% )
+
