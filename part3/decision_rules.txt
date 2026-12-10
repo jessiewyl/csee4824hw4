@@ -1,0 +1,22 @@
+|--- duplicate_rate <= 0.317647
+|   |--- arch_code <= 0.500000
+|   |   |--- ascending <= 0.973145
+|   |   |   |--- class: spreadsort
+|   |   |--- ascending >  0.973145
+|   |   |   |--- ascending <= 0.976074
+|   |   |   |   |--- class: spreadsort
+|   |   |   |--- ascending >  0.976074
+|   |   |   |   |--- class: spreadsort
+|   |--- arch_code >  0.500000
+|   |   |--- type_code <= 1.500000
+|   |   |   |--- log_n <= 11.000000
+|   |   |   |   |--- class: spreadsort
+|   |   |   |--- log_n >  11.000000
+|   |   |   |   |--- descending <= 0.699707
+|   |   |   |   |   |--- class: spreadsort
+|   |   |   |   |--- descending >  0.699707
+|   |   |   |   |   |--- class: stable_sort
+|   |   |--- type_code >  1.500000
+|   |   |   |--- class: spreadsort
+|--- duplicate_rate >  0.317647
+|   |--- class: spreadsort
