@@ -2,7 +2,7 @@
 
 ## Setup and prediction (complete before running)
 - Names: Jessie Wang, Rebecca Yao
-- CPU model / microarchitecture, operating system, compiler and exact flags: c220g5 Wisconsin, 
+- CPU model / microarchitecture, operating system, compiler and exact flags: c220g5 wisconsin, 2 intel xeon silver 4114 processorsm each with 10 cores running 2 threads (40 CPUs). Each core with 32 KB L1 data cache, each processor has 13.75 MB shared L3 cache with 64 byte lines. 2 NUMA nodes, running 24.04.5 with linux kernel 6.8.0. using g++13.3.0 flags -O3 -std=c++20 -Wall -Wextra -g -pthread.
 - Input size, distribution, seed, run order, and relevant placement:
 - Intended difference between the two versions:
 - Predicted result and architectural reason:
