@@ -1,0 +1,10 @@
+algo,type,dist,n,batch,trial,ns,cycles,instructions,branches,branch_misses,cache_misses,dtlb_load_misses,run_pct_core,run_pct_mem,maxrss_kb,valid,stable_ok
+stable_sort,u32,uniform,1,1,0,561,8423,1761,320,50,603,33,100.0,100.0,3072,1,1
+stable_sort,f32,uniform,1,1,0,260,5121,1760,320,35,208,4,100.0,100.0,3072,1,1
+stable_sort,rec,uniform,1,1,0,331,5434,1802,323,37,213,5,100.0,100.0,3072,1,1
+heapsort,u32,uniform,1,1,0,130,4880,1273,224,35,212,5,100.0,100.0,3072,1,1
+heapsort,f32,uniform,1,1,0,130,4610,1267,223,33,146,5,100.0,100.0,3072,1,1
+heapsort,rec,uniform,1,1,0,130,5004,1270,224,34,194,3,100.0,100.0,3072,1,1
+spreadsort,u32,uniform,1,1,0,481,6141,1312,234,36,199,4,100.0,100.0,3072,1,1
+spreadsort,f32,uniform,1,1,0,461,6086,1310,233,35,181,4,100.0,100.0,3072,1,1
+spreadsort,rec,uniform,1,1,0,351,5724,1311,234,35,174,5,100.0,100.0,3072,1,1

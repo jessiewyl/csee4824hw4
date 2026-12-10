@@ -1,0 +1,10 @@
+test,type,algo,result
+empty,u32,stable_sort,PASS
+empty,u32,heapsort,PASS
+empty,u32,spreadsort,PASS
+empty,f32,stable_sort,PASS
+empty,f32,heapsort,PASS
+empty,f32,spreadsort,PASS
+empty,rec,stable_sort,PASS
+empty,rec,heapsort,PASS
+empty,rec,spreadsort,PASS
