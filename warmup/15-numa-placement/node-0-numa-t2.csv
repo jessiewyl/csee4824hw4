@@ -1,0 +1,4 @@
+# started on Wed Dec  9 21:27:01 2026
+
+11284823;;mem_load_l3_miss_retired.local_dram:u;116901742;100.00;;
+6;;mem_load_l3_miss_retired.remote_dram:u;116901742;100.00;;

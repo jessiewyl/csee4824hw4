@@ -1,0 +1,11 @@
+# started on Wed Dec  9 21:27:05 2026
+
+
+ Performance counter stats for './benchmark --n 8388608 --repeats 20' (5 runs):
+
+       462,858,829      cycles:u                                                                ( +-  0.15% )
+       127,735,381      instructions:u                   #    0.28  insn per cycle              ( +-  0.00% )
+            16,512      page-faults                                                             ( +-  0.00% )
+
+          0.244983 +- 0.000916 seconds time elapsed  ( +-  0.37% )
+

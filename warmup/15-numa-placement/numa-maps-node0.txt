@@ -1,0 +1,39 @@
+570d88644000 bind:0 file=/users/jessiew/csee4824hw4/warmup/15-numa-placement/benchmark mapped=2 active=0 N1=2 kernelpagesize_kB=4
+570d88646000 bind:0 file=/users/jessiew/csee4824hw4/warmup/15-numa-placement/benchmark mapped=2 active=0 N1=2 kernelpagesize_kB=4
+570d88648000 bind:0 file=/users/jessiew/csee4824hw4/warmup/15-numa-placement/benchmark mapped=1 active=0 N1=1 kernelpagesize_kB=4
+570d88649000 bind:0 file=/users/jessiew/csee4824hw4/warmup/15-numa-placement/benchmark anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+570d8864a000 bind:0 file=/users/jessiew/csee4824hw4/warmup/15-numa-placement/benchmark anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+570db5427000 bind:0 heap anon=3 dirty=3 active=0 N0=3 kernelpagesize_kB=4
+70db2c5ff000 bind:0 anon=16385 dirty=16385 active=0 N0=16385 kernelpagesize_kB=4
+70db30600000 bind:0 file=/usr/lib/x86_64-linux-gnu/libc.so.6 mapped=40 mapmax=41 N0=40 kernelpagesize_kB=4
+70db30628000 bind:0 file=/usr/lib/x86_64-linux-gnu/libc.so.6 mapped=248 mapmax=47 N0=248 kernelpagesize_kB=4
+70db307b1000 bind:0 file=/usr/lib/x86_64-linux-gnu/libc.so.6 mapped=16 mapmax=46 N0=16 kernelpagesize_kB=4
+70db30800000 bind:0 file=/usr/lib/x86_64-linux-gnu/libc.so.6 anon=4 dirty=4 active=0 N0=4 kernelpagesize_kB=4
+70db30804000 bind:0 file=/usr/lib/x86_64-linux-gnu/libc.so.6 anon=2 dirty=2 active=0 N0=2 kernelpagesize_kB=4
+70db30806000 bind:0 anon=5 dirty=5 active=0 N0=5 kernelpagesize_kB=4
+70db30917000 bind:0 file=/usr/lib/x86_64-linux-gnu/libm.so.6 mapped=16 mapmax=28 N0=16 kernelpagesize_kB=4
+70db30927000 bind:0 file=/usr/lib/x86_64-linux-gnu/libm.so.6 mapped=73 mapmax=26 N0=73 kernelpagesize_kB=4
+70db309a6000 bind:0 file=/usr/lib/x86_64-linux-gnu/libm.so.6
+70db309fe000 bind:0 file=/usr/lib/x86_64-linux-gnu/libm.so.6 anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+70db309ff000 bind:0 file=/usr/lib/x86_64-linux-gnu/libm.so.6 anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+70db30a00000 bind:0 file=/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33 mapped=157 mapmax=10 active=0 N1=157 kernelpagesize_kB=4
+70db30a9d000 bind:0 file=/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33 mapped=192 mapmax=10 active=0 N1=192 kernelpagesize_kB=4
+70db30be5000 bind:0 file=/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33 mapped=16 mapmax=10 active=0 N1=16 kernelpagesize_kB=4
+70db30c6c000 bind:0 file=/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33 anon=11 dirty=11 active=0 N0=11 kernelpagesize_kB=4
+70db30c77000 bind:0 file=/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33 anon=3 dirty=3 active=0 N0=3 kernelpagesize_kB=4
+70db30c7a000 bind:0 anon=3 dirty=3 active=0 N0=3 kernelpagesize_kB=4
+70db30cc9000 bind:0 anon=5 dirty=5 active=0 N0=5 kernelpagesize_kB=4
+70db30cce000 bind:0 file=/usr/lib/x86_64-linux-gnu/libgcc_s.so.1 mapped=4 mapmax=11 N1=4 kernelpagesize_kB=4
+70db30cd2000 bind:0 file=/usr/lib/x86_64-linux-gnu/libgcc_s.so.1 mapped=16 mapmax=11 N1=16 kernelpagesize_kB=4
+70db30cf6000 bind:0 file=/usr/lib/x86_64-linux-gnu/libgcc_s.so.1 mapped=4 mapmax=11 N1=4 kernelpagesize_kB=4
+70db30cfa000 bind:0 file=/usr/lib/x86_64-linux-gnu/libgcc_s.so.1 anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+70db30cfb000 bind:0 file=/usr/lib/x86_64-linux-gnu/libgcc_s.so.1 anon=1 dirty=1 active=0 N0=1 kernelpagesize_kB=4
+70db30d03000 bind:0 anon=2 dirty=2 active=0 N0=2 kernelpagesize_kB=4
+70db30d05000 bind:0 file=/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 mapped=1 mapmax=38 N0=1 kernelpagesize_kB=4
+70db30d06000 bind:0 file=/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 mapped=42 mapmax=43 N0=42 kernelpagesize_kB=4
+70db30d31000 bind:0 file=/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 mapped=10 mapmax=40 N0=10 kernelpagesize_kB=4
+70db30d3b000 bind:0 file=/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 anon=2 dirty=2 active=0 N0=2 kernelpagesize_kB=4
+70db30d3d000 bind:0 file=/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 anon=2 dirty=2 active=0 N0=2 kernelpagesize_kB=4
+7ffe3845b000 bind:0 stack anon=3 dirty=3 active=0 N0=3 kernelpagesize_kB=4
+7ffe3850d000 bind:0
+7ffe38511000 bind:0
