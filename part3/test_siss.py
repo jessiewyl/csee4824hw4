@@ -9,6 +9,7 @@ from pathlib import Path
 from collections import Counter
 
 arch = sys.argv[1]
+mode = "auto_v2" if "--v2" in sys.argv else "auto"
 assert arch in ("amd", "intel")
 
 rng = random.Random(98765)
@@ -82,7 +83,7 @@ with tempfile.TemporaryDirectory() as tmp:
                     result = subprocess.run(
                         ["./siss", arch, dtype,
                          str(inp), str(out),
-                         "auto", str(stable)],
+                         mode, str(stable)],
                         capture_output=True,
                         text=True,
                         check=True
@@ -132,7 +133,10 @@ with tempfile.TemporaryDirectory() as tmp:
 
                 print(*rows[-1], sep=",")
 
-path = result_dir / "correctness.csv"
+path = result_dir / (
+    "correctness_v2.csv" if mode == "auto_v2"
+    else "correctness.csv"
+)
 
 with path.open("w") as f:
     writer = csv.writer(f)

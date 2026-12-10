@@ -90,9 +90,31 @@ int run_siss(
 
     Features f{};
     long long profile_ns = 0;
+    long long early_ns = 0;
+
+    const bool adaptive =
+        mode == "auto" || mode == "auto_v2";
+
+    const char* early_choice = nullptr;
+
+    // V2: Skip profiling when the decision is already known.
+    // These rules are derived from the current trained tree.
+    if (mode == "auto_v2") {
+        auto e0 = Clock::now();
+
+        if (require_stable)
+            early_choice = "stable_sort";
+        else if (arch_code == 0 ||
+                 input.size() <= 2048 ||
+                 type_code == 2)
+            early_choice = "spreadsort";
+
+        early_ns = elapsed_ns(e0, Clock::now());
+    }
+
 
     // Fixed-algorithm baselines skip profiling.
-    if (mode == "auto") {
+    if (adaptive && !early_choice) {
         auto p0 = Clock::now();
         f = profile(out);
         auto p1 = Clock::now();
@@ -104,7 +126,9 @@ int run_siss(
 
     std::string chosen = mode;
 
-    if (mode == "auto") {
+    if (early_choice) {
+        chosen = early_choice;
+    } else if (adaptive) {
         std::array<float, 7> x = {
             float(arch_code),
             float(type_code),
@@ -133,7 +157,7 @@ int run_siss(
     sort_one(algo, out, less);
     auto t1 = Clock::now();
 
-    long long selection_ns = elapsed_ns(s0, s1);
+    long long selection_ns = early_ns + elapsed_ns(s0, s1);
     long long sorting_ns = elapsed_ns(t0, t1);
 
     long long total_ns =
