@@ -3,7 +3,7 @@
 ## Setup and prediction (complete before running)
 - Names:
 - CPU model / microarchitecture, operating system, compiler and exact flags:
-The machine has one Intel Xeon Gold 5512U processor with 28 cores ( emerald rapids), each running 2 threads. Each core has a 48 KB L1 data cache, a 32 KB L1 instruction cache and a 2 MB L2 cache, and all cores share a 52.5 MB L3 cache, all with 64-byte lines. It runs Ubuntu 24.04.5 with Linux kernel 6.8.0 and uses g++ 13.3.0 with flags [from make -B -n]. Normal page size = 4KB
+The machine has one Intel Xeon Gold 5512U processor with 28 cores ( emerald rapids), each running 2 threads. Each core has a 48 KB L1 data cache, a 32 KB L1 instruction cache and a 2 MB L2 cache, and all cores share a 52.5 MB L3 cache, all with 64-byte lines. It runs Ubuntu 24.04.5 with Linux kernel 6.8.0 and uses g++ 13.3.0 with flags . Normal page size = 4KB
 - Input size, distribution, seed, run order, and relevant placement:
 n=10448576 (8 MiB, 2048 pages), and n=10000000 (76MiB, 19532 pages). program touches 1 8 byte element every 4KB page. 20 repeats, 3 runs per size, alternating before and after.
 - Intended difference between the two versions:
