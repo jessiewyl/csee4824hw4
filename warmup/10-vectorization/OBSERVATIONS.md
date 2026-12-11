@@ -3,7 +3,7 @@
 ## Setup and prediction (complete before running)
 - Names:
 - CPU model / microarchitecture, operating system, compiler and exact flags:
-Intel Xeon gold 5512U (emerald rapids), 28 cores, 2 threads per core, L1d 48KB, L2 2MB per core, L3 52.5 MB shared, Ubuntu 24.04.5, linux kernel 6.8.0, g++ 13.3.0. flags are -std=c++20 -Wall -Wextra -g -O3 -ftree-vectorize -c. 
+Intel Xeon gold 5512U (emerald rapids), 28 cores, 2 threads per core, L1d 48KB, L2 2MB per core, L3 52.5 MB shared, Ubuntu 24.04.5, linux kernel 6.8.0, g++ 13.3.0. flags are -std=c++20 -Wall -Wextra -g -O3 -ftree-vectorize -c for after and -std=c++20 -Wall -Wextra -g -O3 -fno-tree-vectorize -c for before. 
 - Input size, distribution, seed, run order, and relevant placement:
 n=2048, 1048576 (12MiB and fits in L3), 10,000,000 (120 MB, DRAM). reapeats 5000,20, 5. values - a[i]=i mod 121, b[i]=i mod 97. 3 trials per size, alternating before and after order. pinned to CPU 0. 
 - Intended difference between the two versions:

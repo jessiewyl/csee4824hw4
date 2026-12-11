@@ -5,7 +5,7 @@
 - CPU model / microarchitecture, operating system, compiler and exact flags:
 Intel Xeon gold 5512U (emerald rapids), 28 cores, 2 threads per core, L1d 48KB, L2 2MB per core, L3 52.5 MB shared, Ubuntu 24.04.5, linux kernel 6.8.0, g++ 13.3.0. flags are -O3 -std=c++20 -Wall -Wextra -g main.cpp -o benchmark. 
 - Input size, distribution, seed, run order, and relevant placement: 
-n=1048576 uint64_t values, values ix17, 20 repeats, target is pinned to CPU 2, the competing process is running on CPU 3 or 30, which are respectively on the same core and on a different core. 
+n=1048576 uint64_t values, values ix17, 20 repeats, target is pinned to CPU 2, the competing process is running on CPU 3 or 30, which are respectively on a different core and the same core. 
 - Intended difference between the two versions:
 The competitor's core changes from either no competitor, or on the same physical core or another physical core. 
 - Predicted result and architectural reason:

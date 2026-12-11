@@ -4,7 +4,9 @@
 - Names: Jessie Wang, Rebecca Yao
 - CPU model / microarchitecture, operating system, compiler and exact flags: c220g5 wisconsin, 2 intel xeon silver 4114 processorsm each with 10 cores running 2 threads (40 CPUs). Each core with 32 KB L1 data cache, each processor has 13.75 MB shared L3 cache with 64 byte lines. 2 NUMA nodes, running 24.04.5 with linux kernel 6.8.0. using g++13.3.0 with flags -O3 -std=c++20 -Wall -Wextra -g -pthread.
 - Input size, distribution, seed, run order, and relevant placement:
+n=1048576 uint32_t values appended per repeat, 20 repeats per run and each repeat has a new vector. The values are deterministic, 6 independent trials, alternating order. Both versions pinned to lowest allowed CPU. 
 - Intended difference between the two versions:
+After calls values.reserve(n) before the push_back loop while before starts just with an empty vector and grows every time capacity is hit. After allocates the 4MiB buffer at the beginning while before has to copy over the vector every time it has to grow. 
 - Predicted result and architectural reason:
 instructions will be the same, cycles will be lower in after and the page faults will also be lower. Since the before does not use reserve, each time push_back is called, if the vector is full, the vector requests a new block with double the capacity and copies all the elements over and then frees the old block. Each growth step costs the process more cycles, and traffic in cache and memory. 
 In the before case, when it hits a growth step, there will need to be a malloc, to allocate more capacity, which will cost a lot of cycles for large blocks

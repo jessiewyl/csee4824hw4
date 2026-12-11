@@ -7,7 +7,7 @@ The machine has one Intel Xeon Gold 5512U processor with 28 cores ( emerald rapi
 - Input size, distribution, seed, run order, and relevant placement:
 1048576 elements x 8 bytes = 8MB, repeats 20, run order - alernating before and after in 6 trials, placement 
 - Intended difference between the two versions:
-In before the array start is aligned with the 64 byte boundary, but for after it is 8 byte shifted past that boundary.
+In after the array start is aligned with the 64 byte boundary, but for before it is 8 byte shifted past that boundary.
 - Predicted result and architectural reason:
 The difference should be small across different measurements like cache misses and other things, but it might split loads and stores across cache lines - requiring two accesses instead of 1, requiring slightly higher cycles, and lower IPC in the shifted after version.
 ## Correctness and experimental scope
