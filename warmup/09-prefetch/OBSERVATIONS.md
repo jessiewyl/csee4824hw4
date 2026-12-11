@@ -30,7 +30,7 @@ Both binaries are the same size and the loop for the version with the pre fetch 
 - Relevant counter, allocation, page-backing, or topology evidence:
 the instructions went up by 1 per element, and cycles were unchanged. cache references were the same, cache misses and L2/L3 miss stall cycles were near 0 for both. 
 - Explanation connecting the evidence to the result:
-The prefetch had virtually no effect since the chain it is fetching from is the doing the same job as the hardware prefetch, and the CPU rarely stalled on a miss. The prefetch also had to wait util the next element to be loaded to be issued, so instead of a +2 headstart it is a +1 headstart. This waiting around also leaves idle slots - costing extra cycles. 
+The prefetch had virtually no effect since the chain it is fetching from is the doing the same job as the hardware prefetch, and the CPU rarely stalled on a miss. The prefetch also had to wait util the next element to be loaded to be issued, and this waiting around also leaves idle slots - costing extra cycles. 
 - Alternative explanations or confounding factors:
 You can try to test this with DRAM, as both parts of this currently fit in L3 and the effects with DRAm are not clear. 
 - A condition under which the outcome could reverse, and how you would test it:
